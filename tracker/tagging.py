@@ -73,8 +73,14 @@ def topic_for(title, summary="", tags=(), default=m.EVENTS):
     return default
 
 
+def _only_eyes(title):
+    """A post that is just "👀" and hashtags hints at something and says nothing."""
+    return "👀" in title and not re.search(r"[^\W\d_]{2,}", re.sub(r"#\w+", " ", title))
+
+
 def official_label(title, summary=""):
-    return m.TEASE if TEASE_RULES.search(f"{title} {summary}") else m.OFFICIAL
+    teasing = TEASE_RULES.search(f"{title} {summary}") or _only_eyes(title)
+    return m.TEASE if teasing else m.OFFICIAL
 
 
 def community_label(title, tags=()):

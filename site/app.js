@@ -87,6 +87,8 @@ function card(item) {
     item.event ? eventLine(item.event) : null,
     item.summary ? el("p", { class: "summary" }, item.summary) : null,
     item.ai ? aiLine(item) : null,
+    item.also?.length ? el("p", { class: "also" }, ...item.also.flatMap((extra, i) => [
+      i ? " · " : "", link(extra.url, item.also.length > 1 ? `Other upload ${i + 1} ↗` : "Other upload ↗")])) : null,
     chain ? el("button", { type: "button", class: "link", onclick: () => openChain(chain) },
       `Linked chain (${chain.items.length})`) : null);
 }

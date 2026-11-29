@@ -63,7 +63,7 @@ A source that fails is shown as failed on the page and never stops the others.
 | Game Master changes | on | Source: `alexelgt/game_masters`. See below. |
 | PokeMiners game images | on | Names of newly added images, read from GitHub's commit list. No image is downloaded or shown. |
 | Our app comparison | on | Shows what `python -m tracker app` found. See below. |
-| Official YouTube channel | on | Videos from `@pokemongo`, read through the YouTube Data API with a free key. See below. |
+| Official YouTube channel | on | Videos from `@pokemongo`, read through the YouTube Data API with a free key. Same title on the same day becomes one entry with both links. See below. |
 | PokeMiners | not used | Behind: its file lacks the changes of the season that began 8 September 2026. |
 | The Pokemod Group (X) | not used | Automated access to X is paid. No reader written. |
 
@@ -257,6 +257,8 @@ Everything downloaded is treated as untrusted:
 ## Limits
 
 - Labels, topics and linked chains come from keyword rules and can be wrong.
+- Videos never link to each other, only to news from other sources. A post that
+  is only 👀 and hashtags is labelled a tease.
 - A datamine entry joins a chain only when a later headline, or failing that a
   later excerpt, names it (rules in `tracker/mentions.py`). Entries that group
   many changes name nothing and are never linked; nor are new forms, stat or

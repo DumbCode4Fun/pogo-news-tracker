@@ -70,6 +70,7 @@ button, .button { font: inherit; cursor: pointer; }
 .new { background: var(--accent); color: var(--panel); border-radius: 4px; padding: 0 6px; font-size: .72rem; font-weight: 700; }
 .summary, .when, .ai { margin: 4px 0; font-size: .88rem; color: var(--muted); }
 .ai { color: var(--text); border-left: 2px solid var(--line); padding-left: 8px; }
+.also { margin: 4px 0; font-size: .82rem; }
 .when { color: var(--text); }
 .status { border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; font-size: .75rem; }
 .status.live { border-color: var(--tease); color: var(--tease); font-weight: 700; }

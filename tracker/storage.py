@@ -5,6 +5,7 @@ import os
 import tempfile
 from pathlib import Path
 
+from .duplicates import fold, folded_ids
 from .model import iso_utc, parse_iso_utc
 
 # Fields a source may legitimately change after an item was first seen.
@@ -69,8 +70,11 @@ def merge(store: dict, incoming: list, now) -> list:
     Nothing is ever removed: sources drop old entries, the saved list keeps them.
     """
     known = {item["id"]: item for item in store["items"]}
+    folded = folded_ids(known.values())
     added = []
     for item in incoming:
+        if item["id"] in folded:
+            continue  # already listed as another link of a kept entry
         old = known.get(item["id"])
         if old is None:
             new = dict(item, first_seen=iso_utc(now), date=_timeline_date(item, now))
@@ -83,6 +87,8 @@ def merge(store: dict, incoming: list, now) -> list:
         if item.get("published") and not old.get("published"):
             old["published"] = item["published"]
             old["date"] = _timeline_date(old, now)
-    store["items"] = sorted(known.values(), key=lambda i: (i["date"], i["id"]), reverse=True)
+    kept = fold(list(known.values()))
+    store["items"] = sorted(kept, key=lambda i: (i["date"], i["id"]), reverse=True)
     store["updated"] = iso_utc(now)
-    return added
+    remaining = {item["id"] for item in kept}
+    return [item for item in added if item["id"] in remaining]

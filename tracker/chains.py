@@ -24,6 +24,9 @@ MIN_SHARED = 2
 MIN_SCORE = 0.62
 # A word in more than this share of all titles says nothing about the subject.
 COMMON_SHARE = 0.08
+# Two entries of one of these sources are two separate happenings (calendar) or
+# near-identical titles that say nothing together (videos).
+NEVER_TOGETHER = ("scrapedduck", "youtube")
 # A headline shorter than this is too vague to look for inside other titles.
 MIN_HEADLINE_WORDS = 4
 
@@ -123,8 +126,8 @@ def build_chains(items: list) -> list:
             candidates = {index for word in useful[ident] for index in by_word.get(word, ())}
             for index in sorted(candidates):
                 seed = chains[index][0]
-                # Two calendar entries are two separate happenings.
-                if not close(item, seed) or item["source"] == seed["source"] == "scrapedduck":
+                if not close(item, seed) or (
+                        item["source"] == seed["source"] and item["source"] in NEVER_TOGETHER):
                     continue
                 value = score(ident, seed["id"])
                 if value >= best_score:
