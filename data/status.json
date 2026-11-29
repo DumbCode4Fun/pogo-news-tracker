@@ -1,23 +1,30 @@
 {
  "official": {
-  "checked": "2026-11-29T20:32:04Z",
+  "checked": "2026-11-29T20:40:21Z",
   "ok": true,
   "error": null,
-  "success": "2026-11-29T20:32:04Z",
+  "success": "2026-11-29T20:40:21Z",
   "fetched": 30
  },
  "scrapedduck": {
-  "checked": "2026-11-29T20:32:04Z",
+  "checked": "2026-11-29T20:40:21Z",
   "ok": true,
   "error": null,
-  "success": "2026-11-29T20:32:04Z",
+  "success": "2026-11-29T20:40:21Z",
   "fetched": 76
  },
  "gohub": {
-  "checked": "2026-11-29T20:32:04Z",
+  "checked": "2026-11-29T20:40:21Z",
   "ok": true,
   "error": null,
-  "success": "2026-11-29T20:32:04Z",
+  "success": "2026-11-29T20:40:21Z",
   "fetched": 25
+ },
+ "gamemaster": {
+  "checked": "2026-11-29T20:40:21Z",
+  "ok": true,
+  "error": null,
+  "success": "2026-11-29T20:40:21Z",
+  "fetched": 0
  }
 }
