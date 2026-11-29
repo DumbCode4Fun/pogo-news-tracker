@@ -55,6 +55,13 @@ jobs:
       - id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
 
+      # Only when config.json switches Claude summaries on; otherwise nothing is installed.
+      - name: Install the Claude SDK
+        run: |
+          if python -c "import json, sys; sys.exit(json.load(open('config.json')).get('claude', {}).get('enabled') is not True)"; then
+            python -m pip install --require-hashes --only-binary=:all: -r requirements-claude.txt
+          fi
+
       - name: Send a test alert
         if: inputs.test_alert
         continue-on-error: true
@@ -71,6 +78,9 @@ jobs:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }} # read-only here; raises GitHub's request limit
         run: python -m tracker run
 
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -103,7 +113,7 @@ jobs:
 
       - name: Save the news list
         run: |
-          for file in data/items.json data/status.json data/gm_snapshot.json; do
+          for file in data/items.json data/status.json data/gm_snapshot.json data/assets_state.json; do
             if [ -f "$file" ]; then git add -- "$file"; fi
           done
           if git diff --cached --quiet; then

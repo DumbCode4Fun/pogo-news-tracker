@@ -20,7 +20,7 @@ export function matches(item, state, baseline = null) {
   if (state.onlyNew && !isNew(item, baseline)) return false;
   const words = fold(state.query).split(/\s+/).filter(Boolean);
   if (words.length) {
-    const text = fold(`${item.title} ${item.summary}`);
+    const text = fold(`${item.title} ${item.summary} ${item.ai?.summary ?? ""}`);
     if (!words.every((word) => text.includes(word))) return false;
   }
   return true;

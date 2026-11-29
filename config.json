@@ -4,6 +4,10 @@
     "scrapedduck": { "enabled": true },
     "gohub": { "enabled": true },
     "reddit": { "enabled": false },
-    "gamemaster": { "enabled": true }
-  }
+    "gamemaster": { "enabled": true },
+    "assets": { "enabled": true },
+    "youtube": { "enabled": false },
+    "appcompare": { "enabled": true }
+  },
+  "claude": { "enabled": false, "model": "claude-opus-5-5", "max_items_per_run": 20 }
 }

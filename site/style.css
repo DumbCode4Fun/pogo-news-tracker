@@ -68,7 +68,8 @@ button, .button { font: inherit; cursor: pointer; }
 .badge { color: var(--tone); font-weight: 700; }
 .topic { border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
 .new { background: var(--accent); color: var(--panel); border-radius: 4px; padding: 0 6px; font-size: .72rem; font-weight: 700; }
-.summary, .when { margin: 4px 0; font-size: .88rem; color: var(--muted); }
+.summary, .when, .ai { margin: 4px 0; font-size: .88rem; color: var(--muted); }
+.ai { color: var(--text); border-left: 2px solid var(--line); padding-left: 8px; }
 .when { color: var(--text); }
 .status { border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; font-size: .75rem; }
 .status.live { border-color: var(--tease); color: var(--tease); font-weight: 700; }
@@ -89,6 +90,7 @@ dialog::backdrop { background: rgb(0 0 0 / .5); }
 footer { margin-top: 32px; padding-bottom: 32px; border-top: 1px solid var(--line); font-size: .85rem; }
 footer ul { list-style: none; padding: 0; margin: 0; }
 footer li::before { content: "● "; color: var(--muted); }
+footer #record li::before { content: none; }
 footer li.good::before { color: var(--tease); }
 footer li.bad::before { color: var(--leak); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

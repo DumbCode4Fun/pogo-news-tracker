@@ -33,6 +33,9 @@ LINK_HOSTS = {
     "gohub": ("pokemongohub.net",),
     "reddit": ("reddit.com",),
     "gamemaster": ("github.com",),
+    "assets": ("github.com",),
+    "youtube": ("youtube.com",),
+    "appcompare": ("play.google.com",),
 }
 
 EVENT_TIME = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d(\.\d{1,6})?)?Z?")

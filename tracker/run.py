@@ -4,7 +4,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import alerts, build, storage
+from . import alerts, build, storage, summarize
 from .fetch import Fetcher
 from .model import iso_utc, one_line, parse_iso_utc
 from .sources import REGISTRY, Context
@@ -58,7 +58,7 @@ def run(root: Path, env, only=None, fetcher=None, now=None, send_alerts=True) ->
     added, saves, failures = [], [], 0
     for name in wanted:
         module = REGISTRY[name]
-        context = Context(fetcher, now, data_dir, config["sources"].get(name, {}))
+        context = Context(fetcher, now, data_dir, config["sources"].get(name, {}), env)
         entry = dict(status.get(name, {}), checked=iso_utc(now))
         try:
             result = module.fetch(context)
@@ -76,6 +76,8 @@ def run(root: Path, env, only=None, fetcher=None, now=None, send_alerts=True) ->
             entry.update(ok=True, error=None, success=iso_utc(now), fetched=len(result.items))
             print(f"{module.NAME}: {len(result.items)} read, {len(new)} new")
         status[name] = entry
+
+    summarize.summarize(store["items"], config, env, now)
 
     # Items first: source state must never move past items that were not stored.
     if failures < len(wanted):

@@ -27,7 +27,7 @@ def _root(data: bytes):
         raise SourceError(f"feed is not valid XML: {exc}") from exc
 
 
-def _date(text):
+def parse_date(text):
     if not text:
         return None
     try:
@@ -54,8 +54,8 @@ def parse(data: bytes) -> list:
             entries.append({
                 "title": node.findtext(ATOM + "title") or "",
                 "link": link,
-                "published": _date(node.findtext(ATOM + "published")
-                                   or node.findtext(ATOM + "updated")),
+                "published": parse_date(node.findtext(ATOM + "published")
+                                        or node.findtext(ATOM + "updated")),
                 "summary": node.findtext(ATOM + "summary")
                            or node.findtext(ATOM + "content") or "",
                 "tags": [c.get("term", "") for c in node.findall(ATOM + "category")],
@@ -65,7 +65,7 @@ def parse(data: bytes) -> list:
             entries.append({
                 "title": node.findtext("title") or "",
                 "link": (node.findtext("link") or "").strip(),
-                "published": _date(node.findtext("pubDate")),
+                "published": parse_date(node.findtext("pubDate")),
                 "summary": node.findtext("description") or "",
                 "content": node.findtext(
                     "{http://purl.org/rss/1.0/modules/content/}encoded") or "",

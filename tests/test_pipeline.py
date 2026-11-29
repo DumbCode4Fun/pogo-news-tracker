@@ -204,7 +204,8 @@ class WholeRun(unittest.TestCase):
         enabled = ("official", "scrapedduck", "gohub")
         (self.root / "config.json").write_text(json.dumps({"sources": {
             name: {"enabled": name in enabled}
-            for name in (*enabled, "reddit", "gamemaster")}}), encoding="utf-8")
+            for name in (*enabled, "reddit", "gamemaster", "assets", "youtube", "appcompare")}}),
+            encoding="utf-8")
         (self.root / "site").mkdir()
         (self.root / "site" / "index.html").write_text("<p>page</p>", encoding="utf-8")
 

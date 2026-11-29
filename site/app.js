@@ -68,6 +68,13 @@ function eventLine(event) {
     ` ${range}`);
 }
 
+// Claude's text is shown as an addition, never in place of the source's own.
+function aiLine(item) {
+  return el("p", { class: "ai" },
+    el("strong", {}, "Claude: "), item.ai.summary,
+    item.ai.label !== item.label ? el("span", { class: "muted" }, ` (suggests the label “${item.ai.label}”)`) : null);
+}
+
 function card(item) {
   const chain = item.chain ? chainsById.get(item.chain) : null;
   return el("article", { class: `card ${LABEL_CLASS[item.label] ?? ""}` },
@@ -79,6 +86,7 @@ function card(item) {
     el("h3", {}, link(item.url, item.title)),
     item.event ? eventLine(item.event) : null,
     item.summary ? el("p", { class: "summary" }, item.summary) : null,
+    item.ai ? aiLine(item) : null,
     chain ? el("button", { type: "button", class: "link", onclick: () => openChain(chain) },
       `Linked chain (${chain.items.length})`) : null);
 }
@@ -207,6 +215,11 @@ function renderStatus() {
     }
     return el("li", { class: kind }, el("strong", {}, source.name), `: ${text}`);
   }));
+  const record = data.record ?? [];
+  $("record-block").hidden = !record.length;
+  $("record").replaceChildren(...record.map((r) => el("li", {},
+    el("strong", {}, `${sourceName(r.source)}, ${r.label}`),
+    `: ${r.announced} of ${r.claims} announced later`)));
   if (data.repoUrl && safeUrl(data.repoUrl)) {
     $("run-now").href = `${data.repoUrl}/actions/workflows/update.yml`;
     $("run-now").hidden = false;

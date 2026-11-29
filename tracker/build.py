@@ -4,7 +4,7 @@ import json
 import shutil
 from pathlib import Path
 
-from . import chains, model
+from . import chains, model, record
 from .sources import REGISTRY
 from .storage import write_text_atomic
 
@@ -26,6 +26,7 @@ def site_data(store, status, config, repo_url=""):
         "repoUrl": repo_url,
         "items": [dict(item, chain=chain_of.get(item["id"])) for item in items],
         "chains": linked,
+        "record": record.track_record(items, linked),
     }
 
 

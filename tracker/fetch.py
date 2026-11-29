@@ -36,7 +36,7 @@ class Fetcher:
         self.retries = retries
         self._last = {}
 
-    def get(self, url: str, max_bytes: int = DEFAULT_MAX_BYTES) -> bytes:
+    def get(self, url: str, max_bytes: int = DEFAULT_MAX_BYTES, headers=None) -> bytes:
         if not url.startswith("https://"):
             raise ValueError(f"only https addresses are fetched: {url}")
         host = urllib.parse.urlsplit(url).netloc
@@ -46,7 +46,7 @@ class Fetcher:
             if wait > 0:
                 time.sleep(wait)
             try:
-                return self._get_once(url, max_bytes)
+                return self._get_once(url, max_bytes, headers)
             except urllib.error.HTTPError as exc:
                 # A refusal is an answer; asking again would not be polite.
                 if exc.code < 500:
@@ -61,9 +61,10 @@ class Fetcher:
     def get_text(self, url: str, max_bytes: int = DEFAULT_MAX_BYTES) -> str:
         return self.get(url, max_bytes).decode("utf-8", "replace")
 
-    def _get_once(self, url, max_bytes):
+    def _get_once(self, url, max_bytes, headers=None):
+        # Extra headers can carry keys; redirects never leave the host they are meant for.
         request = urllib.request.Request(
-            url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip"}
+            url, headers={"User-Agent": USER_AGENT, "Accept-Encoding": "gzip", **(headers or {})}
         )
         with _opener.open(request, timeout=self.timeout) as response:
             body = response.read(max_bytes + 1)

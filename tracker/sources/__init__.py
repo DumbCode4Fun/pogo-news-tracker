@@ -5,10 +5,10 @@ fetch(context) -> Result(items, save). `save`, when set, persists source state
 and is called only after the items were merged and stored.
 """
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime
 from pathlib import Path
-from typing import Callable, Optional
+from typing import Callable, Mapping, Optional
 
 
 class SourceError(Exception):
@@ -21,6 +21,7 @@ class Context:
     now: datetime
     data_dir: Path
     settings: dict
+    env: Mapping = field(default_factory=dict)
 
 
 @dataclass
@@ -29,7 +30,8 @@ class Result:
     save: Optional[Callable[[], None]] = None
 
 
-from . import gamemaster, gohub, official, reddit, scrapedduck  # noqa: E402
+from . import (appcompare, assets, gamemaster, gohub, official, reddit,  # noqa: E402
+               scrapedduck, youtube)
 
 REGISTRY = {
     "official": official,
@@ -37,4 +39,7 @@ REGISTRY = {
     "gohub": gohub,
     "reddit": reddit,
     "gamemaster": gamemaster,
+    "assets": assets,
+    "youtube": youtube,
+    "appcompare": appcompare,
 }

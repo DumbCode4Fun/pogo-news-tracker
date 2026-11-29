@@ -4,7 +4,8 @@ One page collecting Pokémon GO news, each item carrying one label (Official,
 Official tease, Datamine, Leak, Rumor / analysis) and one topic (Pokémon,
 Events, Raids, Features, Items, Shop).
 
-Needs Python 3.12 and nothing else (Node is only used to run the page's tests).
+Needs Python 3.12 and nothing else (Node is only used to run the page's tests;
+Claude summaries, if switched on, need the packages in `requirements-claude.txt`).
 
 ## Use it on this PC
 
@@ -44,6 +45,9 @@ A source that fails is shown as failed on the page and never stops the others.
 | `tracker/tagging.py` | the keyword rules for labels and topics |
 | `tracker/chains.py` | which items get linked together |
 | `tracker/gmdiff.py` | Game Master changes turned into sentences |
+| `tracker/appcompare.py` | our own comparison of app versions |
+| `tracker/summarize.py` | optional Claude summaries |
+| `tracker/record.py` | the track record |
 | `site/` | the page |
 | `data/` | the saved list and source status |
 
@@ -57,6 +61,9 @@ A source that fails is shown as failed on the page and never stops the others.
 | Pokémon GO Hub datamine tag feed | on, works | Nearly dormant: newest post 6 May 2026. Posts over a year old are skipped. |
 | r/TheSilphRoad | **off** | `reddit.com/robots.txt` disallows all automated access. The feed was not fetched; the reader is tested on sample data only. |
 | Game Master changes | on | Source: `alexelgt/game_masters`. See below. |
+| PokeMiners game images | on | Names of newly added images, read from GitHub's commit list. No image is downloaded or shown. |
+| Our app comparison | on | Shows what `python -m tracker app` found. See below. |
+| Official YouTube channel | **off** | Needs a free API key. Tested on made-up data only. See below. |
 | PokeMiners | not used | Behind: its file lacks the changes of the season that began 8 September 2026. |
 | The Pokemod Group (X) | not used | Automated access to X is paid. No reader written. |
 
@@ -83,6 +90,109 @@ checks them. Each one must pass `tracker/gmschema.py` (size, shape, plain
 identifiers and sensible numbers) or it is ignored, and it is only ever read as
 data. Those rules do not detect false or invented values, and the maintainer's
 commits are unsigned. Treat datamine entries as unconfirmed.
+
+### What cannot be read
+
+| Wanted | Why not |
+| --- | --- |
+| Official posts on X | Automated access is paid. |
+| Facebook, Instagram, TikTok | No free feed of another account's posts. |
+| Bluesky | No official account found (29 November 2026): only a dormant one with a single test post. |
+| YouTube's RSS feed | `youtube.com/robots.txt` disallows it; the API above is the permitted route. |
+| In-game news | Sent to signed-in players only; the tracker never signs in. |
+
+Teases are therefore found only in official news headlines and, if switched on,
+YouTube titles.
+
+## Our app comparison
+
+Finds new in-game text and new asset names in the installed game, without an
+emulator, a game account or any connection to the game. It runs on your
+computer, because GitHub cannot reach a phone.
+
+1. Let the Play Store update the game on a phone that has USB debugging on, and
+   plug the phone in. `adb devices -l` shows its model.
+2. Run, with that model:
+
+```powershell
+python -m tracker app --from-phone YOURMODEL
+```
+
+3. The first time it records a baseline. After a newer version it writes the
+   findings to `data/app_items.json`. Publish them with:
+
+```powershell
+git pull --rebase; git add data/app_items.json; git commit -m "App comparison"; git push
+```
+
+   They appear at the next scheduled run, or press *Run workflow*.
+
+It only reads the phone (model, game version, app file paths, copies of those
+files) and removes the copies afterwards; nothing is started, installed or
+changed. It uses the Android SDK's `adb` (set `ADB` to use another).
+
+With app files from elsewhere you trust:
+
+```powershell
+python -m tracker app --apk base.apk --version-name 0.439.0 --version-code 2026111602
+```
+
+**What gets published** is kept small, because the text belongs to the game's
+rights holders: counts, up to 10 new move, item or Pokémon names, up to four
+quotes of at most 80 characters per entry (280 characters per entry in all), and
+asset file names. The full text is never stored; the baseline
+(`local/app_baseline.json`, fingerprints and asset names) stays on your computer
+and is not committed. Deleting it starts over.
+
+**Limits.** English only. Images are compared by file name, so a redrawn picture
+with the same name is missed. Code is not compared. A version you never compare
+is merged into the next one. If the app's layout changes, the command stops and
+says so.
+
+## Claude summaries (off)
+
+Claude can add a short summary, and suggest a label, to new datamine entries and
+community articles. Official posts and calendar entries are left alone. The
+keyword label stays; Claude's text is shown beside it, marked "Claude".
+
+**It costs money.** Estimates, not measurements, assuming about 600 tokens in and
+300 out per item:
+
+| Model (`claude.model`) | 150 items a month | 450 items a month | Worst case: every run at the 20-item limit, long answers |
+| --- | --- | --- | --- |
+| `claude-opus-5-5` (default) | about $1.30 | about $3.80 | about $22 |
+| `claude-sonnet-5-5` | about $0.65 | about $1.90 | about $11 |
+| `claude-haiku-5-5` | under $0.05 | about $0.10 | about $0.55 |
+
+To switch it on:
+
+1. Create an API key in the Anthropic Console and set a monthly spend limit
+   there.
+2. On GitHub: **Settings** → **Secrets and variables** → **Actions** → **New
+   repository secret**, name `ANTHROPIC_API_KEY`. Never put the key in a file.
+3. In `config.json` set `"claude": { "enabled": true, ... }`, choose the model,
+   commit and push.
+4. After a run, the log shows how many items were summarised and the tokens used.
+
+Only items first seen in the last two days are sent, each once, at most
+`max_items_per_run` (never above 50). Any problem (bad key, limit reached,
+declined or malformed answer) is logged and changes nothing else. On the default
+model a declined request may be retried by the API on another Claude model.
+To switch off, set `enabled` to `false`.
+
+## Official YouTube channel (off)
+
+1. In the Google Cloud console create a project, enable **YouTube Data API v3**
+   and create an API key restricted to that API. The default quota is free and
+   far above two runs a day.
+2. Add it as the repository secret `YOUTUBE_API_KEY`.
+3. In `config.json` set `"youtube": { "enabled": true }`, commit and push.
+
+## Track record
+
+The foot of the page counts, per source, datamines, leaks and teases that nothing
+official had covered yet, and how many were later announced. It relies on linked
+chains, so it undercounts, and it stays hidden until there is something to count.
 
 ## On GitHub
 
@@ -154,7 +264,5 @@ Everything downloaded is treated as untrusted:
 - Official social accounts and in-game news are not read.
 - Calendar entries have no publication date: they are filed under the day they
   were first seen, or under their start date if they had already begun.
-- Not built: comparing app versions ourselves (phase 3), and Claude-written
-  summaries (needs an API key).
 - Only titles, excerpts of at most 280 characters and links are republished from
   news sources.

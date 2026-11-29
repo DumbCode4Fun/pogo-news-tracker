@@ -102,9 +102,19 @@ class Code(unittest.TestCase):
         banned = re.compile(r"\b(eval|exec|compile)\s*\(|\b(pickle|marshal|shelve|subprocess)\b"
                             r"|yaml\.|os\.system")
         for path in (ROOT / "tracker").rglob("*.py"):
+            if path.name == "phone.py":
+                continue  # runs adb; checked below
             found = [line for line in path.read_text(encoding="utf-8").splitlines()
                      if banned.search(line) and "re.compile(" not in line]
             self.assertEqual([], found, path.name)
+
+    def test_the_phone_is_only_read(self):
+        code = (ROOT / "tracker" / "phone.py").read_text(encoding="utf-8")
+        self.assertEqual(1, code.count("subprocess.run("))
+        self.assertNotIn("shell=True", code)
+        for forbidden in ('"install"', '"uninstall"', '"push"', '"reboot"', '"root"',
+                          '"input"', '"am"', '"rm"', '"settings"', '"kill-server"', '"monkey"'):
+            self.assertNotIn(forbidden, code)
 
     def test_page_never_builds_markup_from_text(self):
         for name in ("app.js", "filters.js"):

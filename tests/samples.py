@@ -123,7 +123,7 @@ class FakeFetcher:
         self.pages = pages
         self.asked = []
 
-    def get(self, url, max_bytes=None):
+    def get(self, url, max_bytes=None, headers=None):
         self.asked.append(url)
         if url not in self.pages:
             raise OSError(f"unreachable: {url}")
