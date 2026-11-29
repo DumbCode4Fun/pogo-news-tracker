@@ -6,7 +6,7 @@
     "reddit": { "enabled": false },
     "gamemaster": { "enabled": true },
     "assets": { "enabled": true },
-    "youtube": { "enabled": false },
+    "youtube": { "enabled": true },
     "appcompare": { "enabled": true }
   },
   "claude": { "enabled": false, "model": "claude-opus-5-5", "max_items_per_run": 20 }

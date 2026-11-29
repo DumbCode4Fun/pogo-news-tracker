@@ -63,7 +63,7 @@ A source that fails is shown as failed on the page and never stops the others.
 | Game Master changes | on | Source: `alexelgt/game_masters`. See below. |
 | PokeMiners game images | on | Names of newly added images, read from GitHub's commit list. No image is downloaded or shown. |
 | Our app comparison | on | Shows what `python -m tracker app` found. See below. |
-| Official YouTube channel | **off** | Needs a free API key. Tested on made-up data only. See below. |
+| Official YouTube channel | on | Videos from `@pokemongo`, read through the YouTube Data API with a free key. See below. |
 | PokeMiners | not used | Behind: its file lacks the changes of the season that began 8 September 2026. |
 | The Pokemod Group (X) | not used | Automated access to X is paid. No reader written. |
 
@@ -101,8 +101,7 @@ commits are unsigned. Treat datamine entries as unconfirmed.
 | YouTube's RSS feed | `youtube.com/robots.txt` disallows it; the API above is the permitted route. |
 | In-game news | Sent to signed-in players only; the tracker never signs in. |
 
-Teases are therefore found only in official news headlines and, if switched on,
-YouTube titles.
+Teases are therefore found only in official news headlines and YouTube titles.
 
 ## Our app comparison
 
@@ -180,13 +179,17 @@ declined or malformed answer) is logged and changes nothing else. On the default
 model a declined request may be retried by the API on another Claude model.
 To switch off, set `enabled` to `false`.
 
-## Official YouTube channel (off)
+## Official YouTube channel
 
 1. In the Google Cloud console create a project, enable **YouTube Data API v3**
    and create an API key restricted to that API. The default quota is free and
    far above two runs a day.
 2. Add it as the repository secret `YOUTUBE_API_KEY`.
 3. In `config.json` set `"youtube": { "enabled": true }`, commit and push.
+
+If the page shows this source as failed, check that the key is current, that the
+API is enabled and that the key is restricted to YouTube Data API v3 only (not
+to websites or addresses). Replace the secret to change the key.
 
 ## Track record
 
