@@ -1,0 +1,88 @@
+"""The saved item list and safe file writing."""
+
+import json
+import os
+import tempfile
+from pathlib import Path
+
+from .model import iso_utc, parse_iso_utc
+
+# Fields a source may legitimately change after an item was first seen.
+UPDATABLE = ("title", "url", "summary", "label", "topic", "event")
+
+
+def write_text_atomic(path: Path, text: str) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    handle, temp = tempfile.mkstemp(dir=path.parent, suffix=".tmp")
+    try:
+        with os.fdopen(handle, "w", encoding="utf-8", newline="\n") as out:
+            out.write(text)
+        os.replace(temp, path)
+    finally:
+        if os.path.exists(temp):
+            os.unlink(temp)
+
+
+def load_items(path: Path) -> dict:
+    """Return the store; a damaged file raises instead of being overwritten."""
+    if not path.exists():
+        return {"version": 1, "updated": None, "items": []}
+    store = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(store.get("items"), list):
+        raise ValueError(f"{path} does not look like an item list")
+    return store
+
+
+def save_items(path: Path, store: dict) -> None:
+    write_text_atomic(path, json.dumps(store, ensure_ascii=False, indent=1) + "\n")
+
+
+def _event_start(item):
+    """Calendar times have no zone unless they end in Z; the date is what matters."""
+    start = (item.get("event") or {}).get("start")
+    if not start:
+        return None
+    try:
+        return parse_iso_utc(start[:19] + "Z")
+    except ValueError:
+        return None
+
+
+def _timeline_date(item, now):
+    """Where the item sits on the timeline.
+
+    The publication date when there is one. A calendar entry has none: it counts
+    as news on the day it first appeared, except that an event which had already
+    started by then is filed under its start.
+    """
+    if item.get("published"):
+        return min(item["published"], iso_utc(now))
+    start = _event_start(item)
+    if start and start < now:
+        return iso_utc(start)
+    return iso_utc(now)
+
+
+def merge(store: dict, incoming: list, now) -> list:
+    """Add new items to the store, refresh known ones. Returns the new ones.
+
+    Nothing is ever removed: sources drop old entries, the saved list keeps them.
+    """
+    known = {item["id"]: item for item in store["items"]}
+    added = []
+    for item in incoming:
+        old = known.get(item["id"])
+        if old is None:
+            new = dict(item, first_seen=iso_utc(now), date=_timeline_date(item, now))
+            known[new["id"]] = new
+            added.append(new)
+            continue
+        for field in UPDATABLE:
+            if field in item:
+                old[field] = item[field]
+        if item.get("published") and not old.get("published"):
+            old["published"] = item["published"]
+            old["date"] = _timeline_date(old, now)
+    store["items"] = sorted(known.values(), key=lambda i: (i["date"], i["id"]), reverse=True)
+    store["updated"] = iso_utc(now)
+    return added

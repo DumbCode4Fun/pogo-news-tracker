@@ -1,0 +1,9 @@
+{
+  "sources": {
+    "official": { "enabled": true },
+    "scrapedduck": { "enabled": true },
+    "gohub": { "enabled": true },
+    "reddit": { "enabled": false },
+    "gamemaster": { "enabled": true }
+  }
+}

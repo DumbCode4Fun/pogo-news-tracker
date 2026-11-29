@@ -1,0 +1,142 @@
+name: Update news
+
+on:
+  schedule:
+    # A few minutes before 8:00 and 20:00 so the page is ready by then. GitHub
+    # often starts scheduled runs late. The timezone line handles summer time.
+    - cron: "47 7,19 * * *"
+      timezone: "Europe/Paris"
+  workflow_dispatch: # the "Run now" button: Actions > Update news > Run workflow
+    inputs:
+      test_alert:
+        description: Also send a test alert
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "*.md"]
+
+# No job gets any permission it does not list.
+permissions: {}
+
+# One run at a time, so two runs never write the saved list together.
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+# Actions are pinned to exact commits; the comment names the matching release.
+jobs:
+  # Reads downloaded content, so it cannot write to the repository.
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      tracker: ${{ steps.tracker.outcome }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # The branch tip, not the commit that was current when the run queued.
+          ref: ${{ github.ref_name }}
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Test
+        if: github.event_name == 'push'
+        run: |
+          python -m unittest discover -s tests -t .
+          node --test tests/filters.test.mjs
+
+      - id: pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Send a test alert
+        if: inputs.test_alert
+        continue-on-error: true
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python -m tracker test-alert
+
+      - name: Fetch, tag, merge and rebuild
+        id: tracker
+        continue-on-error: true # still publish the failure notes, then report
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python -m tracker run
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: news-data
+          path: data/
+          if-no-files-found: error
+          retention-days: 3
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: dist
+
+  # The only job that may write, and it runs none of the project's code.
+  save:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: news-data
+          path: data/
+
+      - name: Save the news list
+        run: |
+          for file in data/items.json data/status.json data/gm_snapshot.json; do
+            if [ -f "$file" ]; then git add -- "$file"; fi
+          done
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Update news data"
+          git pull --rebase
+          git push
+
+  deploy:
+    needs: [update, save]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+
+  # Separate, so that a run where every source failed still publishes its status
+  # and then shows up as failed (GitHub emails the repository owner).
+  report:
+    needs: [update, deploy]
+    if: needs.update.outputs.tracker == 'failure'
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - run: |
+          echo "::error::The update failed; see the 'Fetch, tag, merge and rebuild' step."
+          exit 1

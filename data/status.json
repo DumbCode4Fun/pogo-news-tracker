@@ -1,0 +1,23 @@
+{
+ "official": {
+  "checked": "2026-11-29T20:32:04Z",
+  "ok": true,
+  "error": null,
+  "success": "2026-11-29T20:32:04Z",
+  "fetched": 30
+ },
+ "scrapedduck": {
+  "checked": "2026-11-29T20:32:04Z",
+  "ok": true,
+  "error": null,
+  "success": "2026-11-29T20:32:04Z",
+  "fetched": 76
+ },
+ "gohub": {
+  "checked": "2026-11-29T20:32:04Z",
+  "ok": true,
+  "error": null,
+  "success": "2026-11-29T20:32:04Z",
+  "fetched": 25
+ }
+}

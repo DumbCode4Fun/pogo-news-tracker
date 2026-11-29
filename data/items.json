@@ -1,0 +1,1958 @@
+{
+ "version": 1,
+ "updated": "2026-11-29T20:32:04Z",
+ "items": [
+  {
+   "id": "fe7e43a7fba78ccf",
+   "source": "scrapedduck",
+   "title": "Pokémon Champions Celebration Event 2026",
+   "url": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-08T10:00:00.000",
+    "end": "2026-12-14T20:00:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "fb9334b45684780d",
+   "source": "scrapedduck",
+   "title": "Dynamax Deino during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2026-12-07/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-07T06:00:00.000",
+    "end": "2026-12-07T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "f1bb5afaf0f231c3",
+   "source": "scrapedduck",
+   "title": "Ho-Oh Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20261216/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-16T18:00:00.000",
+    "end": "2026-12-16T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "f0a7ff907419625f",
+   "source": "scrapedduck",
+   "title": "Starly Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
+   "summary": "Pokémon Spotlight Hour · Featured: Starly · Bonus: 2× Catch Stardust",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-10T18:00:00.000",
+    "end": "2026-12-10T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "eef16bdc2c48fe16",
+   "source": "scrapedduck",
+   "title": "Pokémon Champions Celebration 5-star Raid Battles",
+   "url": "https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-battles-december-2026/",
+   "summary": "Raid Battles · Bosses: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, Regidrago",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-09T06:00:00.000",
+    "end": "2026-12-15T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "ed1f0ba8acce7758",
+   "source": "scrapedduck",
+   "title": "Mega Slowbro in Mega Raids",
+   "url": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
+   "summary": "Raid Battles · Bosses: Mega Slowbro",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-02T06:00:00.000",
+    "end": "2026-12-08T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "e5c0c4646e52fd9d",
+   "source": "scrapedduck",
+   "title": "Max Battle Day",
+   "url": "https://leekduck.com/events/max-battle-day-january-2027/",
+   "summary": "Max Battles",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-23T14:00:00.000",
+    "end": "2027-01-23T17:00:00.000",
+    "type": "max-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "da57cdef280323c0",
+   "source": "scrapedduck",
+   "title": "Hatch Day",
+   "url": "https://leekduck.com/events/hatch-day-december-2026/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-26T11:00:00.000",
+    "end": "2026-12-26T17:00:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "d7f99164cc78d150",
+   "source": "scrapedduck",
+   "title": "Minior Showers: Perseids 2027",
+   "url": "https://leekduck.com/events/minior-showers-perseids-2027/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-08-10T17:00:00.000",
+    "end": "2027-08-15T23:59:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "d69eeb5a73a90125",
+   "source": "scrapedduck",
+   "title": "Dynamax Alolan Sandshrew during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2026-12-21/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-21T06:00:00.000",
+    "end": "2026-12-21T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "d1b33ffdb97f812e",
+   "source": "scrapedduck",
+   "title": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2027-01-12T21:00:00.000Z",
+    "end": "2027-01-19T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "cc0ccda64a55f82a",
+   "source": "scrapedduck",
+   "title": "Pokémon GO Tour: Alola - Kaohsiung 2027",
+   "url": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
+   "summary": "Pokémon GO Tour",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-02-18T16:00:00.000Z",
+    "end": "2027-02-21T15:59:59.000Z",
+    "type": "pokemon-go-tour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "c893b0fd85968d62",
+   "source": "scrapedduck",
+   "title": "Daydream Destinations",
+   "url": "https://leekduck.com/events/season-25-daydream-destinations/",
+   "summary": "Season",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-01T10:00:00.000",
+    "end": "2027-03-01T10:00:00.000",
+    "type": "season"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "bf290a56e2323f5e",
+   "source": "scrapedduck",
+   "title": "Bergmite Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
+   "summary": "Pokémon Spotlight Hour · Featured: Bergmite · Bonus: 2× Evolution XP",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-17T18:00:00.000",
+    "end": "2026-12-17T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "bddb35797b176809",
+   "source": "scrapedduck",
+   "title": "Regidrago in 5-star Raid Battles",
+   "url": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
+   "summary": "Raid Battles · Bosses: Regidrago",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-02T06:00:00.000",
+    "end": "2026-12-08T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "ba13bbcd9011d2c8",
+   "source": "scrapedduck",
+   "title": "Dynamax Magikarp during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2026-12-28/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-28T06:00:00.000",
+    "end": "2026-12-28T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "b96ba23fe547a6de",
+   "source": "scrapedduck",
+   "title": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2026-12-15T21:00:00.000Z",
+    "end": "2026-12-22T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "b7fbe201e5e18639",
+   "source": "scrapedduck",
+   "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-2/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2026-12-29T21:00:00.000Z",
+    "end": "2027-01-05T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "b4e5ef188e784ab6",
+   "source": "scrapedduck",
+   "title": "December Community Day 2026",
+   "url": "https://leekduck.com/events/december-communityday2026/",
+   "summary": "Community Day · Featured: Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk, Tinkatink, Piplup, Zorua and 6 more",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-12T14:00:00.000",
+    "end": "2026-12-13T17:00:00.000",
+    "type": "community-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "b05994e7eaa96d9e",
+   "source": "scrapedduck",
+   "title": "Pokémon GO Tour: Alola - Los Angeles 2027",
+   "url": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
+   "summary": "Pokémon GO Tour",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-02-19T08:00:00.000Z",
+    "end": "2027-02-22T07:59:59.000Z",
+    "type": "pokemon-go-tour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "b0284aa3b88adb85",
+   "source": "scrapedduck",
+   "title": "Master League: Mega Edition, Mega Catch Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2027-02-16T21:00:00.000Z",
+    "end": "2027-02-23T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "aae6e1240819ed92",
+   "source": "scrapedduck",
+   "title": "Minior Showers: Eta Aquariids 2027",
+   "url": "https://leekduck.com/events/minior-showers-eta-aquariids-2027/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-05-03T17:00:00.000",
+    "end": "2027-05-08T23:59:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "a5f9191dd26acfcd",
+   "source": "scrapedduck",
+   "title": "Super Mega Raid Day",
+   "url": "https://leekduck.com/events/super-mega-raid-day-january-30-2027/",
+   "summary": "Raid Day",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-30T14:00:00.000",
+    "end": "2027-01-30T17:00:00.000",
+    "type": "raid-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "a5925b070055b0e9",
+   "source": "scrapedduck",
+   "title": "Great League: Mega Edition, Ultra League: Mega Edition, Master League: Mega Edition, and Mega Catch Cup: Great League Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition_mega-catch-cup-great-league-edition/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2027-02-23T21:00:00.000Z",
+    "end": "2027-03-02T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "a09106958cd6df73",
+   "source": "scrapedduck",
+   "title": "Tropical Paradise",
+   "url": "https://leekduck.com/events/tropical-paradise-2026/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-01T10:00:00.000",
+    "end": "2026-12-07T20:00:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "9ede8a2618ff7c02",
+   "source": "scrapedduck",
+   "title": "Tornadus, Thundurus, and Landorus (Therian Formes) in 5-star Raid Battles",
+   "url": "https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026/",
+   "summary": "Raid Battles · Bosses: Tornadus (Therian), Thundurus (Therian), Landorus (Therian)",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-30T06:00:00.000",
+    "end": "2027-01-05T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "91dbd652c89ac2c2",
+   "source": "scrapedduck",
+   "title": "Raid Day",
+   "url": "https://leekduck.com/events/raid-day-february-2027/",
+   "summary": "Raid Day",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-02-13T14:00:00.000",
+    "end": "2027-02-13T17:00:00.000",
+    "type": "raid-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "90f6b61ca08bb8ef",
+   "source": "scrapedduck",
+   "title": "Master League: Mega Edition and Master League | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_master-league/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2027-01-19T21:00:00.000Z",
+    "end": "2027-01-26T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "87622a252248eb76",
+   "source": "scrapedduck",
+   "title": "Minior Showers: Geminids 2026",
+   "url": "https://leekduck.com/events/minior-showers-geminids-2026/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-11T17:00:00.000",
+    "end": "2026-12-16T23:59:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "8539449c23d58b5b",
+   "source": "scrapedduck",
+   "title": "Pokémon GO Tour: Alola - Global 2027",
+   "url": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
+   "summary": "Pokémon GO Tour",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-02-27T00:00:00.000",
+    "end": "2027-02-28T23:59:59.000",
+    "type": "pokemon-go-tour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "839fe6fe7a5a21f2",
+   "source": "scrapedduck",
+   "title": "Lugia in 5-star Raid Battles",
+   "url": "https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/",
+   "summary": "Raid Battles · Bosses: Lugia",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-23T06:00:00.000",
+    "end": "2026-12-29T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "8140a5e8bb55f7d6",
+   "source": "scrapedduck",
+   "title": "Tornadus (Therian Forme), Thundurus (Therian Forme), and Landorus (Therian Forme) Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20261230/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-30T18:00:00.000",
+    "end": "2026-12-30T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "748c23a892df1c43",
+   "source": "scrapedduck",
+   "title": "Great League: Mega Edition and Master League | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_master-league/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2027-02-02T21:00:00.000Z",
+    "end": "2027-02-09T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "6aef99e24a349e1b",
+   "source": "scrapedduck",
+   "title": "Gigantamax Inteleon Max Battle Day",
+   "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-2026/",
+   "summary": "Max Battles",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-05T14:00:00.000",
+    "end": "2026-12-05T17:00:00.000",
+    "type": "max-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "5a45862f90755fb8",
+   "source": "scrapedduck",
+   "title": "Mega Falinks in Mega Raids",
+   "url": "https://leekduck.com/events/mega-falinks-in-mega-raids-december-2026/",
+   "summary": "Raid Battles · Bosses: Mega Falinks",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-30T06:00:00.000",
+    "end": "2027-01-05T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "56dc5058ae90533e",
+   "source": "scrapedduck",
+   "title": "Shadow Dialga in Shadow Raids",
+   "url": "https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026/",
+   "summary": "Raid Battles · Bosses: Dialga",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-02T06:00:00.000",
+    "end": "2027-01-05T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "550ba921e9494b99",
+   "source": "scrapedduck",
+   "title": "GO Pass: December",
+   "url": "https://leekduck.com/events/go-pass-december-2026/",
+   "summary": "GO Pass",
+   "label": "Official",
+   "topic": "Shop",
+   "published": null,
+   "event": {
+    "start": "2026-12-01T10:00:00.000",
+    "end": "2027-01-05T10:00:00.000",
+    "type": "go-pass"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "5092dd1be5b22a61",
+   "source": "scrapedduck",
+   "title": "Great League: Mega Edition and Fighting Cup: Great League Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-league-edition/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2027-01-05T21:00:00.000Z",
+    "end": "2027-01-12T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "4ee8558047f6ea03",
+   "source": "scrapedduck",
+   "title": "Clefable Super Mega Raid Day",
+   "url": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
+   "summary": "Raid Day",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": null,
+    "end": null,
+    "type": "raid-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "4e8b7b5eb837fab4",
+   "source": "scrapedduck",
+   "title": "February Community Day",
+   "url": "https://leekduck.com/events/february-communityday2027/",
+   "summary": "Community Day",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-02-06T14:00:00.000",
+    "end": "2027-02-06T17:00:00.000",
+    "type": "community-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "4d6cac4441b56ef2",
+   "source": "scrapedduck",
+   "title": "Raid Day",
+   "url": "https://leekduck.com/events/raid-day-december-2026/",
+   "summary": "Raid Day",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-19T14:00:00.000",
+    "end": "2026-12-19T17:00:00.000",
+    "type": "raid-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "4c872bfaaf633e35",
+   "source": "scrapedduck",
+   "title": "Super Mega Raid Day",
+   "url": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
+   "summary": "Raid Day",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-09T14:00:00.000",
+    "end": "2027-01-09T17:00:00.000",
+    "type": "raid-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "4bd87ab04d3cc48c",
+   "source": "scrapedduck",
+   "title": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2026-12-08T21:00:00.000Z",
+    "end": "2026-12-15T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "4b1687a29eea69f3",
+   "source": "scrapedduck",
+   "title": "New Year's 2027",
+   "url": "https://leekduck.com/events/new-years-2027/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-29T10:00:00.000",
+    "end": "2027-01-04T20:00:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "4614218e70b4e997",
+   "source": "scrapedduck",
+   "title": "Wimpod Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
+   "summary": "Pokémon Spotlight Hour · Featured: Wimpod · Bonus: 2× Transfer Candy",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-03T18:00:00.000",
+    "end": "2026-12-03T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "3e1c8d04fd3c65c6",
+   "source": "scrapedduck",
+   "title": "Mega Gengar in Mega Raids",
+   "url": "https://leekduck.com/events/mega-gengar-in-mega-raids-december-2026/",
+   "summary": "Raid Battles · Bosses: Mega Gengar",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-09T06:00:00.000",
+    "end": "2026-12-15T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "3c1dc2ef010eb7d8",
+   "source": "scrapedduck",
+   "title": "Mega Glalie in Mega Raids",
+   "url": "https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/",
+   "summary": "Raid Battles · Bosses: Mega Glalie",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-23T06:00:00.000",
+    "end": "2026-12-29T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "3b5f71e01f467e01",
+   "source": "scrapedduck",
+   "title": "Lugia Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20261223/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-23T18:00:00.000",
+    "end": "2026-12-23T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "3abdd3d7995add90",
+   "source": "scrapedduck",
+   "title": "Dynamax Cryogonal during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2026-11-30/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-11-30T06:00:00.000",
+    "end": "2026-11-30T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "35df47b7636da623",
+   "source": "scrapedduck",
+   "title": "Choose Your Path: Daydream Destinations (February 16, 2027)",
+   "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/",
+   "summary": "Choose Your Path",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-02-16T10:00:00.000",
+    "end": "2027-02-21T20:00:00.000",
+    "type": "choose-your-path"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "35c81354c8db6dec",
+   "source": "scrapedduck",
+   "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-3/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2027-01-26T21:00:00.000Z",
+    "end": "2027-02-02T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "3595cd56fc81cc8f",
+   "source": "scrapedduck",
+   "title": "January Community Day",
+   "url": "https://leekduck.com/events/january-communityday2027/",
+   "summary": "Community Day",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-16T14:00:00.000",
+    "end": "2027-01-16T17:00:00.000",
+    "type": "community-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "2ee0351028225bd9",
+   "source": "scrapedduck",
+   "title": "Ho-Oh in 5-star Raid Battles",
+   "url": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
+   "summary": "Raid Battles · Bosses: Ho-Oh",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-16T06:00:00.000",
+    "end": "2026-12-22T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "2b658c9b3726bbdb",
+   "source": "scrapedduck",
+   "title": "January Community Day Classic",
+   "url": "https://leekduck.com/events/january-communitydayclassic2027/",
+   "summary": "Community Day",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-02T14:00:00.000",
+    "end": "2027-01-02T17:00:00.000",
+    "type": "community-day"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "2a6902b74734022c",
+   "source": "scrapedduck",
+   "title": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2026-12-01T21:00:00.000Z",
+    "end": "2026-12-08T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "294d02ef0986b2b6",
+   "source": "scrapedduck",
+   "title": "Ultra League: Mega Edition, Love Cup: Great League Edition, and 2027 GO EUIC Cup | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-league-edition_2027-go-euic-cup/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2027-02-09T21:00:00.000Z",
+    "end": "2027-02-16T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "25c258813c74754a",
+   "source": "scrapedduck",
+   "title": "Choose Your Path: Daydream Destinations (January 12, 2027)",
+   "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-12/",
+   "summary": "Choose Your Path",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-12T10:00:00.000",
+    "end": "2027-01-18T20:00:00.000",
+    "type": "choose-your-path"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "21572213b2542652",
+   "source": "scrapedduck",
+   "title": "Regidrago Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20261202/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-02T18:00:00.000",
+    "end": "2026-12-02T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "1cf9818893653300",
+   "source": "scrapedduck",
+   "title": "Master League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
+   "url": "https://leekduck.com/events/gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-league-edition/",
+   "summary": "GO Battle League",
+   "label": "Official",
+   "topic": "Features",
+   "published": null,
+   "event": {
+    "start": "2026-12-22T21:00:00.000Z",
+    "end": "2026-12-29T21:00:00.000Z",
+    "type": "go-battle-league"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "1c230b37e922b662",
+   "source": "scrapedduck",
+   "title": "Minior Showers: Southern Delta Aquariids 2027",
+   "url": "https://leekduck.com/events/minior-showers-southern-delta-aquariids-2027/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-07-28T17:00:00.000",
+    "end": "2027-08-02T23:59:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "1beb49f42d1a3010",
+   "source": "scrapedduck",
+   "title": "Mega Skarmory in Mega Raids",
+   "url": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
+   "summary": "Raid Battles · Bosses: Mega Skarmory",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-16T06:00:00.000",
+    "end": "2026-12-22T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "1ab11818ecbb6a6f",
+   "source": "scrapedduck",
+   "title": "Winter Holiday 2026",
+   "url": "https://leekduck.com/events/winter-holiday-2026/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-22T10:00:00.000",
+    "end": "2026-12-28T20:00:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "18616dfb93c4f1fc",
+   "source": "scrapedduck",
+   "title": "Delibird Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
+   "summary": "Pokémon Spotlight Hour · Featured: Delibird · Bonus: 2× Catch XP",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-24T18:00:00.000",
+    "end": "2026-12-24T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "1466c086ec0dc3bc",
+   "source": "scrapedduck",
+   "title": "Unannounced Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20261209/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-09T18:00:00.000",
+    "end": "2026-12-09T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "12a02c6cff132292",
+   "source": "scrapedduck",
+   "title": "Plusle and Minun Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2026-12-31/",
+   "summary": "Pokémon Spotlight Hour · Featured: Plusle, Minun · Bonus: 2× Catch Candy",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-31T18:00:00.000",
+    "end": "2026-12-31T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "122aa05c1224a506",
+   "source": "scrapedduck",
+   "title": "Choose Your Path: Daydream Destinations (January 26, 2027)",
+   "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-01-26/",
+   "summary": "Choose Your Path",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-26T10:00:00.000",
+    "end": "2027-02-01T20:00:00.000",
+    "type": "choose-your-path"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "09c393d2ff8b1a7a",
+   "source": "scrapedduck",
+   "title": "Dynamax Eevee during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2026-12-14/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-12-14T06:00:00.000",
+    "end": "2026-12-14T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "046fcdda4a1a5f35",
+   "source": "scrapedduck",
+   "title": "Choose Your Path: Daydream Destinations (December 15, 2026)",
+   "url": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
+   "summary": "Choose Your Path",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-15T10:00:00.000",
+    "end": "2026-12-21T20:00:00.000",
+    "type": "choose-your-path"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T20:13:57Z"
+  },
+  {
+   "id": "026ffe428b9f4d2e",
+   "source": "gohub",
+   "title": "This Week in Pokémon GO (November 30–December 6, 2026): Pyukumuku and Shiny Gigantamax Inteleon Debut",
+   "url": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-november-30-december-6-2026-pyukumuku-and-shiny-gigantamax-inteleon-debut/",
+   "summary": "Pyukumuku makes its Pokémon GO debut on Tuesday, December 1, when Tropical Paradise opens the Daydream Destinations season. Look for it in three-star raids and the event GO Pass. On Saturday, December 5, Gigantamax Inteleon returns to Power Spots for Max Battle Day. For the…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-29T17:30:05Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T17:30:05Z"
+  },
+  {
+   "id": "93c7d54188e0edec",
+   "source": "gohub",
+   "title": "Pokémon GO December 2026 Events, Raids & Spotlight Hours",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-december-2026-events/",
+   "summary": "The Pokémon GO December 2026 events schedule is here! December’s featured Pokémon include Mega Gengar, Ho-Oh and Shadow Dialga. A variety of Pokémon will be featured throughout the month, and there are plenty of in-game events to look forward to! Here are all the major events…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-29T16:55:17Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-29T16:55:17Z"
+  },
+  {
+   "id": "807e42a2b3d70dd4",
+   "source": "gohub",
+   "title": "Super Mega Clefable Raid Day",
+   "url": "https://pokemongohub.net/post/event/super-mega-clefable-raid-day/",
+   "summary": "Mega Clefable debuts during Clefable Super Mega Raid Day on Saturday, November 28, 2026, from 2:00 p.m. to 5:00 p.m. local time. Mega Clefable appears in Super Mega Raids with an increased chance to be Shiny, and you can get up to six free Raid Passes from Gyms. Clefable caught…",
+   "label": "Rumor / analysis",
+   "topic": "Raids",
+   "published": "2026-11-28T05:00:11Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-28T05:00:11Z"
+  },
+  {
+   "id": "b5f9fbf6d1f890e4",
+   "source": "gohub",
+   "title": "Super Mega Clefable Raid Guide",
+   "url": "https://pokemongohub.net/post/guide/super-mega-clefable-raid-guide/",
+   "summary": "Mega Clefable is a Fairy and Flying type Super Mega Raid boss. Best Mega Clefable raid counters include powerful Electric, Ice, Poison, Rock, and Steel types, with a mixed range of different counters available to help you defeat it. The Mega Raid Boss is always catchable in its…",
+   "label": "Rumor / analysis",
+   "topic": "Raids",
+   "published": "2026-11-28T04:55:45Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-28T04:55:45Z"
+  },
+  {
+   "id": "111ed193548b699e",
+   "source": "gohub",
+   "title": "Is Mega Clefable any good for Pokémon GO Raids?",
+   "url": "https://pokemongohub.net/post/meta/is-mega-clefable-any-good-for-pokemon-go-raids/",
+   "summary": "The first Fairy Mega Evolution of the +Charged Attack era zooms into Pokémon GO in the form of Mega Clefable on its Super Mega Raid Day, and the community is abuzz about its usage. Recent debuts like Mega Chandelure were instant hits, since the base form already enjoys a…",
+   "label": "Rumor / analysis",
+   "topic": "Raids",
+   "published": "2026-11-28T04:50:36Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-28T04:50:36Z"
+  },
+  {
+   "id": "d431c7f0dcc5457c",
+   "source": "gohub",
+   "title": "A PvP Analysis on the GBL Season 29 Move Rebalance – Part 1: Redistributed Moves",
+   "url": "https://pokemongohub.net/post/pvp/a-pvp-analysis-on-the-gbl-season-29-move-rebalance-part-1-redistributed-moves/",
+   "summary": "Here we go again, Pokéfriends… another new season, another new move rebalance! No time to waste… let’s get right into it with all the redistributed moves of GBL Season 29. Let’s start with the move being handed out to more new recipients than any other in this update: CHILLING…",
+   "label": "Rumor / analysis",
+   "topic": "Features",
+   "published": "2026-11-27T15:31:28Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-27T15:31:28Z"
+  },
+  {
+   "id": "672d48686fabc0ff",
+   "source": "official",
+   "title": "The Secret Agent Pokémon is on a big mission. Report for duty on Gigantamax Inteleon Max Battle Day!",
+   "url": "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Raids",
+   "published": "2026-11-26T00:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-26T00:00:00Z"
+  },
+  {
+   "id": "99a74110937b8a1f",
+   "source": "gohub",
+   "title": "Gigantamax Inteleon Max Battle Day: Shiny Debut & Bonuses",
+   "url": "https://pokemongohub.net/post/event/gigantamax-inteleon-max-battle-day-december-2026/",
+   "summary": "Gigantamax Inteleon returns to Pokémon GO for a Max Battle Day on Saturday, December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time. For the first time, you could encounter a Shiny Gigantamax Inteleon after winning a six-star Max Battle! All Power Spots will host Gigantamax…",
+   "label": "Rumor / analysis",
+   "topic": "Raids",
+   "published": "2026-11-25T23:54:42Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-25T23:54:42Z"
+  },
+  {
+   "id": "db7042949b0d6752",
+   "source": "official",
+   "title": "Get ready for the Pokémon Champions Celebration Event!",
+   "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-25T21:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-25T21:00:00Z"
+  },
+  {
+   "id": "ed1482bc5184779e",
+   "source": "official",
+   "title": "Make a splash during the Tropical Paradise event in Pokémon GO!",
+   "url": "https://pokemongo.com/news/tropical-paradise-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-25T18:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-25T18:00:00Z"
+  },
+  {
+   "id": "f64aa2a66e942788",
+   "source": "gohub",
+   "title": "Tropical Paradise Brings Pyukumuku and Super Max Mega Slowbro to Pokémon GO",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-tropical-paradise-2026/",
+   "summary": "Pokémon GO’s Tropical Paradise event runs from Tuesday, December 1, at 10:00 a.m. to Monday, December 7, 2026, at 8:00 p.m. local time. Pyukumuku makes its Pokémon GO debut in three-star raids and through the event GO Pass, and you might encounter a Shiny one! Mega Slowbro…",
+   "label": "Rumor / analysis",
+   "topic": "Pokémon",
+   "published": "2026-11-25T17:54:53Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-25T17:54:53Z"
+  },
+  {
+   "id": "69a5be23e1e7521b",
+   "source": "gohub",
+   "title": "Noibat Spotlight Hour: Last Minute Guide (November 2026)",
+   "url": "https://pokemongohub.net/post/tips-and-tricks/noibat-spotlight-hour-last-minute-guide-november-2026/",
+   "summary": "Pokémon Spotlight Hour will feature a different Pokémon and a special bonus for one hour at 6:00 p.m. local time on Thursdays during the month of November. Noibat Spotlight Hour takes place on November 26th, 2026, from 6:00 to 7:00 pm local time, with a bonus of 2x catch candy…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-25T10:48:36Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-25T10:48:36Z"
+  },
+  {
+   "id": "e369fe318124a658",
+   "source": "scrapedduck",
+   "title": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
+   "url": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
+   "summary": "Raid Battles · Bosses: Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed)",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-11-25T06:00:00.000",
+    "end": "2026-12-01T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-25T06:00:00Z"
+  },
+  {
+   "id": "97174731f0755640",
+   "source": "scrapedduck",
+   "title": "Mega Metagross in Mega Raids",
+   "url": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
+   "summary": "Raid Battles · Bosses: Mega Metagross",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-11-25T06:00:00.000",
+    "end": "2026-12-01T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-25T06:00:00Z"
+  },
+  {
+   "id": "c93ac05e9f8a6c68",
+   "source": "official",
+   "title": "Explore freely with Choose Your Path Timed Research during Daydream Destinations!",
+   "url": "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-25T00:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-25T00:00:00Z"
+  },
+  {
+   "id": "8e71e251f65db36e",
+   "source": "gohub",
+   "title": "Daydream Destinations: Choose Your Path Timed Research Dates",
+   "url": "https://pokemongohub.net/post/research/daydream-destinations-choose-your-path-timed-research/",
+   "summary": "Choose Your Path Timed Research returns to non-event weeks in Pokémon GO during the season of Daydream Destinations, letting Trainers experience the game in the way they want! Through the Choose Your Path Timed Research, you’ll get the option to pick one of three paths…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-24T23:55:40Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T23:55:40Z"
+  },
+  {
+   "id": "5acd21cc33b84750",
+   "source": "official",
+   "title": "Egg-citing rewards await in GO Pass: December!",
+   "url": "https://pokemongo.com/news/go-pass-december-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Shop",
+   "published": "2026-11-24T21:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T21:00:00Z"
+  },
+  {
+   "id": "8668627973c1ce36",
+   "source": "gohub",
+   "title": "Pokémon GO December 2026 GO Pass: Kyurem, Deluxe Rewards, and Milestone Bonuses",
+   "url": "https://pokemongohub.net/post/guide/pokemon-go-december-2026-go-pass/",
+   "summary": "Pokémon GO’s December 2026 GO Pass and GO Pass Deluxe feature an encounter with Kyurem, a Timed Incubator with the Deluxe upgrade, and bonuses for Friendship, Gifts, Daily Adventure Incense, and Egg hatches. This is the first monthly GO Pass of the Daydream Destinations season…",
+   "label": "Rumor / analysis",
+   "topic": "Shop",
+   "published": "2026-11-24T20:55:53Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T20:55:53Z"
+  },
+  {
+   "id": "e566e4a30a7bfd26",
+   "source": "gohub",
+   "title": "Paid Gifts are Coming to Pokémon GO",
+   "url": "https://pokemongohub.net/post/news/paid-gifts-are-coming-to-pokemon-go/",
+   "summary": "Pokémon GO is rolling out a new feature, paid gifts, with select regions testing to begin with. Pokémon GO Trainers in Australia, Germany, South Korea, Mexico, and France will have initial access to an expanded list of items that can be sent as paid gifts to friends, family…",
+   "label": "Rumor / analysis",
+   "topic": "Shop",
+   "published": "2026-11-24T19:09:22Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T19:09:22Z"
+  },
+  {
+   "id": "3109f1c79c629275",
+   "source": "official",
+   "title": "December 2026 Content Update",
+   "url": "https://pokemongo.com/news/monthly-content-update-dec2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Features",
+   "published": "2026-11-24T18:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T18:00:00Z"
+  },
+  {
+   "id": "d23b19b79ab2f97f",
+   "source": "official",
+   "title": "GO Battle League: Daydream Destinations Update",
+   "url": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+   "summary": "",
+   "label": "Official",
+   "topic": "Features",
+   "published": "2026-11-24T14:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T14:00:00Z"
+  },
+  {
+   "id": "0b89534b901bc4c6",
+   "source": "gohub",
+   "title": "Pokémon GO Daydream Destinations Season Guide",
+   "url": "https://pokemongohub.net/post/guide/daydream-destinations-season/",
+   "summary": "Get ready for Pokémon GO’s Daydream Destinations Season! Running from December 1, 2026, at 10:00 a.m. to March 1, 2027, at 10:00 a.m. local time, this incredible season focuses on the Alola region, Pokémon GO Tour: Alola, new Dynamax Pokémon, new Mega Pokémon and more! Don’t…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-24T13:55:38Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T13:55:38Z"
+  },
+  {
+   "id": "3843b45e5b0873fb",
+   "source": "gohub",
+   "title": "GO Battle League Daydream Destinations Update",
+   "url": "https://pokemongohub.net/post/guide/gbl-daydream-destinations-update/",
+   "summary": "The GO Battle League: Daydream Destinations Season runs from December 1, 2026, to March 2, 2027, bringing Mega-Evolved Pokémon into more leagues and introducing a new lineup of themed Cups. For events and bonuses outside the league, see our Daydream Destinations season guide…",
+   "label": "Rumor / analysis",
+   "topic": "Features",
+   "published": "2026-11-24T13:54:39Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T13:54:39Z"
+  },
+  {
+   "id": "e1d2e7637e78a3ff",
+   "source": "scrapedduck",
+   "title": "Twilight Wishes",
+   "url": "https://leekduck.com/events/twilight-wishes-2026/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-11-24T10:00:00.000",
+    "end": "2026-11-30T20:00:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T10:00:00Z"
+  },
+  {
+   "id": "da68757a094a8e8a",
+   "source": "gohub",
+   "title": "Pokémon GO Twilight Wishes (2026)",
+   "url": "https://pokemongohub.net/post/event/twilight-wishes-2026/",
+   "summary": "Pokémon GO’s Twilight Wishes event runs from November 24 at 10:00 a.m. to November 30, 2026, at 8:00 p.m. local time, bringing back Sun Scarf Espeon and Moon Scarf Umbreon alongside Sun Crown and Moon Crown Pikachu! The event closes out the Twilight Trails Season with increased…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-24T08:55:29Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T08:55:29Z"
+  },
+  {
+   "id": "084cf4343e8cef10",
+   "source": "official",
+   "title": "Share the joy with paid gifts coming to Pokémon GO!",
+   "url": "https://pokemongo.com/news/paid-gifts-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Shop",
+   "published": "2026-11-24T00:28:36Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-24T00:28:36Z"
+  },
+  {
+   "id": "008bd15db9ed9106",
+   "source": "gohub",
+   "title": "Twilight Wishes: Your Go-To PvE Guide",
+   "url": "https://pokemongohub.net/post/meta/twilight-wishes-your-go-to-pve-guide/",
+   "summary": "Welcome Trainers! As the Twilight Trails Season draws to an end, the Twilight Wishes Event is set to close it out. This event gives Trainers a good opportunity to catch up on some encounters they may have missed out on during the season. It is a nice end to the season, bringing…",
+   "label": "Rumor / analysis",
+   "topic": "Pokémon",
+   "published": "2026-11-23T18:11:20Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-23T18:11:20Z"
+  },
+  {
+   "id": "2aebdbf70857e297",
+   "source": "gohub",
+   "title": "This Week in Pokémon GO (November 23-29): Mega Clefable, Deoxys Raids, and Noibat Spotlight Hour",
+   "url": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-november-23-29-2026/",
+   "summary": "The week of November 23–29, 2026 starts with Dynamax Espurr’s debut on Monday. Twilight Wishes brings back Sun Scarf Espeon and Moon Scarf Umbreon on Tuesday, and all four Deoxys formes and Mega Metagross take over raids on Wednesday. Saving up for Noivern? Catch Noibat on…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-22T13:09:33Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-22T13:09:33Z"
+  },
+  {
+   "id": "3f82309cf0c75f08",
+   "source": "gohub",
+   "title": "Dynamax Espurr Max Monday: Event Guide",
+   "url": "https://pokemongohub.net/post/event/dynamax-espurr-max-monday-event-guide/",
+   "summary": "Espurr Max Monday takes place on Monday, November 23, 2026, from 6:00 a.m. to 7:00 p.m. local time, when Espurr will be appearing in Power Spots. This Max Monday is the fourth in November and it is the debut of Dynamax Espurr! Dynamax Espurr is a Psychic type, which means it is…",
+   "label": "Rumor / analysis",
+   "topic": "Raids",
+   "published": "2026-11-22T09:50:55Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-22T09:50:55Z"
+  },
+  {
+   "id": "fe794ab825f18e95",
+   "source": "gohub",
+   "title": "A (Spending) Guide For Eternatus – The Most Expensive Pokémon In Pokémon GO",
+   "url": "https://pokemongohub.net/post/article/a-spending-guide-for-eternatus-the-most-expensive-pokemon-in-pokemon-go/",
+   "summary": "Eternamax Eternatus DragonPoison If I say that there is a certain Pokémon in Pokémon GO that can cost almost as much as a brand new Nintendo Switch, you might call me wild. Guess what? Wild happened last year, and wild is returning much worse this year. Eternamax Eternatus made…",
+   "label": "Rumor / analysis",
+   "topic": "Pokémon",
+   "published": "2026-11-22T09:42:39Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-22T09:42:39Z"
+  },
+  {
+   "id": "1de75544be40344f",
+   "source": "gohub",
+   "title": "Eternatus Eternamax Battle Day (November 2026)",
+   "url": "https://pokemongohub.net/post/event/eternatus-eternamax-battle-day-november-2026/",
+   "summary": "During Pokémon GO’s Dynamax Trails event Eternatus Eternamax makes their return to Max Battles in Pokémon GO on Saturday 21st November 2026, from 11am to 2pm. The event features the following bonuses: Prepare for the biggest battles of Pokémon GO as Eternamax Eternatus darkens…",
+   "label": "Rumor / analysis",
+   "topic": "Raids",
+   "published": "2026-11-21T07:00:10Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-21T07:00:10Z"
+  },
+  {
+   "id": "3e384b0235584ddb",
+   "source": "gohub",
+   "title": "Pawniard Community Day (November 2026)",
+   "url": "https://pokemongohub.net/post/event/pawniard-community-day-november-2026/",
+   "summary": "The November 2026 Community Day features Pawniard, the Sharp Blade Pokémon! Join the event on Saturday, November 21, 2026, from 2:00 p.m. to 5:00 p.m. local time to enjoy 1/4 Egg Hatch Distance, increased Pawniard spawns, and a chance to encounter Shiny Pawniard! Evolve Bisharp…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-21T07:00:07Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-21T07:00:07Z"
+  },
+  {
+   "id": "181ec68cd0993e37",
+   "source": "gohub",
+   "title": "How to Beat Eternamax Eternatus: Best Counters and Guide",
+   "url": "https://pokemongohub.net/post/guide/how-to-beat-eternamax-eternatus-best-counters-guide/",
+   "summary": "Eternamax Eternatus is a Tier 6 Max Battle in Pokémon GO. It will cost 800 Max Particles to participate in this Max Battle, which will only be consumed if you defeat Eternamax Eternatus successfully. Being a Poison and Dragon type, it is weak to Ice, Dragon, Psychic and Ground…",
+   "label": "Rumor / analysis",
+   "topic": "Raids",
+   "published": "2026-11-21T07:00:05Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-21T07:00:05Z"
+  },
+  {
+   "id": "db218ba6a2be4ce0",
+   "source": "official",
+   "title": "Celebrate the year with every Pokémon from Community Days in 2026!",
+   "url": "https://pokemongo.com/news/community-day-december-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-20T18:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-20T18:00:00Z"
+  },
+  {
+   "id": "e8ae3897e084a527",
+   "source": "gohub",
+   "title": "Pokémon GO December 2026 Community Day: All featured Pokémon, Bonuses & Exclusive Moves",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-december-2026-community-day/",
+   "summary": "Pokémon GO December 2026 Community Day takes place Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time and features all of the Community Day Pokémon from 2026. As in past years, two sets of Pokémon will be featured each day of the…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-20T17:55:06Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-20T17:55:06Z"
+  },
+  {
+   "id": "d8acb34bb99f4f8c",
+   "source": "gohub",
+   "title": "ANA Launches Blue Pokémon Jet for Pokémon’s 30th Anniversary",
+   "url": "https://pokemongohub.net/post/event/ana-launches-blue-pokemon-jet-for-pokemons-30th-anniversary/",
+   "summary": "Pokémon GO and Japanese airline ANA (All Nippon Airways Co., Ltd) are teaming up for a new series of airport events celebrating the launch of the Blue Pokémon Jet, part of Pokémon’s 30th anniversary celebrations. Selected airports across Japan will feature special ANA-themed…",
+   "label": "Rumor / analysis",
+   "topic": "Events",
+   "published": "2026-11-20T13:24:46Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-20T13:24:46Z"
+  },
+  {
+   "id": "3b4408f193c61db1",
+   "source": "official",
+   "title": "Celebrate the launch of the Blue Pokémon Jet: Take flight on a new adventure through the ANA and Pokémon GO partnership!",
+   "url": "https://pokemongo.com/news/2026_ana_blue",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-20T02:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-20T02:00:00Z"
+  },
+  {
+   "id": "51525a6d30a3e684",
+   "source": "scrapedduck",
+   "title": "Pokémon GO and Duolingo Timed Research",
+   "url": "https://leekduck.com/events/duolingo-timed-research-2026/",
+   "summary": "Timed Research",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-11-17T10:00:00.000",
+    "end": "2026-12-31T23:59:00.000",
+    "type": "timed-research"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-17T10:00:00Z"
+  },
+  {
+   "id": "6d9aed141fbe30c5",
+   "source": "official",
+   "title": "Catch a new language with Pokémon GO and Duolingo!",
+   "url": "https://pokemongo.com/news/duolingo-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-17T01:05:54Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-17T01:05:54Z"
+  },
+  {
+   "id": "d8820f36e4bc58b8",
+   "source": "official",
+   "title": "Watch and earn rewards from the 2027 Pokémon Latin America International Championships",
+   "url": "https://pokemongo.com/news/latin-america-international-championships-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-16T21:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-16T21:00:00Z"
+  },
+  {
+   "id": "6e0074c1a2f8a7e0",
+   "source": "official",
+   "title": "Avatar items from the Crocs Pokémon collection are coming to Pokémon GO!",
+   "url": "https://pokemongo.com/news/pokemon-crocs-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Shop",
+   "published": "2026-11-16T16:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-16T16:00:00Z"
+  },
+  {
+   "id": "3c66d6cb42ab1ae1",
+   "source": "scrapedduck",
+   "title": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
+   "url": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
+   "summary": "Raid Battles · Bosses: Tornadus (Incarnate)",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2026-11-16T06:00:00.000",
+    "end": "2026-12-01T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-16T06:00:00Z"
+  },
+  {
+   "id": "ad334f8c45e26df0",
+   "source": "official",
+   "title": "Notice Regarding Gameplay in Osaka During Pokémon GO Wild Area: Global",
+   "url": "https://pokemongo.com/news/gowildarea-global-2026-osaka-gameplay-update",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-11T11:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-11T11:00:00Z"
+  },
+  {
+   "id": "7de69e6d7dda928e",
+   "source": "official",
+   "title": "Save the dates for next Season’s Community Days!",
+   "url": "https://pokemongo.com/news/save-the-date-s25",
+   "summary": "",
+   "label": "Official tease",
+   "topic": "Events",
+   "published": "2026-11-09T18:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-09T18:00:00Z"
+  },
+  {
+   "id": "c470ba4a5788e837",
+   "source": "official",
+   "title": "Get double the PokéCoin bonus with our Black Friday sale!",
+   "url": "https://pokemongo.com/news/black-friday-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Shop",
+   "published": "2026-11-09T01:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-09T01:00:00Z"
+  },
+  {
+   "id": "da8d06bb7246d22c",
+   "source": "official",
+   "title": "This weekend only! Log in November 6–8 for free Timed Research featuring Gigantamax Machamp!",
+   "url": "https://pokemongo.com/news/gowildarea-2026-timed-research",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-06T18:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-06T18:00:00Z"
+  },
+  {
+   "id": "b2070f563fdb3586",
+   "source": "official",
+   "title": "Friday experience update for Pokémon GO Wild Area: Mexico City",
+   "url": "https://pokemongo.com/news/gowildarea-mexicocity-friday-update",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-06T02:29:59Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-06T02:29:59Z"
+  },
+  {
+   "id": "622d0bce32307e5e",
+   "source": "official",
+   "title": "Dance under the moonlight during Clefable Super Mega Raid Day!",
+   "url": "https://pokemongo.com/news/clefable-super-mega-raid-day-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Raids",
+   "published": "2026-11-05T18:52:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-05T18:52:00Z"
+  },
+  {
+   "id": "2fc0b87a38f9021f",
+   "source": "official",
+   "title": "Get ready for Pokémon GO Wild Area 2026: Global Community meetups in the Asia-Pacific region!",
+   "url": "https://pokemongo.com/news/community-meetups-go-wild-area-2026-details-asia-pacific",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-04T23:59:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-04T23:59:00Z"
+  },
+  {
+   "id": "9fd100bd47381546",
+   "source": "official",
+   "title": "Discover more of the city during Pokémon GO Wild Area: Mexico City",
+   "url": "https://pokemongo.com/news/gowa_cdmx_additional_info",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-03T16:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-03T16:00:00Z"
+  },
+  {
+   "id": "14e547b3529b644d",
+   "source": "scrapedduck",
+   "title": "GO Pass: November",
+   "url": "https://leekduck.com/events/go-pass-november-2026/",
+   "summary": "GO Pass",
+   "label": "Official",
+   "topic": "Shop",
+   "published": null,
+   "event": {
+    "start": "2026-11-03T10:00:00.000",
+    "end": "2026-12-01T10:00:00.000",
+    "type": "go-pass"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-03T10:00:00Z"
+  },
+  {
+   "id": "f083376a8a7cffea",
+   "source": "official",
+   "title": "Discover new city adventures starting today! All Trainers can join brand-new Pokémon GO Stamp Rallies in Sendai • Tohoku, Japan, and Mexico City, Mexico.",
+   "url": "https://pokemongo.com/news/forever-stamp-rally-go-wild-area-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-03T00:00:08Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-03T00:00:08Z"
+  },
+  {
+   "id": "f7900348b28d5c47",
+   "source": "official",
+   "title": "Get ready for Pokémon GO Wild Area 2026 with Pokémon backgrounds on your Trainer profile, new avatar items, and more exciting details!",
+   "url": "https://pokemongo.com/news/get-ready-for-gowildarea-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-03T00:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-03T00:00:00Z"
+  },
+  {
+   "id": "2801d2be63e1b3fa",
+   "source": "official",
+   "title": "The Explorer Gadget evolves!",
+   "url": "https://pokemongo.com/news/pgo-explorer-gadget-2026-update",
+   "summary": "",
+   "label": "Official",
+   "topic": "Items",
+   "published": "2026-11-02T21:02:21Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-02T21:02:21Z"
+  },
+  {
+   "id": "9833edec0f8f0c10",
+   "source": "official",
+   "title": "Gather beneath a starry sky during Twilight Wishes!",
+   "url": "https://pokemongo.com/news/twilight-wishes-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-02T18:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-11-02T18:00:00Z"
+  },
+  {
+   "id": "3dad219cfaecd4c4",
+   "source": "official",
+   "title": "Pokémon Center BANGKOK Opens!",
+   "url": "https://pokemongo.com/news/pokemon-center-bangkok-opens-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-10-29T03:26:15Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-10-29T03:26:15Z"
+  },
+  {
+   "id": "7282204a7beebe03",
+   "source": "official",
+   "title": "All roads lead to Eternatus’s return during the Dynamax Trails event!",
+   "url": "https://pokemongo.com/news/dynamax-trails-eternamax-eternatus-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-10-28T17:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-10-28T17:00:00Z"
+  },
+  {
+   "id": "426317732e888868",
+   "source": "official",
+   "title": "Find your community in Europe during Pokémon GO Wild Area: Global!",
+   "url": "https://pokemongo.com/news/gowa-global-europe-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-10-26T16:54:16Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-10-26T16:54:16Z"
+  },
+  {
+   "id": "059ad59722945cc1",
+   "source": "official",
+   "title": "GO Wild Area Event Stamp Rallies Clarification",
+   "url": "https://pokemongo.com/news/go-wild-area-stamp-rally-details-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-10-22T23:03:26Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-10-22T23:03:26Z"
+  },
+  {
+   "id": "992022addea6aea3",
+   "source": "official",
+   "title": "November 2026 Community Day: Pawniard",
+   "url": "https://pokemongo.com/news/communityday-november-2026-pawniard",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-10-21T17:00:00Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-10-21T17:00:00Z"
+  },
+  {
+   "id": "4ab3fa2c0b0c42cb",
+   "source": "scrapedduck",
+   "title": "adidas × Pokémon Timed Research",
+   "url": "https://leekduck.com/events/pokemon-x-adidas-2026/",
+   "summary": "Research · Promo codes: ADIDASxPOKEMON",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-09-25T10:00:00.000",
+    "end": "2027-01-15T20:00:00.000",
+    "type": "research"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-09-25T10:00:00Z"
+  },
+  {
+   "id": "9d4a98fd233bfcba",
+   "source": "scrapedduck",
+   "title": "Twilight Trails",
+   "url": "https://leekduck.com/events/season-24-twilight-trails/",
+   "summary": "Season",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-09-08T10:00:00.000",
+    "end": "2026-12-01T10:00:00.000",
+    "type": "season"
+   },
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-09-08T10:00:00Z"
+  },
+  {
+   "id": "491d02b294e888c9",
+   "source": "gohub",
+   "title": "Dataminers Discover New Texts For a New Raid Type: Unity Raids",
+   "url": "https://pokemongohub.net/post/news/dataminers-discover-new-texts-for-a-new-raid-type-unity-raids/",
+   "summary": "New texts within Pokémon GO have been discovered that suggest a new type of raid, Unity Raids, are coming to Pokémon GO. We suspect this will be potentially how the introduction of Mega Mewtwo X and Mega Mewtwo Y will occur during the GO Fest events this summer! Disclaimer –…",
+   "label": "Datamine",
+   "topic": "Raids",
+   "published": "2026-05-06T13:01:55Z",
+   "first_seen": "2026-11-29T20:13:57Z",
+   "date": "2026-05-06T13:01:55Z"
+  }
+ ]
+}

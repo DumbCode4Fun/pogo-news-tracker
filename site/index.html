@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>PoGo News Tracker</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap head">
+      <div>
+        <h1>PoGo News Tracker</h1>
+        <p id="updated" class="muted">Loading…</p>
+      </div>
+      <a id="run-now" class="button" target="_blank" rel="noopener noreferrer" hidden
+         title="Opens GitHub, where the repository owner can press Run workflow">Run now ↗</a>
+    </div>
+  </header>
+
+  <section class="filters" aria-label="Filters">
+    <div class="wrap">
+      <input id="search" type="search" placeholder="Search titles and summaries" aria-label="Search" autocomplete="off">
+      <div class="chips" id="labels" role="group" aria-label="Filter by label"></div>
+      <div class="chips" id="topics" role="group" aria-label="Filter by topic"></div>
+      <div class="row">
+        <button type="button" id="only-new" class="chip" aria-pressed="false" hidden></button>
+        <button type="button" id="mark-seen" class="link" hidden>Mark all as seen</button>
+        <button type="button" id="clear" class="link" hidden>Clear filters</button>
+        <span id="count" class="muted" aria-live="polite"></span>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div id="timeline"></div>
+    <button type="button" id="more" class="button" hidden>Show older news</button>
+  </main>
+
+  <dialog id="chain" aria-labelledby="chain-title">
+    <div class="dialog-head">
+      <h2 id="chain-title">Linked chain</h2>
+      <button type="button" id="chain-close" class="link">Close</button>
+    </div>
+    <p id="chain-summary"></p>
+    <ol id="chain-steps"></ol>
+    <p class="muted">Links are guessed from shared words in titles and can be wrong.</p>
+  </dialog>
+
+  <footer class="wrap">
+    <h2>Sources</h2>
+    <ul id="sources"></ul>
+    <p class="muted">Event calendar data from <a href="https://leekduck.com/events/" rel="noopener noreferrer" target="_blank">Leek Duck</a>
+      via ScrapedDuck. Every entry links to its original page. Unofficial fan project, not affiliated
+      with the developers or rights holders of Pokémon GO.</p>
+  </footer>
+
+  <noscript><p class="wrap">This page needs JavaScript.</p></noscript>
+</body>
+</html>

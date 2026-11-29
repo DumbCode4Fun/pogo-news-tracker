@@ -1,0 +1,8 @@
+{
+  "name": "pogo-news-tracker",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python -m unittest discover -s tests -t . && node --test tests/filters.test.mjs"
+  }
+}
