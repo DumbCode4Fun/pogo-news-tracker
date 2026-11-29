@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-29T21:55:37Z",
+ "updated": "2026-11-29T22:01:34Z",
  "items": [
   {
    "id": "fe7e43a7fba78ccf",
@@ -1498,28 +1498,22 @@
    "date": "2026-11-24T00:28:36Z"
   },
   {
-   "id": "e9e5bdce094acc38",
-   "source": "youtube",
-   "title": "👀 #PokemonGO",
-   "url": "https://www.youtube.com/watch?v=iHSr20xaqYg",
-   "summary": "Follow our Product Updates: https://pokemongolive.com/en/ Follow us on TikTok: https://www.tiktok.com/@pokemongo Follow us on Instagram: https://www.instagram.com/pokemongoapp Follow us on Threads: https://www.threads.net/@pokemongoapp Follow us on Twitter…",
-   "label": "Official",
-   "topic": "Events",
-   "published": "2026-11-24T00:00:31Z",
-   "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-24T00:00:31Z"
-  },
-  {
    "id": "48d82d98954c65e3",
    "source": "youtube",
    "title": "👀 #PokemonGO",
    "url": "https://www.youtube.com/watch?v=5P5Okt33Dlg",
    "summary": "Follow our Product Updates: https://pokemongolive.com/en/ Follow us on TikTok: https://www.tiktok.com/@pokemongo Follow us on Instagram: https://www.instagram.com/pokemongoapp Follow us on Threads: https://www.threads.net/@pokemongoapp Follow us on Twitter…",
-   "label": "Official",
+   "label": "Official tease",
    "topic": "Events",
    "published": "2026-11-24T00:00:08Z",
    "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-24T00:00:08Z"
+   "date": "2026-11-24T00:00:08Z",
+   "also": [
+    {
+     "id": "e9e5bdce094acc38",
+     "url": "https://www.youtube.com/watch?v=iHSr20xaqYg"
+    }
+   ]
   },
   {
    "id": "008bd15db9ed9106",
@@ -1534,18 +1528,6 @@
    "date": "2026-11-23T18:11:20Z"
   },
   {
-   "id": "c19242783f1a1ac6",
-   "source": "youtube",
-   "title": "A new Season is coming to Pokémon GO!",
-   "url": "https://www.youtube.com/watch?v=yCcAlsNx9yQ",
-   "summary": "👀💭 #PokemonGO",
-   "label": "Official",
-   "topic": "Events",
-   "published": "2026-11-23T14:00:32Z",
-   "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-23T14:00:32Z"
-  },
-  {
    "id": "b3b94bdf732660f2",
    "source": "youtube",
    "title": "A new Season is coming to Pokémon GO!",
@@ -1555,7 +1537,13 @@
    "topic": "Events",
    "published": "2026-11-23T14:00:10Z",
    "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-23T14:00:10Z"
+   "date": "2026-11-23T14:00:10Z",
+   "also": [
+    {
+     "id": "c19242783f1a1ac6",
+     "url": "https://www.youtube.com/watch?v=yCcAlsNx9yQ"
+    }
+   ]
   },
   {
    "id": "2aebdbf70857e297",
@@ -1630,18 +1618,6 @@
    "date": "2026-11-21T07:00:05Z"
   },
   {
-   "id": "5153425fe391dca4",
-   "source": "youtube",
-   "title": "Pawniard will be featured during November Community Day!",
-   "url": "https://www.youtube.com/watch?v=U16Y_tgahIo",
-   "summary": "En garde, Trainers! ⚔️ 🤩",
-   "label": "Official",
-   "topic": "Events",
-   "published": "2026-11-21T02:00:14Z",
-   "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-21T02:00:14Z"
-  },
-  {
    "id": "f6266a794fc6f7a2",
    "source": "youtube",
    "title": "Pawniard will be featured during November Community Day!",
@@ -1651,7 +1627,13 @@
    "topic": "Events",
    "published": "2026-11-21T02:00:07Z",
    "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-21T02:00:07Z"
+   "date": "2026-11-21T02:00:07Z",
+   "also": [
+    {
+     "id": "5153425fe391dca4",
+     "url": "https://www.youtube.com/watch?v=U16Y_tgahIo"
+    }
+   ]
   },
   {
    "id": "db218ba6a2be4ce0",
@@ -1844,18 +1826,6 @@
    "date": "2026-11-11T11:00:00Z"
   },
   {
-   "id": "a8f798d2f6bc964f",
-   "source": "youtube",
-   "title": "Pokémon GO Wild Area 2026 Global Challenge",
-   "url": "https://www.youtube.com/watch?v=aREvVOISLJY",
-   "summary": "Looking to power up for Pokémon #GOWildArea: Global? 🎉",
-   "label": "Official",
-   "topic": "Events",
-   "published": "2026-11-10T14:01:26Z",
-   "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-10T14:01:26Z"
-  },
-  {
    "id": "bbcc7ae3e072473d",
    "source": "youtube",
    "title": "Pokémon GO Wild Area 2026 Global Challenge",
@@ -1865,7 +1835,13 @@
    "topic": "Events",
    "published": "2026-11-10T14:01:11Z",
    "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-10T14:01:11Z"
+   "date": "2026-11-10T14:01:11Z",
+   "also": [
+    {
+     "id": "a8f798d2f6bc964f",
+     "url": "https://www.youtube.com/watch?v=aREvVOISLJY"
+    }
+   ]
   },
   {
    "id": "7de69e6d7dda928e",
@@ -1916,18 +1892,6 @@
    "date": "2026-11-08T18:01:12Z"
   },
   {
-   "id": "dafe3128651b265a",
-   "source": "youtube",
-   "title": "Costumed Machamp debuts in Pokémon GO!",
-   "url": "https://www.youtube.com/watch?v=Z2OPNHxhNSc",
-   "summary": "A new style icon has arrived in Pokémon #GOWildArea.",
-   "label": "Official",
-   "topic": "Pokémon",
-   "published": "2026-11-08T14:01:02Z",
-   "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-08T14:01:02Z"
-  },
-  {
    "id": "0b7a696451a455a0",
    "source": "youtube",
    "title": "Costumed Machamp debuts in Pokémon GO!",
@@ -1937,19 +1901,13 @@
    "topic": "Pokémon",
    "published": "2026-11-08T14:00:34Z",
    "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-08T14:00:34Z"
-  },
-  {
-   "id": "b1eef3f82e833372",
-   "source": "youtube",
-   "title": "Dynamax Dialga has been sighted in Mexico City...",
-   "url": "https://www.youtube.com/watch?v=rDXeuw_SLZ8",
-   "summary": "Trainers have reported sightings of Dynamax Dialga’s towering silhouette making its way through Mexico City!",
-   "label": "Official",
-   "topic": "Pokémon",
-   "published": "2026-11-07T21:21:34Z",
-   "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-07T21:21:34Z"
+   "date": "2026-11-08T14:00:34Z",
+   "also": [
+    {
+     "id": "dafe3128651b265a",
+     "url": "https://www.youtube.com/watch?v=Z2OPNHxhNSc"
+    }
+   ]
   },
   {
    "id": "86b37900ebaad9c8",
@@ -1961,7 +1919,13 @@
    "topic": "Pokémon",
    "published": "2026-11-07T21:18:55Z",
    "first_seen": "2026-11-29T21:55:37Z",
-   "date": "2026-11-07T21:18:55Z"
+   "date": "2026-11-07T21:18:55Z",
+   "also": [
+    {
+     "id": "b1eef3f82e833372",
+     "url": "https://www.youtube.com/watch?v=rDXeuw_SLZ8"
+    }
+   ]
   },
   {
    "id": "da8d06bb7246d22c",
