@@ -164,6 +164,22 @@ h3 a:hover, h3 a:focus-visible, .title:hover { color: var(--accent); text-decora
 .columns { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); align-items: start; }
 .columns .panel { margin: 0; }
 
+/* Researched findings */
+.feature h3 { font-size: 1.02rem; }
+.finding { border-top: 1px solid var(--line); padding-top: 10px; margin-top: 10px; }
+.card .finding { border-top: 0; margin-top: 4px; padding-top: 0; }
+.finding h4 { margin: 4px 0; font-size: .95rem; line-height: 1.35; }
+.finding h4 a { color: var(--text); text-decoration: none; }
+.finding h4 a:hover, .finding h4 a:focus-visible { color: var(--accent); text-decoration: underline; }
+.note { font-size: .83rem; }
+.note.app { border-left: 2px solid var(--datamine); padding-left: 8px; color: var(--muted); }
+.cites { font-size: .8rem; color: var(--muted); }
+.status { --tone: var(--muted); color: var(--tone); border: 1px solid var(--tone); border-radius: 999px; padding: 0 8px; font-size: .72rem; font-weight: 700; white-space: nowrap; }
+.s-unannounced { --tone: var(--datamine); }
+.s-teased { --tone: var(--tease); }
+.s-announced { --tone: var(--accent); }
+.s-live { --tone: var(--guide); }
+
 /* Event tiles */
 .tiles { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
 .tile, .row-event { display: flex; flex-direction: column; gap: 4px; text-align: left; background: var(--panel); border: 1px solid var(--line); border-top: 4px solid var(--tone); border-radius: 12px; padding: 10px 12px; box-shadow: var(--shadow); }

@@ -5,12 +5,13 @@ import json
 import re
 from pathlib import Path
 
-from . import chains, events, model, record
+from . import chains, events, findings, model, record
 from .sources import REGISTRY
 from .storage import write_text_atomic
 
 
-def site_data(store, status, config, repo_url=""):
+def site_data(store, status, config, repo_url="", researched=None):
+    researched = researched or {"checked": None, "items": []}
     items = store["items"]
     linked = chains.build_chains(items)
     chain_of = {ident: chain["id"] for chain in linked for ident in chain["items"]}
@@ -26,9 +27,12 @@ def site_data(store, status, config, repo_url=""):
         "stages": chains.STAGE,
         "sources": sources,
         "repoUrl": repo_url,
+        # Researched findings join the page only: no chains, events or "new" marks.
         "items": [dict(item, chain=chain_of.get(item["id"]),
                        about=grouped["about"].get(item["id"]),
-                       covers=grouped["covers"].get(item["id"], [])) for item in items],
+                       covers=grouped["covers"].get(item["id"], []))
+                  for item in [*items, *researched["items"]]],
+        "findingsChecked": researched["checked"],
         "events": grouped["events"],
         "stories": grouped["stories"],
         "eventGroups": events.GROUPS,
@@ -63,7 +67,12 @@ def build(root: Path, store, status, config, repo_url=""):
     dist = root / "dist"
     dist.mkdir(parents=True, exist_ok=True)
     copy_site(root / "site", dist)
-    data = site_data(store, status, config, repo_url)
+    try:
+        researched = findings.load(root / "data")
+    except findings.FindingError as exc:  # the news must still be published
+        print(f"warning: past findings left out: {model.one_line(exc)}")
+        researched = None
+    data = site_data(store, status, config, repo_url, researched)
     write_text_atomic(dist / "data.json",
                       json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     return data

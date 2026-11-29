@@ -7,8 +7,10 @@ export function fold(text) {
 
 export const VIEWS = ["now", "calendar", "news", "leaks", "guides"];
 
-export function emptyState(view = "now", month = "") {
-  return { view, month, labels: new Set(), topics: new Set(), query: "", onlyNew: false };
+export const STATUSES = ["unannounced", "teased", "announced", "live"];
+
+export function emptyState(view = "now", month = "", status = "") {
+  return { view, month, status, labels: new Set(), topics: new Set(), query: "", onlyNew: false };
 }
 
 export function isActive(state) {
@@ -22,7 +24,8 @@ export function matches(item, state, baseline = null) {
   if (state.onlyNew && !isNew(item, baseline)) return false;
   const words = fold(state.query).split(/\s+/).filter(Boolean);
   if (words.length) {
-    const text = fold(`${item.title} ${item.summary} ${item.ai?.summary ?? ""}`);
+    const found = item.finding ? `${item.finding.feature} ${item.finding.note} ${item.finding.app}` : "";
+    const text = fold(`${item.title} ${item.summary} ${item.ai?.summary ?? ""} ${found}`);
     if (!words.every((word) => text.includes(word))) return false;
   }
   return true;
@@ -32,6 +35,7 @@ export function toHash(state) {
   const params = new URLSearchParams();
   if (state.view && state.view !== "now") params.set("view", state.view);
   if (state.view === "calendar" && state.month) params.set("month", state.month);
+  if (state.view === "leaks" && state.status) params.set("status", state.status);
   for (const label of state.labels) params.append("label", label);
   for (const topic of state.topics) params.append("topic", topic);
   if (state.query.trim()) params.set("q", state.query.trim());
@@ -47,6 +51,7 @@ export function fromHash(hash, labels, topics) {
   return {
     view: VIEWS.includes(view) ? view : "now",
     month: /^\d{4}-\d{2}$/.test(month) ? month : "",
+    status: STATUSES.includes(params.get("status")) ? params.get("status") : "",
     labels: new Set(params.getAll("label").filter((v) => labels.includes(v))),
     topics: new Set(params.getAll("topic").filter((v) => topics.includes(v))),
     query: params.get("q") ?? "",

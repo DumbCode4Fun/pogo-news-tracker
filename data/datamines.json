@@ -1,0 +1,349 @@
+{
+ "checked": "2026-11-29",
+ "findings": [
+  {
+   "id": "worldwide-pokestop-reference",
+   "feature": "World PokéStops and World Raids",
+   "kind": "Datamine",
+   "topic": "Features",
+   "date": "2026-11-17",
+   "title": "A \"WorldwidePokestop\" reference appears in the game's data",
+   "summary": "The Pokemod Group reported a data label called WorldwidePokestop. The name does not say how it would work, and the dataminers said they did not know its purpose.",
+   "status": "unannounced",
+   "note": "No official announcement found.",
+   "sources": [
+    {"name": "Dexerto", "date": "2026-11-17", "url": "https://www.dexerto.com/pokemon/pokemon-go-leak-reveals-which-legendary-pokemon-would-live-closest-to-you-3429142/"},
+    {"name": "Player.One", "date": "2026-11-19", "url": "https://www.player.one/pokemon-go-leak-details-new-global-event-involving-pokestops-that-may-happen-soon-164543"}
+   ]
+  },
+  {
+   "id": "legendary-landmark-pairings",
+   "feature": "World PokéStops and World Raids",
+   "kind": "Datamine",
+   "topic": "Pokémon",
+   "date": "2026-11-17",
+   "title": "53 Legendary Pokémon and Ultra Beasts paired with real-world places",
+   "summary": "The Pokemod Group listed 53 species matched to landmarks, such as Mewtwo with Times Square, Dialga with Greenwich's observatory, Zapdos with Hoover Dam and Buzzwole with Venice Beach. Latias, Latios, Poipole and Naganadel had no place.",
+   "status": "unannounced",
+   "note": "No announcement of the pairings found. A Mewtwo with a Times Square background was already given out at a 9 July 2026 event. One site counts 55 places because two species appear twice.",
+   "sources": [
+    {"name": "Dexerto", "date": "2026-11-17", "url": "https://www.dexerto.com/pokemon/pokemon-go-leak-reveals-which-legendary-pokemon-would-live-closest-to-you-3429142/"},
+    {"name": "Game Rant", "date": "2026-11-18", "url": "https://gamerant.com/pokemon-go-leak-global-event-legendary-locations/"},
+    {"name": "Make Tech Easier", "date": "2026-11-24", "url": "https://maketecheasier.com/pokemon-go-datamine-landmark-pairings/"}
+   ]
+  },
+  {
+   "id": "worldwide-raids-idea",
+   "feature": "World PokéStops and World Raids",
+   "kind": "Rumor",
+   "topic": "Raids",
+   "date": "2026-11-17",
+   "title": "World Raids floated as a possible use of the landmark list",
+   "summary": "Alongside the landmark list, the dataminers asked whether it could mean worldwide raids or worldwide PokéStops. Outlets repeated that each place might host its Pokémon in raids. This is a question and speculation, not something found as a feature.",
+   "status": "unannounced",
+   "note": "Speculation. No official announcement found.",
+   "sources": [
+    {"name": "Dexerto", "date": "2026-11-17", "url": "https://www.dexerto.com/pokemon/pokemon-go-leak-reveals-which-legendary-pokemon-would-live-closest-to-you-3429142/"},
+    {"name": "Player.One", "date": "2026-11-19", "url": "https://www.player.one/pokemon-go-leak-details-new-global-event-involving-pokestops-that-may-happen-soon-164543"}
+   ]
+  },
+  {
+   "id": "worldwide-raid-tutorial-asset",
+   "feature": "World PokéStops and World Raids",
+   "kind": "Datamine",
+   "topic": "Raids",
+   "date": "2026-11-29",
+   "title": "The app holds a file named for a worldwide raid tutorial",
+   "summary": "Our own reading of app version 0.439.0 found an asset file named worldwide_raid_tut. A file name shows only that something with this name is in the app, not what it does or whether it will be used.",
+   "status": "unannounced",
+   "note": "Seen on 29 November 2026; when the file was first added is not known.",
+   "sources": [
+    {"name": "Our app comparison (version 0.439.0)", "date": "2026-11-29", "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo"}
+   ]
+  },
+  {
+   "id": "ultra-burst-raid-tiers",
+   "feature": "Ultra Necrozma and Ultra Burst raids",
+   "kind": "Datamine",
+   "topic": "Raids",
+   "date": "2026-09-27",
+   "title": "Two Ultra Burst raid tiers and an \"Ultra\" form category",
+   "summary": "A dataminer in the PokéMiners community found two new Ultra Burst raid tiers, one marked coordinated, plus an Ultra category beside Mega and Primal. This points to Ultra Necrozma as a temporary transformation.",
+   "status": "unannounced",
+   "note": "GO Tour: Alola (February 2027) is official; Ultra Necrozma and these raids are not.",
+   "app": "Our reading of app 0.439.0 on 29 November found asset names such as raid_coordinated_ultra_burst_model and ultraTutorial_ultraNecrozma_image.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2026-09-27", "url": "https://pokemongohub.net/post/news/ultra-necrozma-ultra-burst-raid-datamine/"}
+   ]
+  },
+  {
+   "id": "ultra-necrozma-attack",
+   "feature": "Ultra Necrozma and Ultra Burst raids",
+   "kind": "Datamine",
+   "topic": "Pokémon",
+   "date": "2026-10-27",
+   "title": "A new attack added for Ultra Necrozma",
+   "summary": "Dataminers reported a new attack in the game code for Ultra Necrozma, which GO Hub reads as an extra Mega-style charged attack unlocked at the highest level.",
+   "status": "unannounced",
+   "note": "No official announcement found.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2026-10-27", "url": "https://pokemongohub.net/post/speculation/are-ultra-necrozma-and-type-null-coming-to-pokemon-go/"}
+   ]
+  },
+  {
+   "id": "silvally-memory-shards",
+   "feature": "Type: Null and Silvally",
+   "kind": "Datamine",
+   "topic": "Items",
+   "date": "2026-10-27",
+   "title": "17 Memory Shard items for Silvally's types",
+   "summary": "Dataminers found 17 new items, one per Silvally type, apparently called Memory Shards in GO. How changing Silvally's type would work is unknown.",
+   "status": "unannounced",
+   "note": "No official announcement of Type: Null or Silvally found.",
+   "app": "Our reading of app 0.439.0 on 29 November found 17 type-named memory_shard images, a generic one, and Silvally form files.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2026-10-27", "url": "https://pokemongohub.net/post/speculation/are-ultra-necrozma-and-type-null-coming-to-pokemon-go/"}
+   ]
+  },
+  {
+   "id": "wishiwashi-form-change",
+   "feature": "Wishiwashi",
+   "kind": "Datamine",
+   "topic": "Pokémon",
+   "date": "2026-09-27",
+   "title": "Wishiwashi may change between Solo and School Form in battle",
+   "summary": "Two new entries point to Wishiwashi switching between its Solo and School forms during a battle.",
+   "status": "unannounced",
+   "note": "No official announcement found.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2026-09-27", "url": "https://pokemongohub.net/post/news/ultra-necrozma-ultra-burst-raid-datamine/"}
+   ]
+  },
+  {
+   "id": "clone-raid-day-december",
+   "feature": "Raid Days",
+   "kind": "Leak",
+   "topic": "Raids",
+   "date": "2026-11-03",
+   "title": "\"Clone Special Raid Day\" named for 19 December",
+   "summary": "A Pokemod Group post named a Clone Special Raid Day on 19 December with no other detail. The official schedule later listed a Raid Day on that date but did not say which Pokémon appear.",
+   "status": "announced",
+   "note": "Only the date of a Raid Day is official. Clone Pokémon are not confirmed.",
+   "sources": [
+    {"name": "Output Lag (reporting its 3 November coverage)", "date": "2026-11-09", "url": "https://outputlag.com/news/pokemon-go-december-19-raid-day-clone-datamine-calendar/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2026-11-09", "title": "Save the dates for next Season's Community Days", "url": "https://pokemongo.com/news/save-the-date-s25"}
+   ]
+  },
+  {
+   "id": "mega-additional-attacks",
+   "feature": "Mega Evolution",
+   "kind": "Datamine",
+   "topic": "Pokémon",
+   "date": "2026-10-01",
+   "title": "Additional charged attacks mapped for Megas still without one",
+   "summary": "Dataminers found which extra charged attack many more Mega Evolutions would receive, including some not yet in the game. A few Megas had none listed.",
+   "status": "announced",
+   "note": "Officially these attacks arrive as Pokémon gain Super Max Levels; Mega Clefable's went live on 28 November. Most listed attacks are still unreleased.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2026-10-01", "url": "https://pokemongohub.net/post/news/new-additional-charged-attacks-for-every-mega-evolution-datamined/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2026-08-31", "title": "Additional Charged Attacks debut during Mega Finale", "url": "https://pokemongo.com/news/more-mega-updates-2026"},
+    {"name": "Pokémon GO news", "date": "2026-11-05", "title": "Clefable Super Mega Raid Day", "url": "https://pokemongo.com/news/clefable-super-mega-raid-day-2026"}
+   ]
+  },
+  {
+   "id": "profile-backgrounds",
+   "feature": "Trainer profile",
+   "kind": "Datamine",
+   "topic": "Features",
+   "date": "2026-07-23",
+   "title": "Buddy backgrounds on the Trainer profile",
+   "summary": "Files in version 421.0 showed the buddy's Location Card or Special Background being used behind the Trainer profile.",
+   "status": "live",
+   "note": "Live since Pokémon GO Wild Area 2026.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2026-07-23", "url": "https://pokemongohub.net/post/news/pokemon-go-could-finally-give-special-backgrounds-a-bigger-purpose/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2026-11-03", "title": "Pokémon backgrounds on your Trainer profile", "url": "https://pokemongo.com/news/get-ready-for-gowildarea-2026"}
+   ]
+  },
+  {
+   "id": "unity-raids",
+   "feature": "Raid features",
+   "kind": "Datamine",
+   "topic": "Raids",
+   "date": "2026-05-06",
+   "title": "New texts describe \"Unity Raids\" with raised phones",
+   "summary": "New in-game text described a raid needing a huge group, with players lifting their phones together. GO Hub guessed it would introduce Mega Mewtwo at GO Fest.",
+   "status": "live",
+   "note": "Used for the Mega Mewtwo raids at GO Fest 2026.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2026-05-06", "url": "https://pokemongohub.net/post/news/dataminers-discover-new-texts-for-a-new-raid-type-unity-raids/"}
+   ],
+   "followups": [
+    {"name": "GamingHQ", "date": "2026-05-30", "title": "Unity Attacks arrive in Mega Mewtwo raids at GO Fest Tokyo", "url": "https://gaminghq.eu/2026/05/30/pokemon-go-fest-2026-unity-attacks-mega-mewtwo/"},
+    {"name": "Pokémon Blog", "date": "2026-06-11", "title": "Details on the Unity Raids at GO Fest Park Sessions", "url": "https://pokemonblog.com/2026/06/11/pokemon-go-shares-additional-information-about-the-super-mega-raid-happening-in-the-final-30-minutes-of-each-sessions-park-experience-players-will-work-together-to-take-on-the-powerful-mega/"}
+   ]
+  },
+  {
+   "id": "explorer-gadget",
+   "feature": "Explorer Gadget",
+   "kind": "Datamine",
+   "topic": "Items",
+   "date": "2026-03-27",
+   "title": "An in-game auto-catcher, the Explorer Gadget",
+   "summary": "PokéMiners found text for an item that throws Poké Balls and spins PokéStops by itself while the game is closed, usable once a day.",
+   "status": "live",
+   "note": "Phased rollout from August 2026 for level 20 and above; in November it also began working during play.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2026-03-27", "url": "https://pokemongohub.net/post/news/pokemon-go-datamine-reveals-explorer-gadget-auto-catching-item/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO Hub", "date": "2026-08-13", "title": "Explorer Gadget officially debuts", "url": "https://pokemongohub.net/post/article/explorer-gadget-officially-debuts/"},
+    {"name": "Pokémon GO news", "date": "2026-11-02", "title": "The Explorer Gadget evolves", "url": "https://pokemongo.com/news/pgo-explorer-gadget-2026-update"}
+   ]
+  },
+  {
+   "id": "remote-trading",
+   "feature": "Trading and friends",
+   "kind": "Datamine",
+   "topic": "Features",
+   "date": "2025-08-02",
+   "title": "Remote trades and a new friendship level",
+   "summary": "Version 0.307.0 data suggested trading at a distance for friends at a new level above Best Friends.",
+   "status": "live",
+   "note": "Launched as Forever Friends with Remote Trades in December 2025.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2025-08-02", "url": "https://pokemongohub.net/post/speculation/is-remote-trading-coming-to-pokemon-go/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2025-12-08", "title": "Trade remotely with your Forever Friends", "url": "https://pokemongo.com/en/news/pgo-remote-trade-2025"}
+   ]
+  },
+  {
+   "id": "bottle-caps",
+   "feature": "Hyper Training",
+   "kind": "Datamine",
+   "topic": "Items",
+   "date": "2025-03-18",
+   "title": "Items that raise a Pokémon's stats, read as Bottle Caps",
+   "summary": "New code listed single and triple stat increase items with error messages for them, which pointed to Bottle Caps and Hyper Training.",
+   "status": "live",
+   "note": "Announced on 16 June 2025 with the Gold Bottle Cap.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2025-03-18", "url": "https://pokemongohub.net/post/speculation/are-bottlecaps-coming-to-pokemon-go/"},
+    {"name": "Screen Rant", "date": "2025-03-18", "url": "https://screenrant.com/pokemon-go-datamine-leak-bottlecaps/"},
+    {"name": "Pokémon GO Hub", "date": "2025-05-20", "url": "https://pokemongohub.net/post/news/pokemon-go-bottlecaps-everything-we-know-so-far/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2025-06-16", "title": "Hyper Training arrives during Ancients Recovered", "url": "https://pokemongo.com/news/go-pass-ancients-recovered-2025"}
+   ]
+  },
+  {
+   "id": "mega-mewtwo-production",
+   "feature": "Mega Evolution",
+   "kind": "Datamine",
+   "topic": "Pokémon",
+   "date": "2025-02-07",
+   "title": "Mega Mewtwo and other unreleased Megas moved into the live game files",
+   "summary": "Sprites that had existed since late 2023 were added to the live asset environment, including Mega Mewtwo X and Y.",
+   "status": "live",
+   "note": "Mega Mewtwo debuted at GO Fest 2026. The other Megas in the same update were not checked one by one.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2025-02-07", "url": "https://pokemongohub.net/post/news/are-mega-mewtwo-and-more-coming-soon-to-pokemon-go/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2026-04-28", "title": "Mewtwo Mega Evolves at GO Fest 2026", "url": "https://pokemongo.com/en/news/mega-mewtwo-gofest-2026"}
+   ]
+  },
+  {
+   "id": "remote-max-battles-claim",
+   "feature": "Max Battles",
+   "kind": "Leak",
+   "topic": "Raids",
+   "date": "2025-02-01",
+   "title": "A staff member allegedly said remote Max Battles were coming",
+   "summary": "A streamer's interview with someone presented as a Niantic employee mentioned remote Dynamax and Gigantamax battles. GO Hub said it did not consider the source particularly trustworthy.",
+   "status": "live",
+   "note": "Remote Max Battles started on 19 May 2025.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2025-02-01", "url": "https://pokemongohub.net/post/news/remote-max-battles-cowboy-hat-caterpie-and-more-allegedly-teased-by-niantic-employee/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2025-05-07", "title": "Updates to Shadow Raids and Max Battles", "url": "https://pokemongo.com/news/shadow-raid-max-battle-update"}
+   ]
+  },
+  {
+   "id": "level-cap-claim",
+   "feature": "Trainer level",
+   "kind": "Leak",
+   "topic": "Features",
+   "date": "2025-02-01",
+   "title": "The same interview allegedly hinted at level 60",
+   "summary": "The interview reported by GO Hub also teased a higher level cap, described as level 60. GO Hub did not consider the source particularly trustworthy.",
+   "status": "live",
+   "note": "The cap did rise, but to 80 rather than 60, on 15 October 2025.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2025-02-01", "url": "https://pokemongohub.net/post/news/remote-max-battles-cowboy-hat-caterpie-and-more-allegedly-teased-by-niantic-employee/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2025-08-25", "title": "A new levelling journey up to level 80", "url": "https://pokemongo.com/news/pgo-leveling-update-announce-2025"}
+   ]
+  },
+  {
+   "id": "max-out-season-name",
+   "feature": "Seasons",
+   "kind": "Leak",
+   "topic": "Events",
+   "date": "2024-08-19",
+   "title": "Season name \"Max Out\" shown early on the website",
+   "summary": "A logo with the name Max Out appeared briefly on the official website before being taken down.",
+   "status": "live",
+   "note": "The season began on 3 September 2024.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2024-08-19", "url": "https://pokemongohub.net/post/news/new-pokemon-go-season-name-accidentally-released-max-out/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2024-08-27", "title": "GO Battle League: Max Out", "url": "https://pokemongo.com/news/go-battle-league-max-out"}
+   ]
+  },
+  {
+   "id": "dynamax-assets",
+   "feature": "Max Battles",
+   "kind": "Datamine",
+   "topic": "Features",
+   "date": "2024-08-02",
+   "title": "Dynamax visuals found in the game's network traffic",
+   "summary": "The Dynamax logo, a stadium look and new effects were found, with the feature referred to in code as \"Bread\".",
+   "status": "live",
+   "note": "Dynamax Pokémon debuted in Max Battles on 10 September 2024.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2024-08-02", "url": "https://pokemongohub.net/post/news/dynamax-assets-discovered/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2024-08-27", "title": "Dynamax Pokémon debut in Max Battles", "url": "https://pokemongo.com/news/go-big-dynamax"}
+   ]
+  },
+  {
+   "id": "pokemon-fusion",
+   "feature": "Fusion",
+   "kind": "Datamine",
+   "topic": "Features",
+   "date": "2024-04-11",
+   "title": "Texts about fusing Necrozma, Calyrex and Kyurem",
+   "summary": "New text referred to fusing Pokémon, naming the Necrozma, Calyrex and Kyurem fusions and a fuse button.",
+   "status": "live",
+   "note": "Kyurem fusions debuted at GO Tour: Unova in March 2025. This entry only verifies the Kyurem release.",
+   "sources": [
+    {"name": "Pokémon GO Hub", "date": "2024-04-11", "url": "https://pokemongohub.net/post/speculation/datamining-report-is-pokemon-fusing-coming-to-pokemon-go/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO news", "date": "2025-02-23", "title": "Black and White Kyurem debut at GO Tour: Unova", "url": "https://pokemongo.com/news/fusion-adventure-effects-kyurem"}
+   ]
+  }
+ ]
+}

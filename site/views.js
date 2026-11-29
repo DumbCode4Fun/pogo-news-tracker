@@ -6,8 +6,8 @@ import {
 } from "./calendar.js";
 import { dayKey, eventTime, groupByDay, isNew } from "./filters.js";
 import {
-  badge, card, dayTitle, el, eventTile, groupChip, linkList, newMark, shortDate,
-  statusPill, weekdayDate, whenText,
+  badge, card, dayTitle, el, eventTile, findingEntry, groupChip, linkList, newMark, shortDate,
+  STATUS_NAMES, statusPill, weekdayDate, whenText,
 } from "./ui.js";
 
 export const PAGE_SIZE = 40;
@@ -237,13 +237,53 @@ export function renderNews(ctx) {
   ];
 }
 
+function featureGroup(ctx, feature, items) {
+  return el("article", { class: "panel feature" },
+    el("div", { class: "meta" }, statusCounts(items).map(([status, n]) =>
+      el("span", { class: `status s-${status}` }, `${STATUS_NAMES[status]}${items.length > 1 ? ` ${n}` : ""}`))),
+    el("h3", {}, feature),
+    items.map((item) => findingEntry(ctx, item)));
+}
+
+function statusCounts(items) {
+  return Object.keys(STATUS_NAMES)
+    .map((status) => [status, items.filter((i) => i.finding.status === status).length])
+    .filter(([, n]) => n);
+}
+
 export function renderLeaks(ctx) {
-  const items = ctx.data.items.filter((i) => CLAIMS.has(i.label));
-  const count = (label) => items.filter((i) => i.label === label).length;
+  const claims = ctx.data.items.filter((i) => CLAIMS.has(i.label));
+  const researched = claims.filter((i) => i.finding);
+  // A report already summed up as a finding is not listed a second time.
+  const cited = new Set(researched.flatMap((i) => i.finding.sources.map((s) => s.url)));
+  const collected = claims.filter((i) => !i.finding && !cited.has(i.url));
+  const wanted = ctx.state.status;
+  const features = new Map();
+  for (const item of researched.filter((i) => !wanted || i.finding.status === wanted)) {
+    if (!features.has(item.finding.feature)) features.set(item.finding.feature, []);
+    features.get(item.finding.feature).push(item);
+  }
+  // Features with something still unreleased come first, newest finding first.
+  const open = (items) => (items.some((i) => i.finding.status !== "live") ? 1 : 0);
+  const newest = (items) => items.reduce((top, i) => (i.date > top ? i.date : top), "");
+  const ordered = [...features].sort((a, b) => open(b[1]) - open(a[1]) || (newest(a[1]) < newest(b[1]) ? 1 : -1));
+  for (const [, items] of ordered) items.sort((a, b) => (a.date < b.date ? 1 : -1));
   return [
-    heading("Datamines & leaks", "Not confirmed. Datamine: found in the game's files. Leak: from outside the files. Rumor: a claim or speculation."),
-    el("p", { class: "muted small" }, `${count("Datamine")} datamine · ${count("Leak")} leak · ${count("Rumor")} rumor`),
-    items.length ? dayList(ctx, items) : empty("Nothing unconfirmed has been collected yet."),
+    heading("Datamines & leaks", "Not confirmed when reported. Datamine: found in the game's files. Leak: from outside the files. Rumor: a claim or speculation."),
+    researched.length ? [
+      el("div", { class: "chips", role: "group", "aria-label": "Status" },
+        [["", "All"], ...Object.entries(STATUS_NAMES)]
+          .filter(([status]) => !status || researched.some((i) => i.finding.status === status))
+          .map(([status, name]) => el("button", {
+            type: "button", class: `chip s-${status || "all"}`, "aria-pressed": String(wanted === status),
+            onclick: () => ctx.showStatus(status),
+          }, name, el("span", { class: "n" }, String(status ? researched.filter((i) => i.finding.status === status).length : researched.length))))),
+      ordered.length ? el("div", { class: "columns" }, ordered.map(([name, items]) => featureGroup(ctx, name, items)))
+        : empty("No finding has that status."),
+      el("p", { class: "muted small" }, `Findings researched by hand; status checked ${shortDate.format(new Date(`${ctx.data.findingsChecked}T12:00:00`))} ${ctx.data.findingsChecked.slice(0, 4)} and not updated by itself.`),
+    ] : null,
+    heading("Newly collected", "Datamines, leaks and rumors picked up by the tracker's own checks."),
+    collected.length ? dayList(ctx, collected) : empty("Nothing new since the findings above."),
   ];
 }
 

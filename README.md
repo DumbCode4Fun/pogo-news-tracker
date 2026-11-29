@@ -16,6 +16,17 @@ A Guide shows "Confirmed event" when it is about a calendar event or official
 post. Datamines, leaks and rumors never get that mark, even when they mention an
 announced Pokémon.
 
+## Past datamines
+
+`data/datamines.json` holds findings researched by hand, shown under Datamines &
+leaks by feature, each with its status (still unannounced, teased, announced,
+live). Rules, enforced by `tracker/findings.py`: at least one source that was
+actually opened; the date it was first reported; a summary in our own words; a
+follow-up link for any status other than "still unannounced"; links only to the
+listed sites. They are added when the page is built, so they never count as new
+or set off alerts. Statuses do not update by themselves: edit the file and the
+`checked` date.
+
 ## The page
 
 - **Now & next**: what is running, the next 14 days, latest official news and
@@ -69,6 +80,7 @@ A source that fails is shown as failed on the page and never stops the others.
 | `tracker/tagging.py` | the keyword rules for labels and topics |
 | `tracker/chains.py` | which items get linked together |
 | `tracker/events.py` | which news is about which announced event |
+| `tracker/findings.py` | checks and loads the researched past datamines |
 | `tracker/gmdiff.py` | Game Master changes turned into sentences |
 | `tracker/appcompare.py` | our own comparison of app versions |
 | `tracker/summarize.py` | optional Claude summaries |

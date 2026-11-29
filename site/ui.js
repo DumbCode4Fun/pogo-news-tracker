@@ -93,7 +93,37 @@ function aboutLine(ctx, item) {
     targets.length > 6 ? el("span", { class: "muted" }, `+${targets.length - 6} more`) : null);
 }
 
+export const STATUS_NAMES = {
+  unannounced: "Still unannounced", teased: "Teased", announced: "Announced", live: "Live",
+};
+
+const longDate = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric" });
+const dated = (text) => longDate.format(new Date(`${text}T12:00:00`));
+
+// One researched finding: what was found, where it stands, and the sources.
+export function findingEntry(ctx, item) {
+  const found = item.finding;
+  const cite = (s) => [link(s.url, s.title ? `${s.title} (${s.name})` : s.name), ` ${dated(s.date)}`];
+  const list = (title, entries) => el("p", { class: "cites" }, el("strong", {}, `${title}: `),
+    entries.flatMap((s, i) => [i ? " · " : "", ...cite(s)]));
+  return el("section", { class: "finding" },
+    el("div", { class: "meta" }, badge(item.label),
+      el("span", { class: `status s-${found.status}` }, STATUS_NAMES[found.status]),
+      el("span", { class: "muted" }, dated(item.published.slice(0, 10)))),
+    el("h4", {}, link(item.url, item.title)),
+    el("p", { class: "summary" }, item.summary),
+    el("p", { class: "note" }, found.note),
+    found.app ? el("p", { class: "note app" }, found.app) : null,
+    list(found.sources.length > 1 ? "Sources" : "Source", found.sources),
+    found.followups.length ? list(found.followups.length > 1 ? "Follow-ups" : "Follow-up", found.followups) : null);
+}
+
 export function card(ctx, item) {
+  if (item.finding) {
+    return el("article", { class: `card ${LABEL_CLASS[item.label] ?? ""}` },
+      el("div", { class: "meta" }, el("span", { class: "topic" }, item.finding.feature)),
+      findingEntry(ctx, item));
+  }
   // Video descriptions are mostly the channel's own advertising, so they are left out.
   const summary = item.summary && item.source !== "youtube" ? item.summary : "";
   const anchorItself = Boolean(item.event);

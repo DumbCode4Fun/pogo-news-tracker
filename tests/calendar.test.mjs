@@ -97,3 +97,10 @@ test("month and section travel in the address", () => {
   assert.deepEqual(parseMonth("2027-02"), { year: 2027, month: 1 });
   assert.deepEqual(parseMonth("2027-13", new Date(2026, 10, 3)), { year: 2026, month: 10 });
 });
+
+test("the datamine status filter travels in the address", () => {
+  const state = emptyState("leaks", "", "unannounced");
+  assert.deepEqual(fromHash(toHash(state), [], []), state);
+  assert.equal(fromHash("#view=leaks&status=evil", [], []).status, "");
+  assert.equal(toHash(emptyState("news", "", "live")), "#view=news");
+});

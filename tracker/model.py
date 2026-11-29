@@ -38,6 +38,8 @@ LINK_HOSTS = {
     "assets": ("github.com",),
     "youtube": ("youtube.com",),
     "appcompare": ("play.google.com",),
+    # Researched findings check their own, longer list of sites (findings.HOSTS).
+    "findings": None,
 }
 
 EVENT_TIME = re.compile(r"\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d(\.\d{1,6})?)?Z?")

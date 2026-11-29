@@ -66,6 +66,7 @@ ctx.openDay = (number) => { fillDayDialog(ctx, $("event"), number); show($("even
 ctx.showMore = () => { ctx.limit += PAGE_SIZE; render(); };
 ctx.showNew = () => { ctx.state.onlyNew = true; changed({ push: true }); window.scrollTo(0, 0); };
 ctx.goToMonth = (month) => { ctx.state.month = month; changed(); };
+ctx.showStatus = (status) => { ctx.state.status = status; changed(); };
 ctx.toggleGroup = (group) => {
   ctx.hiddenGroups.has(group) ? ctx.hiddenGroups.delete(group) : ctx.hiddenGroups.add(group);
   write("localStorage", GROUPS_KEY, JSON.stringify([...ctx.hiddenGroups]));
