@@ -4,7 +4,8 @@ Three ways to link, tried in this order:
 1. an article's title contains the whole name of a calendar event, or the whole
    headline of an official post;
 2. two titles share enough rare words;
-3. a datamined Pokemon, move or item is named by a later title.
+3. a datamined Pokemon, move or item is named by a later title or, failing that,
+   by a later excerpt (see tracker/mentions.py for how careful that is).
 Every chain grows around one seed item and new members must match that seed, so
 unrelated stories cannot join up through a go-between.
 """
@@ -14,6 +15,7 @@ import re
 import unicodedata
 from datetime import timedelta
 
+from . import mentions
 from . import model as m
 from .model import parse_iso_utc
 
@@ -43,11 +45,6 @@ changed move moves added form forms costumes files pool typing entries entry
 """.split())
 
 STOPWORDS = GENERIC | MONTHS
-
-# Game Master entry titles that name exactly one new thing (see gmdiff.SECTIONS).
-_DATAMINED = re.compile(
-    r"^(?:New Pokémon data|New Mega data|Shadow data added|New move added|New item added): (.+)$"
-)
 
 
 def words(title: str) -> list:
@@ -104,7 +101,7 @@ def build_chains(items: list) -> list:
         start = (item.get("event") or {}).get("start") or "9999"
         return (rank, start, item["date"], item["id"])
 
-    datamined = [i for i in items if i["source"] == "gamemaster" and _DATAMINED.match(i["title"])]
+    datamined = [i for i in items if i["source"] == "gamemaster" and mentions.subject_of(i)]
     skip = {i["id"] for i in datamined}
     chains, anchors, by_word = [], [], {}
     for item in sorted(items, key=seed_rank):
@@ -143,16 +140,13 @@ def build_chains(items: list) -> list:
             chains[best].append(item)
 
     # 3. what was datamined first and talked about later
+    news = [i for i in items if i["source"] != "gamemaster"]
+    chain_of = {item["id"]: index for index, members in enumerate(chains) for item in members}
     for found in sorted(datamined, key=lambda i: (i["date"], i["id"])):
-        subject = frozenset(words(_DATAMINED.match(found["title"]).group(1)))
-        later = [
-            (item["source"] not in ("scrapedduck", "official"), item["date"], item["id"], index)
-            for index, members in enumerate(chains) for item in members
-            if item["source"] != "gamemaster" and item["date"] >= found["date"]
-            and close(item, found) and subject and subject <= word_map[item["id"]]
-        ]
-        if later:
-            chains[min(later)[3]].append(found)
+        later = [i for i in news if i["date"] >= found["date"] and close(i, found)]
+        best = mentions.first_mention(mentions.subject_of(found), later, news)
+        if best:
+            chains[chain_of[best["id"]]].append(found)
 
     result = []
     for members in chains:

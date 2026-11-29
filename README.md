@@ -144,6 +144,11 @@ Everything downloaded is treated as untrusted:
 ## Limits
 
 - Labels, topics and linked chains come from keyword rules and can be wrong.
+- A datamine entry joins a chain only when a later headline, or failing that a
+  later excerpt, names it (rules in `tracker/mentions.py`). Entries that group
+  many changes name nothing and are never linked; nor are new forms, stat or
+  move pool changes, one-word item names, or news that only shows a name beyond
+  its excerpt.
 - GO Hub articles are labelled "Rumor / analysis" even when they repeat an
   official announcement; the linked chain shows the official post.
 - Official social accounts and in-game news are not read.
