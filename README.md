@@ -1,8 +1,32 @@
 # PoGo News Tracker
 
-One page collecting Pokémon GO news, each item carrying one label (Official,
-Official tease, Datamine, Leak, Rumor / analysis) and one topic (Pokémon,
-Events, Raids, Features, Items, Shop).
+A site collecting Pokémon GO news, each item carrying one label and one topic
+(Pokémon, Events, Raids, Features, Items, Shop).
+
+| Label | Means |
+| --- | --- |
+| Official | announced by the developer, including calendar entries |
+| Official tease | a hint from the developer with no details yet |
+| Datamine | found in the game's files, not announced |
+| Leak | from outside the files, such as insiders or early listings |
+| Rumor | an unconfirmed claim or speculation; needs wording that says so |
+| Guide | advice, analysis or a write-up; the default for community articles |
+
+A Guide shows "Confirmed event" when it is about a calendar event or official
+post. Datamines, leaks and rumors never get that mark, even when they mention an
+announced Pokémon.
+
+## The page
+
+- **Now & next**: what is running, the next 14 days, latest official news and
+  what is new since your last visit.
+- **Calendar**: a month grid (a list on phones), filtered by event type. An event
+  opens with its dates, official posts, videos, guides and linked chain.
+- **News**: official posts and videos, with everything about one event grouped.
+- **Datamines & leaks**: everything unconfirmed.
+- **Guides**: grouped by the event they are about.
+
+Search and the label and topic filters look across everything.
 
 Needs Python 3.12 and nothing else (Node is only used to run the page's tests;
 Claude summaries, if switched on, need the packages in `requirements-claude.txt`).
@@ -29,7 +53,7 @@ python -m unittest discover -s tests -t .
 ```
 
 ```powershell
-node --test tests/filters.test.mjs
+node --test tests/filters.test.mjs tests/calendar.test.mjs
 ```
 
 ## How it works
@@ -44,6 +68,7 @@ A source that fails is shown as failed on the page and never stops the others.
 | `tracker/sources/` | one file per source |
 | `tracker/tagging.py` | the keyword rules for labels and topics |
 | `tracker/chains.py` | which items get linked together |
+| `tracker/events.py` | which news is about which announced event |
 | `tracker/gmdiff.py` | Game Master changes turned into sentences |
 | `tracker/appcompare.py` | our own comparison of app versions |
 | `tracker/summarize.py` | optional Claude summaries |
@@ -264,8 +289,10 @@ Everything downloaded is treated as untrusted:
   many changes name nothing and are never linked; nor are new forms, stat or
   move pool changes, one-word item names, or news that only shows a name beyond
   its excerpt.
-- GO Hub articles are labelled "Rumor / analysis" even when they repeat an
-  official announcement; the linked chain shows the official post.
+- An article is matched to an event only when its title names it. Guides about
+  events that ended before the tracker started have nothing to match and show no
+  "Confirmed event" mark. The calendar likewise begins with what the tracker has
+  seen.
 - Official social accounts and in-game news are not read.
 - Calendar entries have no publication date: they are filed under the day they
   were first seen, or under their start date if they had already begun.

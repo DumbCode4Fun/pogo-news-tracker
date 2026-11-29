@@ -1,6 +1,6 @@
 """Which sources tend to be right: early claims that were later announced.
 
-An "early claim" is a datamine, leak or tease that nothing official had covered
+An "early claim" is a datamine, leak, rumor or tease that nothing official had covered
 yet. It counts as announced when its chain later gains an official post or a
 calendar entry. Not announced yet is not the same as wrong, and a claim can only
 be counted if the tracker is able to link it.
@@ -9,7 +9,7 @@ be counted if the tracker is able to link it.
 from . import mentions
 from . import model as m
 
-CLAIMS = (m.DATAMINE, m.LEAK, m.TEASE)
+CLAIMS = (m.DATAMINE, m.LEAK, m.RUMOR, m.TEASE)
 OFFICIAL_SOURCES = ("official", "scrapedduck", "youtube")
 
 

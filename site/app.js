@@ -1,29 +1,29 @@
-import {
-  chainSteps, chainSummary, chooseBaseline, dayKey, emptyState, eventStatus, eventTime,
-  fromHash, groupByDay, isActive, isNew, matches, safeUrl, toHash,
-} from "./filters.js";
+// Loads the data, keeps the state in the address bar and draws the current section.
 
-const PAGE_SIZE = 80;
-const CALENDAR_COLLAPSE = 5;
+import {
+  chooseBaseline, emptyState, fromHash, isActive, isNew, matches, safeUrl, toHash,
+} from "./filters.js";
+import { el, fillChainDialog, fillEventDialog, LABEL_CLASS, stampFormat } from "./ui.js";
+import {
+  fillDayDialog, PAGE_SIZE, renderCalendar, renderGuides, renderLeaks, renderNews, renderNow,
+  renderResults, sectionOf,
+} from "./views.js";
+
 const SEEN_KEY = "pogo-news:last-visit";
 const SESSION_KEY = "pogo-news:baseline";
-const LABEL_CLASS = {
-  "Official": "official", "Official tease": "tease", "Datamine": "datamine",
-  "Leak": "leak", "Rumor / analysis": "rumor",
+const GROUPS_KEY = "pogo-news:hidden-groups";
+const VIEW_NAMES = {
+  now: "Now & next", calendar: "Calendar", news: "News", leaks: "Datamines & leaks",
+  guides: "Guides",
+};
+const SECTIONS = {
+  now: renderNow, calendar: renderCalendar, news: renderNews, leaks: renderLeaks,
+  guides: renderGuides,
 };
 
 const $ = (id) => document.getElementById(id);
-const dayFormat = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
-const shortDate = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short" });
-const eventFormat = new Intl.DateTimeFormat("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-const stampFormat = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
-
-let data;
-let state;
-let baseline = "";
-let limit = PAGE_SIZE;
-let byId = new Map();
-let chainsById = new Map();
+const ctx = { limit: PAGE_SIZE, baseline: "", hiddenGroups: new Set() };
+let filtersOpen = false;
 
 // Storage can be blocked (private windows); the page works without it.
 function read(store, key) {
@@ -33,101 +33,53 @@ function write(store, key, value) {
   try { window[store].setItem(key, value); } catch { /* ignored */ }
 }
 
-function el(tag, props = {}, ...children) {
-  const node = document.createElement(tag);
-  for (const [key, value] of Object.entries(props)) {
-    if (value === undefined || value === null || value === false) continue;
-    if (key === "class") node.className = value;
-    else if (key.startsWith("on")) node.addEventListener(key.slice(2), value);
-    else node.setAttribute(key, value === true ? "" : value);
-  }
-  node.append(...children.filter((c) => c !== null && c !== undefined && c !== false));
-  return node;
+function address(state) {
+  return toHash(state) || location.pathname + location.search;
 }
 
-function link(url, text) {
-  return safeUrl(url)
-    ? el("a", { href: url, target: "_blank", rel: "noopener noreferrer" }, text)
-    : el("span", {}, text);
+// Changes within a section replace the history entry; switching sections adds one,
+// so the back button returns to the previous section.
+function changed({ push = false } = {}) {
+  ctx.limit = PAGE_SIZE;
+  history[push ? "pushState" : "replaceState"](null, "", address(ctx.state));
+  render();
 }
 
-function sourceName(id) {
-  return data.sources[id]?.name ?? id;
+function closeDialogs() {
+  for (const dialog of document.querySelectorAll("dialog[open]")) dialog.close();
 }
 
-function eventLine(event) {
-  const start = eventTime(event.start);
-  const end = eventTime(event.end);
-  if (!start && !end) return null;
-  const status = eventStatus(event);
-  const range = start && end && dayKey(start) === dayKey(end)
-    ? `${eventFormat.format(start)} – ${end.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`
-    : [start && eventFormat.format(start), end && eventFormat.format(end)].filter(Boolean).join(" → ");
-  return el("p", { class: "when" },
-    status ? el("span", { class: `status ${status.split(" ")[0].toLowerCase()}` }, status) : null,
-    ` ${range}`);
+function show(dialog) {
+  closeDialogs();
+  dialog.showModal();
+  dialog.querySelector(".dialog-body").scrollTop = 0;
 }
 
-// Claude's text is shown as an addition, never in place of the source's own.
-function aiLine(item) {
-  return el("p", { class: "ai" },
-    el("strong", {}, "Claude: "), item.ai.summary,
-    item.ai.label !== item.label ? el("span", { class: "muted" }, ` (suggests the label “${item.ai.label}”)`) : null);
-}
+ctx.openEvent = (id) => {
+  const anchor = ctx.anchors.get(id);
+  if (!anchor) return;
+  fillEventDialog(ctx, $("event"), anchor);
+  show($("event"));
+};
+ctx.openChain = (chain) => { fillChainDialog(ctx, $("chain"), chain); show($("chain")); };
+ctx.openDay = (number) => { fillDayDialog(ctx, $("event"), number); show($("event")); };
+ctx.showMore = () => { ctx.limit += PAGE_SIZE; render(); };
+ctx.showNew = () => { ctx.state.onlyNew = true; changed({ push: true }); window.scrollTo(0, 0); };
+ctx.goToMonth = (month) => { ctx.state.month = month; changed(); };
+ctx.toggleGroup = (group) => {
+  ctx.hiddenGroups.has(group) ? ctx.hiddenGroups.delete(group) : ctx.hiddenGroups.add(group);
+  write("localStorage", GROUPS_KEY, JSON.stringify([...ctx.hiddenGroups]));
+  render();
+};
 
-function card(item) {
-  const chain = item.chain ? chainsById.get(item.chain) : null;
-  return el("article", { class: `card ${LABEL_CLASS[item.label] ?? ""}` },
-    el("div", { class: "meta" },
-      el("span", { class: "badge" }, item.label),
-      el("span", { class: "topic" }, item.topic),
-      el("span", { class: "muted" }, sourceName(item.source)),
-      isNew(item, baseline) ? el("span", { class: "new" }, "New") : null),
-    el("h3", {}, link(item.url, item.title)),
-    item.event ? eventLine(item.event) : null,
-    item.summary ? el("p", { class: "summary" }, item.summary) : null,
-    item.ai ? aiLine(item) : null,
-    item.also?.length ? el("p", { class: "also" }, ...item.also.flatMap((extra, i) => [
-      i ? " · " : "", link(extra.url, item.also.length > 1 ? `Other upload ${i + 1} ↗` : "Other upload ↗")])) : null,
-    chain ? el("button", { type: "button", class: "link", onclick: () => openChain(chain) },
-      `Linked chain (${chain.items.length})`) : null);
-}
-
-function daySection(day) {
-  const today = dayKey(new Date());
-  const yesterday = dayKey(new Date(Date.now() - 86400000));
-  const date = new Date(`${day.key}T12:00:00`);
-  const name = day.key === today ? "Today" : day.key === yesterday ? "Yesterday" : dayFormat.format(date);
-  const calendar = day.items.filter((i) => i.source === "scrapedduck");
-  const collapse = calendar.length > CALENDAR_COLLAPSE && !state.query.trim();
-  const rest = collapse ? day.items.filter((i) => i.source !== "scrapedduck") : day.items;
-  const section = el("section", { class: "day" }, el("h2", {}, name), ...rest.map(card));
-  if (collapse) {
-    const fresh = calendar.filter((i) => isNew(i, baseline)).length;
-    const body = el("div", {});
-    const details = el("details", { class: "group" },
-      el("summary", {}, `${calendar.length} calendar entries`,
-        fresh ? el("span", { class: "new" }, `${fresh} new`) : null),
-      body);
-    const fill = () => {
-      if (!body.childElementCount) {
-        const ordered = [...calendar].sort((a, b) => String(a.event?.start).localeCompare(String(b.event?.start)));
-        body.append(...ordered.map(card));
-      }
-    };
-    details.addEventListener("toggle", () => details.open && fill());
-    if (!rest.length || state.topics.size || state.onlyNew) { fill(); details.open = true; }
-    section.append(details);
-  }
-  return section;
-}
-
-function chip(group, value, count) {
-  const pressed = state[group].has(value);
+function chip(group, value) {
+  const { state } = ctx;
+  const others = { ...state, [group]: new Set() };
+  const field = group === "labels" ? "label" : "topic";
+  const count = ctx.data.items.filter((i) => i[field] === value && matches(i, others, ctx.baseline)).length;
   return el("button", {
-    type: "button",
-    class: `chip ${group === "labels" ? LABEL_CLASS[value] : ""}`,
-    "aria-pressed": String(pressed),
+    type: "button", class: `chip ${group === "labels" ? LABEL_CLASS[value] : ""}`,
+    "aria-pressed": String(state[group].has(value)), "data-value": value,
     onclick: () => {
       state[group].has(value) ? state[group].delete(value) : state[group].add(value);
       changed();
@@ -135,70 +87,64 @@ function chip(group, value, count) {
   }, value, el("span", { class: "n" }, String(count)));
 }
 
-function renderChips() {
-  // Each count reflects the other filters, so it tells what a click would give.
-  for (const [group, field, values] of [["labels", "label", data.labels], ["topics", "topic", data.topics]]) {
-    const others = { ...state, [group]: new Set() };
-    const pool = data.items.filter((i) => matches(i, others, baseline));
-    const focused = document.activeElement?.closest(`#${group}`) ? document.activeElement.firstChild.textContent : null;
-    $(group).replaceChildren(...values.map((v) => chip(group, v, pool.filter((i) => i[field] === v).length)));
-    if (focused) [...$(group).children].find((c) => c.firstChild.textContent === focused)?.focus();
+function renderControls() {
+  const { state, data } = ctx;
+  const focused = document.activeElement?.dataset?.value;
+  $("labels").replaceChildren(...data.labels.map((v) => chip("labels", v)));
+  $("topics").replaceChildren(...data.topics.map((v) => chip("topics", v)));
+  if (focused) document.querySelector(`.chip[data-value="${CSS.escape(focused)}"]`)?.focus();
+  const chosen = state.labels.size + state.topics.size;
+  $("filters").hidden = !(filtersOpen || chosen);
+  $("filter-toggle").setAttribute("aria-expanded", String(!$("filters").hidden));
+  $("filter-toggle").textContent = chosen ? `Filters (${chosen})` : "Filters";
+
+  const fresh = data.items.filter((i) => isNew(i, ctx.baseline));
+  $("only-new").hidden = !fresh.length && !state.onlyNew;
+  $("only-new").textContent = `New since last visit: ${fresh.length}`;
+  $("only-new").setAttribute("aria-pressed", String(state.onlyNew));
+  $("mark-seen").hidden = !fresh.length;
+  $("clear").hidden = !isActive(state);
+
+  $("tabs").replaceChildren(...Object.entries(VIEW_NAMES).map(([view, name]) => {
+    const count = view === "now" ? 0 : fresh.filter((i) => sectionOf(i) === view).length;
+    return el("a", {
+      href: toHash(emptyState(view)) || "#", class: "tab",
+      "aria-current": !isActive(state) && state.view === view ? "page" : undefined,
+      onclick: (event) => {
+        event.preventDefault();
+        $("search").value = "";
+        filtersOpen = false;
+        ctx.state = emptyState(view, view === "calendar" ? state.month : "");
+        changed({ push: true });
+        window.scrollTo(0, 0);
+      },
+    }, name, count ? el("span", { class: "count", title: "New since your last visit" }, String(count)) : null);
+  }));
+  // On narrow screens, bring the current tab into view without moving the page.
+  const strip = $("tabs");
+  const current = strip.querySelector("[aria-current]");
+  if (current) {
+    const left = current.offsetLeft - strip.firstElementChild.offsetLeft;
+    const right = left + current.offsetWidth;
+    if (right > strip.scrollLeft + strip.clientWidth) strip.scrollLeft = right - strip.clientWidth;
+    else if (left < strip.scrollLeft) strip.scrollLeft = left;
   }
 }
 
 function render() {
-  renderChips();
-  const found = data.items.filter((i) => matches(i, state, baseline));
-  const days = groupByDay(found);
-  const shown = [];
-  let used = 0;
-  for (const day of days) {
-    if (used >= limit) break;
-    shown.push(day);
-    // A folded calendar group takes one line, however many entries it holds.
-    const calendar = day.items.filter((item) => item.source === "scrapedduck").length;
-    used += day.items.length - (calendar > CALENDAR_COLLAPSE ? calendar - 1 : 0);
-  }
-  $("timeline").replaceChildren(...shown.map(daySection));
-  if (!found.length) {
-    $("timeline").replaceChildren(el("p", { class: "empty" },
-      data.items.length ? "Nothing matches these filters." : "No news saved yet. Run the tracker first."));
-  }
-  $("more").hidden = shown.length === days.length;
-  $("count").textContent = isActive(state)
-    ? `${found.length} of ${data.items.length} items` : `${data.items.length} items`;
-  $("clear").hidden = !isActive(state);
-  const fresh = data.items.filter((i) => isNew(i, baseline)).length;
-  $("only-new").hidden = !fresh && !state.onlyNew;
-  $("only-new").textContent = `New since last visit: ${fresh}`;
-  $("only-new").setAttribute("aria-pressed", String(state.onlyNew));
-  $("mark-seen").hidden = !fresh;
+  renderControls();
+  const { state } = ctx;
+  const filtering = isActive(state);
+  const content = filtering
+    ? renderResults(ctx, ctx.data.items.filter((i) => matches(i, state, ctx.baseline)))
+    : SECTIONS[state.view](ctx);
+  document.body.dataset.view = filtering ? "results" : state.view;
+  $("view").replaceChildren(...content.flat(3).filter(Boolean));
 }
 
-function changed() {
-  limit = PAGE_SIZE;
-  history.replaceState(null, "", toHash(state) || location.pathname + location.search);
-  render();
-}
-
-function openChain(chain) {
-  const steps = chainSteps(chain, byId, data.stages);
-  $("chain-title").textContent = chain.title;
-  $("chain-summary").replaceChildren(...chainSummary(steps).flatMap((s, i) => [
-    i ? " → " : "", el("strong", {}, s.stage), ` ${shortDate.format(s.at)}`,
-  ]));
-  $("chain-steps").replaceChildren(...steps.map((s) => el("li", {},
-    el("div", { class: "meta" },
-      el("strong", {}, s.stage),
-      el("span", {}, shortDate.format(s.at)),
-      el("span", { class: "muted" }, sourceName(s.item.source))),
-    link(s.item.url, s.item.title))));
-  $("chain").showModal();
-}
-
-function renderStatus() {
-  $("updated").textContent = data.updated
-    ? `Last updated ${stampFormat.format(new Date(data.updated))}` : "Never updated";
+function renderFooter() {
+  const { data } = ctx;
+  $("updated").textContent = data.updated ? `Updated ${stampFormat.format(new Date(data.updated))}` : "Never updated";
   const stale = data.updated && Date.now() - new Date(data.updated) > 36 * 3600 * 1000;
   if (stale) $("updated").append(el("span", { class: "warn" }, " — updates seem to have stopped"));
   $("sources").replaceChildren(...Object.values(data.sources).map((source) => {
@@ -212,7 +158,6 @@ function renderStatus() {
       kind = "good";
       text = `working, checked ${stampFormat.format(new Date(source.checked))}`;
     } else if (source.enabled) {
-      kind = "off";
       text = "not checked yet";
     }
     return el("li", { class: kind }, el("strong", {}, source.name), `: ${text}`);
@@ -220,7 +165,7 @@ function renderStatus() {
   const record = data.record ?? [];
   $("record-block").hidden = !record.length;
   $("record").replaceChildren(...record.map((r) => el("li", {},
-    el("strong", {}, `${sourceName(r.source)}, ${r.label}`),
+    el("strong", {}, `${data.sources[r.source]?.name ?? r.source}, ${r.label}`),
     `: ${r.announced} of ${r.claims} announced later`)));
   if (data.repoUrl && safeUrl(data.repoUrl)) {
     $("run-now").href = `${data.repoUrl}/actions/workflows/update.yml`;
@@ -231,33 +176,55 @@ function renderStatus() {
 async function start() {
   const response = await fetch("data.json", { cache: "no-cache" });
   if (!response.ok) throw new Error(`data.json: HTTP ${response.status}`);
-  data = await response.json();
-  byId = new Map(data.items.map((i) => [i.id, i]));
-  chainsById = new Map(data.chains.map((c) => [c.id, c]));
-  baseline = chooseBaseline(read("localStorage", SEEN_KEY), read("sessionStorage", SESSION_KEY));
-  write("sessionStorage", SESSION_KEY, baseline);
+  const data = await response.json();
+  ctx.data = data;
+  ctx.items = new Map(data.items.map((i) => [i.id, i]));
+  ctx.chains = new Map(data.chains.map((c) => [c.id, c]));
+  ctx.anchors = new Map([...data.events, ...data.stories].map((a) => [a.id, a]));
+  ctx.baseline = chooseBaseline(read("localStorage", SEEN_KEY), read("sessionStorage", SESSION_KEY));
+  write("sessionStorage", SESSION_KEY, ctx.baseline);
   write("localStorage", SEEN_KEY, data.updated ?? "");
-  state = fromHash(location.hash, data.labels, data.topics);
-  $("search").value = state.query;
+  try {
+    const hidden = JSON.parse(read("localStorage", GROUPS_KEY) ?? "[]");
+    ctx.hiddenGroups = new Set(hidden.filter((g) => g in data.eventGroups));
+  } catch { /* a damaged setting is ignored */ }
+  const parse = () => fromHash(location.hash, data.labels, data.topics);
+  ctx.state = parse();
+  $("search").value = ctx.state.query;
 
-  $("search").addEventListener("input", (event) => { state.query = event.target.value; changed(); });
-  $("only-new").addEventListener("click", () => { state.onlyNew = !state.onlyNew; changed(); });
-  $("clear").addEventListener("click", () => { state = emptyState(); $("search").value = ""; changed(); });
-  $("mark-seen").addEventListener("click", () => {
-    baseline = data.updated;
-    write("sessionStorage", SESSION_KEY, baseline);
-    state.onlyNew = false;
+  $("search").addEventListener("input", (event) => { ctx.state.query = event.target.value; changed(); });
+  $("filter-toggle").addEventListener("click", () => {
+    filtersOpen = $("filters").hidden;
+    if (!filtersOpen) { ctx.state.labels.clear(); ctx.state.topics.clear(); }
     changed();
   });
-  $("more").addEventListener("click", () => { limit += PAGE_SIZE; render(); });
-  $("chain-close").addEventListener("click", () => $("chain").close());
-  $("chain").addEventListener("click", (event) => event.target === $("chain") && $("chain").close());
-  window.addEventListener("hashchange", () => {
-    state = fromHash(location.hash, data.labels, data.topics);
-    $("search").value = state.query;
-    render();
+  $("only-new").addEventListener("click", () => { ctx.state.onlyNew = !ctx.state.onlyNew; changed(); });
+  $("clear").addEventListener("click", () => {
+    filtersOpen = false;
+    $("search").value = "";
+    ctx.state = emptyState(ctx.state.view, ctx.state.month);
+    changed();
   });
-  renderStatus();
+  $("mark-seen").addEventListener("click", () => {
+    ctx.baseline = data.updated;
+    write("sessionStorage", SESSION_KEY, ctx.baseline);
+    ctx.state.onlyNew = false;
+    changed();
+  });
+  for (const dialog of document.querySelectorAll("dialog")) {
+    dialog.querySelector(".close").addEventListener("click", () => dialog.close());
+    dialog.addEventListener("click", (event) => event.target === dialog && dialog.close());
+  }
+  const navigate = () => {
+    closeDialogs();
+    ctx.state = parse();
+    ctx.limit = PAGE_SIZE;
+    $("search").value = ctx.state.query;
+    render();
+  };
+  window.addEventListener("popstate", navigate);
+  window.addEventListener("hashchange", navigate);
+  renderFooter();
   render();
 }
 

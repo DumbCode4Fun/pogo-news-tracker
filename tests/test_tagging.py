@@ -39,7 +39,7 @@ class Labels(unittest.TestCase):
         self.assertEqual(m.LEAK, tagging.community_label("Leaked: next season"))
         self.assertEqual(m.DATAMINE, tagging.community_label("New texts", ["Data mine"]))
         self.assertEqual(m.DATAMINE, tagging.community_label("Datamine report"))
-        self.assertEqual(m.RUMOR, tagging.community_label("Is Mega Clefable any good?"))
+        self.assertEqual(m.GUIDE, tagging.community_label("Is Mega Clefable any good?"))
 
 
 if __name__ == "__main__":

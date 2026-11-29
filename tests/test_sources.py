@@ -67,7 +67,7 @@ class Feeds(unittest.TestCase):
         self.assertEqual(["Tropical Paradise Brings Pyukumuku to Pokémon GO"],
                          [i["title"] for i in items])
         self.assertEqual("Pyukumuku makes its debut …", items[0]["summary"])
-        self.assertEqual(model.RUMOR, items[0]["label"])
+        self.assertEqual(model.GUIDE, items[0]["label"])
         self.assertEqual("2026-11-25T17:54:53Z", items[0]["published"])
 
     def test_gohub_summary_keeps_styled_words(self):

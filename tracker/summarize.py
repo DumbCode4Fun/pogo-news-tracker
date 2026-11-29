@@ -39,7 +39,8 @@ suggested_label, one of:
 - Official tease: a hint from the developer with no details yet
 - Datamine: found in the game's files, not announced
 - Leak: from outside the files, such as insiders or early store listings
-- Rumor / analysis: speculation or community breakdowns"""
+- Rumor: an unconfirmed claim or speculation
+- Guide: advice, analysis or a write-up that makes no unconfirmed claim"""
 
 SCHEMA = {
     "type": "object",

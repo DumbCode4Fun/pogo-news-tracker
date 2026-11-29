@@ -6,7 +6,8 @@ import tempfile
 from pathlib import Path
 
 from .duplicates import fold, folded_ids
-from .model import iso_utc, parse_iso_utc
+from .model import LABELS, iso_utc, parse_iso_utc
+from .tagging import community_label
 
 # Fields a source may legitimately change after an item was first seen.
 UPDATABLE = ("title", "url", "summary", "label", "topic", "event")
@@ -31,7 +32,15 @@ def load_items(path: Path) -> dict:
     store = json.loads(path.read_text(encoding="utf-8"))
     if not isinstance(store.get("items"), list):
         raise ValueError(f"{path} does not look like an item list")
+    relabel(store)
     return store
+
+
+def relabel(store: dict) -> None:
+    """Give items saved with a retired label one of today's, judged from the title."""
+    for item in store["items"]:
+        if item.get("label") not in LABELS:
+            item["label"] = community_label(item.get("title", ""))
 
 
 def save_items(path: Path, store: dict) -> None:

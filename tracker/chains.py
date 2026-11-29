@@ -165,5 +165,5 @@ def build_chains(items: list) -> list:
 
 
 # Order of the stages as they usually happen, used to name each step of a chain.
-STAGE = {m.DATAMINE: "Datamined", m.LEAK: "Leaked", m.TEASE: "Teased",
-         m.OFFICIAL: "Announced", m.RUMOR: "Discussed"}
+STAGE = {m.DATAMINE: "Datamined", m.LEAK: "Leaked", m.RUMOR: "Rumored", m.TEASE: "Teased",
+         m.OFFICIAL: "Announced", m.GUIDE: "Guide"}

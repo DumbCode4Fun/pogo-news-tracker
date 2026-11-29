@@ -5,62 +5,72 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
   <title>PoGo News Tracker</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="app.js"></script>
 </head>
 <body>
-  <header>
+  <header class="top">
     <div class="wrap head">
-      <div>
-        <h1>PoGo News Tracker</h1>
-        <p id="updated" class="muted">Loading…</p>
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <div>
+          <h1>PoGo News Tracker</h1>
+          <p id="updated" class="muted small">Loading…</p>
+        </div>
       </div>
       <a id="run-now" class="button" target="_blank" rel="noopener noreferrer" hidden
          title="Opens GitHub, where the repository owner can press Run workflow">Run now ↗</a>
     </div>
+    <nav class="wrap" aria-label="Sections"><div id="tabs" class="tabs"></div></nav>
   </header>
 
-  <section class="filters" aria-label="Filters">
-    <div class="wrap">
-      <input id="search" type="search" placeholder="Search titles and summaries" aria-label="Search" autocomplete="off">
+  <div class="wrap toolbar">
+    <div class="search-row">
+      <input id="search" type="search" placeholder="Search all news" aria-label="Search" autocomplete="off">
+      <button type="button" id="filter-toggle" class="button" aria-controls="filters" aria-expanded="false">Filters</button>
+    </div>
+    <div id="filters" class="filters" hidden>
       <div class="chips" id="labels" role="group" aria-label="Filter by label"></div>
       <div class="chips" id="topics" role="group" aria-label="Filter by topic"></div>
-      <div class="row">
-        <button type="button" id="only-new" class="chip" aria-pressed="false" hidden></button>
-        <button type="button" id="mark-seen" class="link" hidden>Mark all as seen</button>
-        <button type="button" id="clear" class="link" hidden>Clear filters</button>
-        <span id="count" class="muted" aria-live="polite"></span>
-      </div>
     </div>
-  </section>
+    <div class="row">
+      <button type="button" id="only-new" class="chip" aria-pressed="false" hidden></button>
+      <button type="button" id="mark-seen" class="link" hidden>Mark all as seen</button>
+      <button type="button" id="clear" class="link" hidden>Clear search and filters</button>
+    </div>
+  </div>
 
-  <main class="wrap">
-    <div id="timeline"></div>
-    <button type="button" id="more" class="button" hidden>Show older news</button>
-  </main>
+  <main id="view" class="wrap" aria-live="polite"></main>
+
+  <dialog id="event" aria-labelledby="event-title">
+    <div class="dialog-head">
+      <h2 id="event-title" class="dialog-title">Event</h2>
+      <button type="button" class="button close">Close</button>
+    </div>
+    <div class="dialog-body"></div>
+  </dialog>
 
   <dialog id="chain" aria-labelledby="chain-title">
     <div class="dialog-head">
-      <h2 id="chain-title">Linked chain</h2>
-      <button type="button" id="chain-close" class="link">Close</button>
+      <h2 id="chain-title" class="dialog-title">Linked chain</h2>
+      <button type="button" class="button close">Close</button>
     </div>
-    <p id="chain-summary"></p>
-    <ol id="chain-steps"></ol>
-    <p class="muted">Links are guessed from names in titles and excerpts and can be wrong.</p>
+    <div class="dialog-body"></div>
   </dialog>
 
   <footer class="wrap">
     <div id="record-block" hidden>
       <h2>Track record</h2>
       <ul id="record"></ul>
-      <p class="muted">Datamines, leaks and teases seen before any official post, and how many were announced afterwards.
-        Not announced yet is not the same as wrong.</p>
+      <p class="muted small">Datamines, leaks, rumors and teases seen before any official post, and how many were
+        announced afterwards. Not announced yet is not the same as wrong.</p>
     </div>
     <h2>Sources</h2>
     <ul id="sources"></ul>
-    <p class="muted">Event calendar data from <a href="https://leekduck.com/events/" rel="noopener noreferrer" target="_blank">Leek Duck</a>
+    <p class="muted small">Event calendar data from <a href="https://leekduck.com/events/" rel="noopener noreferrer" target="_blank">Leek Duck</a>
       via ScrapedDuck. Every entry links to its original page. Unofficial fan project, not affiliated
       with the developers or rights holders of Pokémon GO.</p>
   </footer>

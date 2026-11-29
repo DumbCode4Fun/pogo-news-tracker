@@ -117,11 +117,13 @@ class Code(unittest.TestCase):
             self.assertNotIn(forbidden, code)
 
     def test_page_never_builds_markup_from_text(self):
-        for name in ("app.js", "filters.js"):
-            code = (ROOT / "site" / name).read_text(encoding="utf-8")
+        scripts = sorted((ROOT / "site").glob("*.js"))
+        self.assertGreaterEqual(len(scripts), 5)
+        for path in scripts:
+            code = path.read_text(encoding="utf-8")
             self.assertIsNone(re.search(
-                r"innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\(|new Function",
-                code), name)
+                r"innerHTML|outerHTML|insertAdjacentHTML|document\.write|\beval\(|new Function"
+                r"""|setAttribute\(["'](href|src|style)""", code), path.name)
         page = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
         self.assertIn("default-src 'self'", page)
         self.assertNotIn("unsafe-inline", page)

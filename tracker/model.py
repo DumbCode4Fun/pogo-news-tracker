@@ -11,8 +11,10 @@ OFFICIAL = "Official"
 TEASE = "Official tease"
 DATAMINE = "Datamine"
 LEAK = "Leak"
-RUMOR = "Rumor / analysis"
-LABELS = [OFFICIAL, TEASE, DATAMINE, LEAK, RUMOR]
+RUMOR = "Rumor"
+GUIDE = "Guide"
+# Guide: advice, analysis or a write-up. It makes no unconfirmed claim of its own.
+LABELS = [OFFICIAL, TEASE, DATAMINE, LEAK, RUMOR, GUIDE]
 
 POKEMON = "Pokémon"
 EVENTS = "Events"

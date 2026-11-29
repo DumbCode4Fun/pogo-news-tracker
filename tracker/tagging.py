@@ -58,7 +58,15 @@ TEASE_RULES = _rx(
     r"\bis on the horizon\b",
 )
 
-LEAK_RULES = _rx(r"\bleak(s|ed|er)?\b", r"\binsider\b")
+LEAK_RULES = _rx(r"\bleak(s|ed|er|ers)?\b", r"\binsider\b")
+# Signs of an unconfirmed claim. Without one a community article is never a rumor.
+RUMOR_RULES = _rx(
+    r"\brumou?r(s|ed)?\b", r"\bspeculat\w*", r"\balleged(ly)?\b", r"\breportedly\b",
+    r"\bunconfirmed\b", r"\bhint(s|ing)? (at|that)\b",
+    r"\b(could|might|may) (soon |also |be )?(com(e|ing)|arriv\w*|return\w*|debut\w*|"
+    r"appear\w*|happen\w*|releas\w*|add\w*|bring\w*|get\w*)",
+    r"\b(is|are) [^?]{2,60} coming( soon)?( to pok[eé]mon go)?\?",
+)
 DATAMINE_RULES = _rx(r"\bdata ?-?min(e|ed|es|er|ers|ing)\b", r"\bdatamining\b")
 
 
@@ -87,11 +95,14 @@ def community_label(title, tags=()):
     """Label for community articles (GO Hub, Reddit).
 
     Only the title and the author's tags count: an article that merely mentions a
-    leak in passing is still analysis.
+    leak in passing is still a guide. Leak, datamine and rumor each need their own
+    wording; everything else is a guide.
     """
-    text = f"{title} {' '.join(tags)}"
+    text = f"{title} | {' | '.join(tags)}"
     if LEAK_RULES.search(text):
         return m.LEAK
     if DATAMINE_RULES.search(text):
         return m.DATAMINE
-    return m.RUMOR
+    if RUMOR_RULES.search(text):
+        return m.RUMOR
+    return m.GUIDE

@@ -5,8 +5,10 @@ export function fold(text) {
   return String(text ?? "").normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 }
 
-export function emptyState() {
-  return { labels: new Set(), topics: new Set(), query: "", onlyNew: false };
+export const VIEWS = ["now", "calendar", "news", "leaks", "guides"];
+
+export function emptyState(view = "now", month = "") {
+  return { view, month, labels: new Set(), topics: new Set(), query: "", onlyNew: false };
 }
 
 export function isActive(state) {
@@ -28,6 +30,8 @@ export function matches(item, state, baseline = null) {
 
 export function toHash(state) {
   const params = new URLSearchParams();
+  if (state.view && state.view !== "now") params.set("view", state.view);
+  if (state.view === "calendar" && state.month) params.set("month", state.month);
   for (const label of state.labels) params.append("label", label);
   for (const topic of state.topics) params.append("topic", topic);
   if (state.query.trim()) params.set("q", state.query.trim());
@@ -38,7 +42,11 @@ export function toHash(state) {
 
 export function fromHash(hash, labels, topics) {
   const params = new URLSearchParams(String(hash || "").replace(/^#/, ""));
+  const view = params.get("view");
+  const month = params.get("month") ?? "";
   return {
+    view: VIEWS.includes(view) ? view : "now",
+    month: /^\d{4}-\d{2}$/.test(month) ? month : "",
     labels: new Set(params.getAll("label").filter((v) => labels.includes(v))),
     topics: new Set(params.getAll("topic").filter((v) => topics.includes(v))),
     query: params.get("q") ?? "",
