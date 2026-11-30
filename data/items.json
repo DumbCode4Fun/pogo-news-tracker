@@ -1,7 +1,67 @@
 {
  "version": 1,
- "updated": "2026-11-30T13:08:39Z",
+ "updated": "2026-11-30T19:45:49Z",
  "items": [
+  {
+   "id": "fa2d19be1715f965",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_EVENT_PASS_POINT_LIVE_OPS_06, ITEM_EVENT_PASS_POINT_MONTHLY_03",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-11-30T18:36:29Z",
+   "first_seen": "2026-11-30T19:45:49Z",
+   "date": "2026-11-30T18:36:29Z"
+  },
+  {
+   "id": "e19f383f2d2d5ef1",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry removed (Shop)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "bundle.blackfridaystickers26.1",
+   "label": "Datamine",
+   "topic": "Shop",
+   "published": "2026-11-30T18:36:29Z",
+   "first_seen": "2026-11-30T19:45:49Z",
+   "date": "2026-11-30T18:36:29Z"
+  },
+  {
+   "id": "9aaa6ba5cb4ed7d5",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries changed (Raids)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BREAD_BATTLE_CLIENT_SETTINGS, REMOTE_RAID_LIMIT_SETTINGS",
+   "label": "Datamine",
+   "topic": "Raids",
+   "published": "2026-11-30T18:36:29Z",
+   "first_seen": "2026-11-30T19:45:49Z",
+   "date": "2026-11-30T18:36:29Z"
+  },
+  {
+   "id": "856573610a5bd906",
+   "source": "gohub",
+   "title": "Clone Pokémon Return to Pokémon GO for Special Raid Day With Armored Mewtwo",
+   "url": "https://pokemongohub.net/post/event/clone-special-raid-day-2026/",
+   "summary": "Clone Pikachu, Clone Venusaur, Clone Charizard, and Clone Blastoise return to Pokémon GO on Saturday, December 19, 2026, for Clone Special Raid Day. These four Pokémon made their GO debut during the Pokémon Day celebration in February 2020. If you want all four clones and…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-11-30T18:01:59Z",
+   "first_seen": "2026-11-30T19:45:49Z",
+   "date": "2026-11-30T18:01:59Z"
+  },
+  {
+   "id": "10faecb2e0e957e7",
+   "source": "official",
+   "title": "Clone Pokémon strike back during Clone Special Raid Day!",
+   "url": "https://pokemongo.com/news/clone-special-raid-day-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Raids",
+   "published": "2026-11-30T18:00:00Z",
+   "first_seen": "2026-11-30T19:45:49Z",
+   "date": "2026-11-30T18:00:00Z"
+  },
   {
    "id": "c3cbab35fbdb8c89",
    "source": "gohub",
