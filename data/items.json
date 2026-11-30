@@ -1,7 +1,55 @@
 {
  "version": 1,
- "updated": "2026-11-29T23:00:20Z",
+ "updated": "2026-11-30T13:08:39Z",
  "items": [
+  {
+   "id": "c3cbab35fbdb8c89",
+   "source": "gohub",
+   "title": "Pyukumuku Raid Guide",
+   "url": "https://pokemongohub.net/post/guide/pyukumuku-raid-guide/",
+   "summary": "Pyukumuku is a Tier 3 Raid boss in Pokémon GO. It can be caught with the following CP values: With mono Water typing, Pyukumuku is weak to Grass and Electric-type attacks. This Raid battle is an easy solo for high-level trainers, but those at a lower level may want to bring a…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-11-30T11:43:09Z",
+   "first_seen": "2026-11-30T13:08:39Z",
+   "date": "2026-11-30T11:43:09Z"
+  },
+  {
+   "id": "a75da82e16786c9d",
+   "source": "official",
+   "title": "Celebrate Pikachu’s Indonesia Journey with Pikachu wearing a batik shirt, Eevee, and Meltan!",
+   "url": "https://pokemongo.com/news/pikachus-indonesia-journey-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-11-30T11:03:32Z",
+   "first_seen": "2026-11-30T13:08:39Z",
+   "date": "2026-11-30T11:03:32Z"
+  },
+  {
+   "id": "7c2661de23b17236",
+   "source": "gohub",
+   "title": "Winter 2026 AR Photography Showcase",
+   "url": "https://pokemongohub.net/post/ar/winter-2026-ar-photography-showcase/",
+   "summary": "This month we asked to see your best winter themed AR photos, however winter looks where you live! For our final theme of 2026, we want to see your best or favourite photos you took this year! Submit by 28th December here. The below AR images have not been edited in any way…",
+   "label": "Guide",
+   "topic": "Pokémon",
+   "published": "2026-11-30T08:52:31Z",
+   "first_seen": "2026-11-30T13:08:39Z",
+   "date": "2026-11-30T08:52:31Z"
+  },
+  {
+   "id": "f60c5ead9b47fd15",
+   "source": "gohub",
+   "title": "How to Beat Dynamax Cryogonal in Pokémon GO: Best Counters and Teams",
+   "url": "https://pokemongohub.net/post/guide/cryogonal-max-battle-guide/",
+   "summary": "Cryogonal Max Monday takes place on Monday, November 30, 2026, from 6:00 a.m. to 7:00 p.m. local time, when Cryogonal will be appearing in Power Spots. This Max Monday is the fifth in November and it is the return of Dynamax Cryogonal! Dynamax Cryogonal is an Ice type, which…",
+   "label": "Guide",
+   "topic": "Pokémon",
+   "published": "2026-11-30T08:00:47Z",
+   "first_seen": "2026-11-30T13:08:39Z",
+   "date": "2026-11-30T08:00:47Z"
+  },
   {
    "id": "fe7e43a7fba78ccf",
    "source": "scrapedduck",
@@ -658,9 +706,9 @@
    "topic": "Raids",
    "published": null,
    "event": {
+    "type": "raid-day",
     "start": null,
-    "end": null,
-    "type": "raid-day"
+    "end": null
    },
    "first_seen": "2026-11-29T20:13:57Z",
    "date": "2026-11-29T20:13:57Z"
