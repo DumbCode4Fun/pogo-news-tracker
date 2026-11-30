@@ -58,7 +58,7 @@ def run(root: Path, env, only=None, fetcher=None, now=None, send_alerts=True) ->
     added, saves, failures = [], [], 0
     for name in wanted:
         module = REGISTRY[name]
-        context = Context(fetcher, now, data_dir, config["sources"].get(name, {}), env)
+        context = Context(fetcher, now, data_dir, config["sources"].get(name, {}), env, store)
         entry = dict(status.get(name, {}), checked=iso_utc(now))
         try:
             result = module.fetch(context)

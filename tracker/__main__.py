@@ -1,4 +1,4 @@
-"""Command line: python -m tracker run | build | serve | test-alert | app"""
+"""Command line: python -m tracker run | build | serve | test-alert | app | backfill"""
 
 import argparse
 import functools
@@ -7,10 +7,11 @@ import json
 import os
 import sys
 import tempfile
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
-from . import alerts, appcompare, build, phone, run, storage
+from . import alerts, appcompare, backfill, build, phone, run, storage
+from .fetch import Fetcher
 from .sources import REGISTRY
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,6 +76,9 @@ def main(argv=None) -> int:
     source.add_argument("--apk", nargs="+", type=Path, help="app files already on this computer")
     app_parser.add_argument("--version-name", help="with --apk, for example 0.439.0")
     app_parser.add_argument("--version-code", type=int, help="with --apk, a number that only grows")
+    past_parser = commands.add_parser("backfill", help="collect events that are already over")
+    past_parser.add_argument("--since", type=date.fromisoformat, required=True,
+                             help="first day to cover, as 2026-09-01")
     serve_parser = commands.add_parser("serve", help="preview the built site on this PC")
     serve_parser.add_argument("--port", type=int, default=8765)
     args = parser.parse_args(argv)
@@ -93,6 +97,9 @@ def main(argv=None) -> int:
                            run.load_status(ROOT / "data" / "status.json"), config,
                            run.repo_url(os.environ))
         print(f"{len(data['items'])} items, site rebuilt in dist/")
+        return 0
+    if args.command == "backfill":
+        backfill.backfill(ROOT, Fetcher(delay=2.5), datetime.now(timezone.utc), args.since)
         return 0
     serve(args.port)
     return 0

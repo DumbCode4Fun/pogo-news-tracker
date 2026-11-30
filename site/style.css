@@ -145,6 +145,13 @@ main > section, main > .columns { margin-top: 22px; }
 .pill.live { background: var(--guide); border-color: var(--guide); color: var(--panel); }
 .pill.upcoming { border-color: var(--accent); color: var(--accent); }
 .pill.ended { color: var(--muted); }
+.pill.check { border-color: var(--rumor); color: var(--rumor); }
+.notes { list-style: none; padding: 0; margin: 8px 0; font-size: .85rem; }
+.notes li { border-left: 3px solid var(--line); padding: 2px 0 2px 8px; margin-bottom: 6px; }
+.notes li.conflict, .notes li.reported { border-left-color: var(--rumor); }
+.ended { opacity: .75; }
+.earlier { margin: 12px 0; }
+.earlier summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
 .confirmed { color: var(--guide); font-weight: 700; }
 h3 a, .title { color: var(--text); text-decoration: none; }
 .title { background: none; border: 0; padding: 0; font-weight: inherit; text-align: left; }

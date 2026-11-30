@@ -1,6 +1,7 @@
 // Building blocks of the page. Everything from the data is inserted as text, and
 // only checked https addresses become links.
 
+import { isFlagged } from "./calendar.js";
 import { chainSteps, chainSummary, dayKey, eventStatus, eventTime, isNew, safeUrl } from "./filters.js";
 
 const dayFormat = new Intl.DateTimeFormat("en-GB", { weekday: "long", day: "numeric", month: "long" });
@@ -59,6 +60,20 @@ export function whenText(event) {
 export function statusPill(event) {
   const status = eventStatus(event);
   return status ? el("span", { class: `pill ${status.split(" ")[0].toLowerCase()}` }, status) : null;
+}
+
+export function checkPill(event) {
+  return isFlagged(event) ? el("span", { class: "pill check" }, "⚠ Check times") : null;
+}
+
+// Where an entry's times or bosses come from, and where sources disagree.
+export function noteList(notes) {
+  if (!notes?.length) return null;
+  return el("ul", { class: "notes" }, notes.map((note) => el("li", { class: note.kind },
+    note.kind === "reported" ? el("strong", {}, "Reported, not official: ") : null,
+    note.kind === "conflict" ? el("strong", {}, "⚠ Sources differ: ") : null,
+    note.text, " ",
+    note.links.flatMap((s, i) => [i ? " · " : "", link(s.url, `${s.name} ↗`)]))));
 }
 
 export function newMark(ctx, ...items) {
@@ -132,6 +147,7 @@ export function card(ctx, item) {
       el("span", { class: "muted" }, sourceName(ctx, item.source)), newMark(ctx, item)),
     el("h3", {}, link(item.url, item.title)),
     anchorItself ? el("p", { class: "when" }, statusPill(item.event), " ", whenText(item.event)) : null,
+    noteList(item.notes),
     summary ? el("p", { class: "summary" }, summary) : null,
     item.ai ? el("p", { class: "ai" }, el("strong", {}, "Claude: "), item.ai.summary,
       item.ai.label !== item.label ? el("span", { class: "muted" }, ` (suggests the label “${item.ai.label}”)`) : null) : null,
@@ -152,7 +168,7 @@ export function eventTile(ctx, anchor) {
     anchor.videos.length ? `${anchor.videos.length} video${anchor.videos.length === 1 ? "" : "s"}` : null,
   ].filter(Boolean);
   return el("button", { type: "button", class: `tile g-${anchor.group}`, onclick: () => ctx.openEvent(anchor.id) },
-    el("span", { class: "tile-top" }, groupChip(ctx, anchor.group), statusPill(anchor),
+    el("span", { class: "tile-top" }, groupChip(ctx, anchor.group), statusPill(anchor), checkPill(anchor),
       newMark(ctx, item, ...[...anchor.official, ...anchor.guides].map((id) => ctx.items.get(id)))),
     el("span", { class: "tile-title" }, anchor.title),
     el("span", { class: "tile-when" }, whenText(anchor)),
@@ -180,6 +196,7 @@ export function fillEventDialog(ctx, dialog, anchor) {
     isEvent ? el("p", { class: "meta" }, groupChip(ctx, anchor.group), statusPill(anchor), newMark(ctx, calendarEntry)) : null,
     isEvent ? el("p", { class: "dates" }, whenText(anchor)) : null,
     isEvent && anchor.start && !anchor.start.endsWith("Z") ? el("p", { class: "muted small" }, "Times are local time wherever you play.") : null,
+    noteList(anchor.notes),
     calendarEntry?.summary && isEvent ? el("p", { class: "summary" }, calendarEntry.summary) : null,
     ...section("Official", anchor.official.length
       ? linkList(ctx, anchor.official)
@@ -188,7 +205,7 @@ export function fillEventDialog(ctx, dialog, anchor) {
     ...section("Guides", anchor.guides.length
       ? linkList(ctx, anchor.guides) : el("p", { class: "muted" }, "No guides yet.")),
     el("p", { class: "actions" },
-      isEvent ? link(anchor.url, "Calendar entry on Leek Duck ↗") : null,
+      isEvent && anchor.source === "scrapedduck" ? link(anchor.url, "Calendar entry on Leek Duck ↗") : null,
       chain ? chainButton(ctx, chain) : null),
   ].flat().filter(Boolean));
 }

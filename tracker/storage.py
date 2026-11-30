@@ -91,8 +91,16 @@ def merge(store: dict, incoming: list, now) -> list:
             added.append(new)
             continue
         for field in UPDATABLE:
-            if field in item:
-                old[field] = item[field]
+            if field not in item:
+                continue
+            if field == "event" and old.get("event"):
+                # The feed sometimes loses a date; the one already known stays.
+                kept = {k: v for k, v in old["event"].items() if v}
+                old[field] = dict(kept, **{k: v for k, v in item[field].items() if v})
+                for k in ("start", "end"):
+                    old[field].setdefault(k, None)
+                continue
+            old[field] = item[field]
         if item.get("published") and not old.get("published"):
             old["published"] = item["published"]
             old["date"] = _timeline_date(old, now)

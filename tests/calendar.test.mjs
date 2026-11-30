@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 
 import {
-  agenda, dayNumber, eventSpan, isLong, layoutWeek, monthKey, monthWeeks, nowAndNext,
-  overlapsMonth, parseMonth,
+  agenda, dayNumber, earlier, eventSpan, isFlagged, isLong, layoutWeek, monthKey, monthWeeks,
+  nowAndNext, overlapsMonth, parseMonth,
 } from "../site/calendar.js";
 import { emptyState, fromHash, toHash } from "../site/filters.js";
 
@@ -103,4 +103,21 @@ test("the datamine status filter travels in the address", () => {
   assert.deepEqual(fromHash(toHash(state), [], []), state);
   assert.equal(fromHash("#view=leaks&status=evil", [], []).status, "");
   assert.equal(toHash(emptyState("news", "", "live")), "#view=news");
+});
+
+test("earlier events of the current month are listed apart", () => {
+  const events = [
+    event("over", "2026-12-02T10:00:00.000", "2026-12-04T20:00:00.000"),
+    event("running", "2026-12-01T10:00:00.000", "2026-12-20T20:00:00.000"),
+    event("soon", "2026-12-12T14:00:00.000"),
+  ];
+  assert.deepEqual(earlier(events, 2026, 11, day(2026, 12, 10)).map((e) => e.title), ["over"]);
+  assert.deepEqual(earlier(events, 2026, 11, day(2027, 1, 10)), []);
+});
+
+test("entries are flagged when sources differ or a time was corrected", () => {
+  assert.equal(isFlagged({}), false);
+  assert.equal(isFlagged({ notes: [{ kind: "official" }, { kind: "dates" }] }), false);
+  assert.equal(isFlagged({ notes: [{ kind: "conflict" }] }), true);
+  assert.equal(isFlagged({ notes: [{ kind: "reported" }] }), true);
 });

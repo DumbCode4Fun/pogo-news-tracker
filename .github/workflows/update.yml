@@ -113,7 +113,7 @@ jobs:
 
       - name: Save the news list
         run: |
-          for file in data/items.json data/status.json data/gm_snapshot.json data/assets_state.json; do
+          for file in data/items.json data/status.json data/gm_snapshot.json data/assets_state.json data/event_pages.json; do
             if [ -f "$file" ]; then git add -- "$file"; fi
           done
           if git diff --cached --quiet; then

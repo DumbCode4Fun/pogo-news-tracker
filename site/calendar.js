@@ -112,6 +112,22 @@ export function nowAndNext(events, now = new Date(), days = 14) {
   return { live, soon };
 }
 
+// Sources disagree about this entry, or its time was corrected by hand.
+export function isFlagged(event) {
+  return (event.notes ?? []).some((n) => n.kind === "conflict" || n.kind === "reported");
+}
+
+// Events of the current month that are already over: the phone list starts today,
+// so they are listed apart. Empty for any other month.
+export function earlier(events, year, month, today) {
+  const first = dayNumber(new Date(year, month, 1));
+  if (today < first || today > dayNumber(new Date(year, month + 1, 0))) return [];
+  return events.filter((event) => {
+    const span = eventSpan(event);
+    return span && span.last >= first && span.last < today;
+  });
+}
+
 export function monthKey(year, month) {
   const date = new Date(year, month, 1);
   return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}`;

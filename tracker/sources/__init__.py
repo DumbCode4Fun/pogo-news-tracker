@@ -22,6 +22,7 @@ class Context:
     data_dir: Path
     settings: dict
     env: Mapping = field(default_factory=dict)
+    store: Mapping = field(default_factory=dict)  # the news merged so far
 
 
 @dataclass
@@ -30,8 +31,8 @@ class Result:
     save: Optional[Callable[[], None]] = None
 
 
-from . import (appcompare, assets, gamemaster, gohub, official, reddit,  # noqa: E402
-               scrapedduck, youtube)
+from . import (appcompare, assets, eventpages, gamemaster, gohub, official,  # noqa: E402
+               reddit, scrapedduck, youtube)
 
 REGISTRY = {
     "official": official,
@@ -42,4 +43,6 @@ REGISTRY = {
     "assets": assets,
     "youtube": youtube,
     "appcompare": appcompare,
+    # Last: it reads the pages of what the others found.
+    "eventpages": eventpages,
 }

@@ -7,7 +7,8 @@
     "gamemaster": { "enabled": true },
     "assets": { "enabled": true },
     "youtube": { "enabled": true },
-    "appcompare": { "enabled": true }
+    "appcompare": { "enabled": true },
+    "eventpages": { "enabled": true }
   },
   "claude": { "enabled": false, "model": "claude-opus-5-5", "max_items_per_run": 20 }
 }

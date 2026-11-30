@@ -5,17 +5,20 @@ import json
 import re
 from pathlib import Path
 
-from . import chains, events, findings, model, record
+from . import chains, events, findings, model, record, schedule
 from .sources import REGISTRY
 from .storage import write_text_atomic
 
 
-def site_data(store, status, config, repo_url="", researched=None):
+def site_data(store, status, config, repo_url="", researched=None, calendar=None):
     researched = researched or {"checked": None, "items": []}
+    calendar = calendar or {}
     items = store["items"]
     linked = chains.build_chains(items)
     chain_of = {ident: chain["id"] for chain in linked for ident in chain["items"]}
-    grouped = events.build(items)
+    shown = schedule.apply(items, calendar.get("pages"), calendar.get("past"),
+                           calendar.get("corrections", ()))
+    grouped = events.build(shown)
     sources = {}
     for name, module in REGISTRY.items():
         enabled = bool(config["sources"].get(name, {}).get("enabled"))
@@ -27,12 +30,14 @@ def site_data(store, status, config, repo_url="", researched=None):
         "stages": chains.STAGE,
         "sources": sources,
         "repoUrl": repo_url,
-        # Researched findings join the page only: no chains, events or "new" marks.
+        # Past events, entries from official pages and researched findings join the
+        # page only: no chains, alerts or "new" marks.
         "items": [dict(item, chain=chain_of.get(item["id"]),
                        about=grouped["about"].get(item["id"]),
                        covers=grouped["covers"].get(item["id"], []))
-                  for item in [*items, *researched["items"]]],
+                  for item in [*shown, *researched["items"]]],
         "findingsChecked": researched["checked"],
+        "calendarSince": (calendar.get("past") or {}).get("since"),
         "events": grouped["events"],
         "stories": grouped["stories"],
         "eventGroups": events.GROUPS,
@@ -72,7 +77,14 @@ def build(root: Path, store, status, config, repo_url=""):
     except findings.FindingError as exc:  # the news must still be published
         print(f"warning: past findings left out: {model.one_line(exc)}")
         researched = None
-    data = site_data(store, status, config, repo_url, researched)
+    calendar = {}
+    for name, loader in (("pages", schedule.load_pages), ("past", schedule.load_past),
+                         ("corrections", schedule.load_corrections)):
+        try:
+            calendar[name] = loader(root / "data")
+        except schedule.ScheduleError as exc:
+            print(f"warning: calendar {name} left out: {model.one_line(exc)}")
+    data = site_data(store, status, config, repo_url, researched, calendar)
     write_text_atomic(dist / "data.json",
                       json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     return data

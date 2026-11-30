@@ -25,6 +25,7 @@ GROUP_OF = {
     "max-battles": "max", "max-mondays": "max", "community-day": "community",
     "pokemon-spotlight-hour": "spotlight", "go-battle-league": "pvp", "season": "season",
     "go-pass": "season", "pokemon-go-tour": "tour", "pokemon-go-fest": "tour",
+    "wild-area": "tour", "city-safari": "tour",
     "research": "research", "timed-research": "research", "choose-your-path": "research",
 }
 # An article must use this word to be about an entry of this type: "December"
@@ -82,6 +83,7 @@ def anchor_of(item) -> dict:
         "id": item["id"], "title": item["title"], "type": event["type"],
         "group": GROUP_OF.get(event["type"], "event"), "start": event["start"],
         "end": event["end"], "url": item["url"], "official": [], "videos": [], "guides": [],
+        "source": item["source"], "notes": item.get("notes", []),
         "_name": name, "_core": name - SPECIFIC_GENERIC, "_seen": item["first_seen"],
     }
 
@@ -154,15 +156,23 @@ def covered_by(roundup, anchors):
 def build(items) -> dict:
     """{"events": [...], "stories": [...], "about": {item id: anchor id},
     "covers": {item id: [anchor ids]}}"""
-    anchors = [anchor_of(i) for i in items if i["source"] == "scrapedduck" and i.get("event")]
+    calendar = [i for i in items if i.get("event")]
+    anchors = [anchor_of(i) for i in calendar]
     about, covers, stories = {}, {}, []
 
     def attach(item, anchor, role):
         anchor[role].append(item["id"])
         about[item["id"]] = anchor["id"]
 
+    # An entry made from an official page already names its post.
+    posts = {i["id"]: i["post"] for i in calendar if i.get("post")}
+    for anchor in anchors:
+        if anchor["id"] in posts:
+            anchor["official"].append(posts[anchor["id"]])
+
     roles = {"official": "official", "youtube": "videos"}
-    official = sorted((i for i in items if i["source"] == "official"), key=lambda i: i["date"])
+    official = sorted((i for i in items if i["source"] == "official" and not i.get("event")),
+                      key=lambda i: i["date"])
     for item in official:
         if _ROUNDUP.search(item["title"]):
             continue

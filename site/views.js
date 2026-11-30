@@ -1,10 +1,10 @@
 // The sections of the page. Each takes the context and returns elements.
 
 import {
-  agenda, dateOf, dayNumber, eventSpan, isLong, layoutWeek, monthKey, monthWeeks, nowAndNext,
-  overlapsMonth, parseMonth,
+  agenda, dateOf, dayNumber, earlier, eventSpan, isFlagged, isLong, layoutWeek, monthKey,
+  monthWeeks, nowAndNext, overlapsMonth, parseMonth,
 } from "./calendar.js";
-import { dayKey, eventTime, groupByDay, isNew } from "./filters.js";
+import { dayKey, eventStatus, eventTime, groupByDay, isNew } from "./filters.js";
 import {
   badge, card, dayTitle, el, eventTile, findingEntry, groupChip, linkList, newMark, shortDate,
   STATUS_NAMES, statusPill, weekdayDate, whenText,
@@ -15,6 +15,10 @@ const NEWS_SOURCES = new Set(["official", "youtube"]);
 const CLAIMS = new Set(["Datamine", "Leak", "Rumor"]);
 const MAX_LANES = 6;
 const monthFormat = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric" });
+const sinceFormat = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "long", year: "numeric" });
+
+// News as it was collected: past events and calendar entries are left out.
+const isNews = (item) => NEWS_SOURCES.has(item.source) && !item.past && !item.event;
 
 // Which section each item belongs to, for the "new" counts on the tabs.
 export function sectionOf(item) {
@@ -57,7 +61,7 @@ export function renderNow(ctx) {
   const background = live.filter(long);
   const fresh = ctx.data.items.filter((i) => isNew(i, ctx.baseline))
     .sort((a, b) => (a.date < b.date ? 1 : -1));
-  const latest = ctx.data.items.filter((i) => NEWS_SOURCES.has(i.source))
+  const latest = ctx.data.items.filter(isNews)
     .sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 5);
   const soonDays = new Map();
   for (const event of soon) {
@@ -87,14 +91,19 @@ export function renderNow(ctx) {
   ];
 }
 
+const marked = (event) => `${isFlagged(event) ? "⚠ " : ""}${event.title}`;
+const over = (event) => (eventStatus(event) === "Ended" ? "ended" : "");
+
 function barLabel(bar) {
-  return `${bar.before ? "‹ " : ""}${bar.event.title}${bar.after ? " ›" : ""}`;
+  return `${bar.before ? "‹ " : ""}${marked(bar.event)}${bar.after ? " ›" : ""}`;
 }
 
 function eventBar(ctx, event, props, text) {
   return el("button", {
-    type: "button", title: `${event.title}\n${whenText(event)}`,
-    ...props, class: `bar g-${event.group} ${props.class ?? ""}`, onclick: () => ctx.openEvent(event.id),
+    type: "button",
+    title: `${event.title}\n${whenText(event)}${isFlagged(event) ? "\nSources differ: open for details" : ""}`,
+    ...props, class: `bar g-${event.group} ${over(event)} ${props.class ?? ""}`,
+    onclick: () => ctx.openEvent(event.id),
   }, text);
 }
 
@@ -126,15 +135,26 @@ function monthGrid(ctx, events, year, month) {
     }));
 }
 
-function agendaList(ctx, events, year, month) {
-  const days = agenda(events, year, month, dayNumber(new Date()));
-  if (!days.length) return el("div", { class: "agenda" }, empty("Nothing from here to the end of the month."));
-  return el("div", { class: "agenda" }, days.map((day) => el("section", { class: "day" },
+function agendaDays(ctx, days) {
+  return days.map((day) => el("section", { class: "day" },
     el("h3", { class: "day-title" }, day.number === dayNumber(new Date()) ? "Today" : weekdayDate.format(day.date)),
     day.entries.map(({ event, running }) => el("button", {
-      type: "button", class: `row-event g-${event.group}`, onclick: () => ctx.openEvent(event.id),
-    }, el("span", { class: "tile-title" }, event.title),
-      el("span", { class: "tile-when" }, running ? `Running until ${shortDate.format(eventTime(event.end))}` : whenText(event)))))));
+      type: "button", class: `row-event g-${event.group} ${over(event)}`, onclick: () => ctx.openEvent(event.id),
+    }, el("span", { class: "tile-title" }, marked(event)),
+      el("span", { class: "tile-when" }, running ? `Running until ${shortDate.format(eventTime(event.end))}` : whenText(event))))));
+}
+
+function agendaList(ctx, events, year, month) {
+  const today = dayNumber(new Date());
+  const days = agenda(events, year, month, today);
+  const past = earlier(events, year, month, today);
+  const box = past.length ? el("details", { class: "earlier", open: ctx.earlierOpen },
+    el("summary", {}, `Earlier this month (${past.length})`),
+    // No day counts as today, so the list starts on the first of the month.
+    agendaDays(ctx, agenda(past, year, month, 0))) : null;
+  box?.addEventListener("toggle", () => { ctx.earlierOpen = box.open; });
+  return el("div", { class: "agenda" }, box,
+    days.length ? agendaDays(ctx, days) : empty("Nothing from here to the end of the month."));
 }
 
 // Seasons, passes and other long entries, folded away where space is short.
@@ -175,7 +195,9 @@ export function renderCalendar(ctx) {
     inMonth.length ? null : empty("No events are listed for this month."),
     undated.length ? el("p", { class: "running" }, el("span", { class: "muted" }, "Date to be announced: "),
       undated.map((e) => el("button", { type: "button", class: `tag g-${e.group}`, onclick: () => ctx.openEvent(e.id) }, e.title))) : null,
-    el("p", { class: "muted small" }, "The calendar starts on the day the tracker first saw an event; earlier events are not listed."),
+    el("p", { class: "muted small" }, ctx.data.calendarSince
+      ? `Events that ended before the tracker started were added afterwards from event pages, back to ${sinceFormat.format(new Date(`${ctx.data.calendarSince}T12:00:00`))}. ⚠ marks entries where sources differ.`
+      : "The calendar starts on the day the tracker first saw an event; earlier events are not listed."),
   ];
 }
 
@@ -183,7 +205,7 @@ export function renderCalendar(ctx) {
 function newsEntries(ctx) {
   const entries = [];
   const grouped = new Map();
-  for (const item of ctx.data.items.filter((i) => NEWS_SOURCES.has(i.source))) {
+  for (const item of ctx.data.items.filter(isNews)) {
     const anchor = item.about ? ctx.anchors.get(item.about) : null;
     if (!anchor) {
       entries.push({ date: item.date, item });

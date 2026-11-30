@@ -27,6 +27,38 @@ listed sites. They are added when the page is built, so they never count as new
 or set off alerts. Statuses do not update by themselves: edit the file and the
 `checked` date.
 
+## Calendar checks and past events
+
+The calendar feed (Leek Duck through ScrapedDuck) is checked when the page is
+built (`tracker/schedule.py`); the saved news list is not changed.
+
+- Official event pages are read for their dates and raid bosses. Mega, 5-star and
+  Shadow bosses listed for an event of two days or more get their own calendar
+  entry unless the feed already has them.
+- A feed raid entry of the same kind that names none of those bosses, and overlaps
+  the event by a day or more, is marked ⚠ "Sources differ" with both versions.
+- An official page with the same event name wins over the feed's dates, and the
+  entry says what the feed had.
+- An entry the feed gives without a date takes it from its Leek Duck page.
+- Bosses under a footnote, their own subheading or dates of their own are left
+  out, as are all bosses on a page that opens with another event's dates.
+- Multi-day events held on separate days become one entry per run of days.
+- `data/corrections.json` holds corrections made by hand. Each names the sources
+  that were read, is shown as "Reported, not official" when it rests on reports,
+  and stops applying once the feed changes that start time.
+
+Past events are in `data/past_events.json`, collected once with:
+
+```powershell
+python -m tracker backfill --since 2026-06-01
+```
+
+It reads every candidate event page in Leek Duck's sitemap and the official posts
+of that period, 2.5 seconds apart (about 20 minutes), and keeps names, times,
+bosses and links only. Past events and entries made from official pages never
+count as new, never set off alerts and are not listed under News. Events that end
+from now on stay in the calendar because the saved list keeps them.
+
 ## The page
 
 - **Now & next**: what is running, the next 14 days, latest official news and
@@ -80,6 +112,9 @@ A source that fails is shown as failed on the page and never stops the others.
 | `tracker/tagging.py` | the keyword rules for labels and topics |
 | `tracker/chains.py` | which items get linked together |
 | `tracker/events.py` | which news is about which announced event |
+| `tracker/schedule.py` | checks the calendar against event pages, adds past events |
+| `tracker/officialpage.py`, `tracker/leekpage.py` | read one event page |
+| `tracker/backfill.py` | collects events that are already over |
 | `tracker/findings.py` | checks and loads the researched past datamines |
 | `tracker/gmdiff.py` | Game Master changes turned into sentences |
 | `tracker/appcompare.py` | our own comparison of app versions |
@@ -93,7 +128,8 @@ A source that fails is shown as failed on the page and never stops the others.
 | Source | State | Notes |
 | --- | --- | --- |
 | pokemongo.com/news | on, works | No RSS feed. The list page is read; a redesign would break it (reported as failed). |
-| Leek Duck calendar (ScrapedDuck) | on, works | Updated the same day. Unofficial; credit shown on the page. |
+| Leek Duck calendar (ScrapedDuck) | on, works | Updated the same day. Unofficial; credit shown on the page. Can lag behind a change: see the calendar checks above. |
+| Event pages | on | New or running official event posts (at most 30 pages a run) and the Leek Duck page of undated entries. |
 | Pokémon GO Hub main feed | on, works | Other games' posts are filtered out. |
 | Pokémon GO Hub datamine tag feed | on, works | Nearly dormant: newest post 6 May 2026. Posts over a year old are skipped. |
 | r/TheSilphRoad | **off** | `reddit.com/robots.txt` disallows all automated access. The feed was not fetched; the reader is tested on sample data only. |
@@ -302,9 +338,14 @@ Everything downloaded is treated as untrusted:
   move pool changes, one-word item names, or news that only shows a name beyond
   its excerpt.
 - An article is matched to an event only when its title names it. Guides about
-  events that ended before the tracker started have nothing to match and show no
-  "Confirmed event" mark. The calendar likewise begins with what the tracker has
-  seen.
+  events that ended before 1 June 2026 have nothing to match and show no
+  "Confirmed event" mark.
+- Past events come from the pages Leek Duck still lists, so some may be missing.
+- No official page gives the weekly raid rotation. Rotation entries rest on Leek
+  Duck unless an official event page contradicts them, and a change announced
+  only by support or on social media is not noticed without a hand correction.
+- A date once known is kept when the feed later gives none, even if the event was
+  in fact postponed without a new date.
 - Official social accounts and in-game news are not read.
 - Calendar entries have no publication date: they are filed under the day they
   were first seen, or under their start date if they had already begun.
