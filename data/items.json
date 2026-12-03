@@ -1,7 +1,65 @@
 {
  "version": 1,
- "updated": "2026-12-03T08:21:37Z",
+ "updated": "2026-12-03T14:18:46Z",
  "items": [
+  {
+   "id": "6ec390391f437bc6",
+   "source": "scrapedduck",
+   "title": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+   "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+   "summary": "Pokémon GO Tour",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-02-20T02:00:00.000Z",
+    "end": "2027-02-22T04:00:00.000Z",
+    "type": "pokemon-go-tour"
+   },
+   "first_seen": "2026-12-03T14:18:46Z",
+   "date": "2026-12-03T14:18:46Z"
+  },
+  {
+   "id": "06cba942b0b54882",
+   "source": "scrapedduck",
+   "title": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+   "url": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+   "summary": "Pokémon GO Tour",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-02-19T09:00:00.000Z",
+    "end": "2027-02-21T11:00:00.000Z",
+    "type": "pokemon-go-tour"
+   },
+   "first_seen": "2026-12-03T14:18:46Z",
+   "date": "2026-12-03T14:18:46Z"
+  },
+  {
+   "id": "4ec6e5d85c50943e",
+   "source": "gohub",
+   "title": "Is Chilling Water+ Mega Slowbro Worth it for Pokémon GO PvE?",
+   "url": "https://pokemongohub.net/post/meta/is-chilling-water-mega-slowbro-worth-it-for-pokemon-go-pve/",
+   "summary": "Greetings Trainers! It has been a busy time for the game. The Tropical Paradise event has brought Pyukumuku into Pokémon GO for the first time with its shiny variant available from launch. Alongside that debut, there has been plenty of Pokémon-related news both inside and…",
+   "label": "Guide",
+   "topic": "Pokémon",
+   "published": "2026-12-03T11:34:21Z",
+   "first_seen": "2026-12-03T14:18:46Z",
+   "date": "2026-12-03T11:34:21Z"
+  },
+  {
+   "id": "bbb80efda9433cbf",
+   "source": "gohub",
+   "title": "Minior Showers: Geminids (December 2026)",
+   "url": "https://pokemongohub.net/post/event/minior-showers-geminids-december-2026/",
+   "summary": "Minior Showers brings with it the different core forms of Minior, and is a series of events timed to coincide with real-world meteor showers. The third event runs from December 11 to 16, 2026, bringing with it the debut of two new Colour Core Minior, one in the Northern…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-03T09:31:09Z",
+   "first_seen": "2026-12-03T14:18:46Z",
+   "date": "2026-12-03T09:31:09Z"
+  },
   {
    "id": "d477793c4db05fb8",
    "source": "gohub",
@@ -576,8 +634,8 @@
    "topic": "Events",
    "published": null,
    "event": {
-    "start": "2027-02-18T16:00:00.000Z",
-    "end": "2027-02-21T15:59:59.000Z",
+    "start": "2027-02-19T01:00:00.000Z",
+    "end": "2027-02-21T09:00:00.000Z",
     "type": "pokemon-go-tour"
    },
    "first_seen": "2026-11-29T20:13:57Z",
@@ -712,8 +770,8 @@
    "topic": "Events",
    "published": null,
    "event": {
-    "start": "2027-02-19T08:00:00.000Z",
-    "end": "2027-02-22T07:59:59.000Z",
+    "start": "2027-02-19T17:00:00.000Z",
+    "end": "2027-02-22T01:00:00.000Z",
     "type": "pokemon-go-tour"
    },
    "first_seen": "2026-11-29T20:13:57Z",
@@ -882,8 +940,8 @@
    "topic": "Events",
    "published": null,
    "event": {
-    "start": "2027-02-27T00:00:00.000",
-    "end": "2027-02-28T23:59:59.000",
+    "start": "2027-02-27T10:00:00.000",
+    "end": "2027-02-28T18:00:00.000",
     "type": "pokemon-go-tour"
    },
    "first_seen": "2026-11-29T20:13:57Z",
