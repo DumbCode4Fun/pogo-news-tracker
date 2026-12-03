@@ -1,7 +1,91 @@
 {
  "version": 1,
- "updated": "2026-12-02T03:41:12Z",
+ "updated": "2026-12-03T08:21:37Z",
  "items": [
+  {
+   "id": "d477793c4db05fb8",
+   "source": "gohub",
+   "title": "Pokémon GO Tour: Alola Los Angeles 2027",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-los-angeles-2027/",
+   "summary": "Pokémon GO Tour: Alola comes to Rose Bowl Stadium and Brookside Golf Course in Pasadena, California, from Friday, February 19, to Sunday, February 21, 2027. A one-day ticket costs US$30 and gives you access to the venue from 9:00 a.m. to 5:00 p.m. local time on your chosen day…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-03T00:00:43Z",
+   "first_seen": "2026-12-03T08:21:37Z",
+   "date": "2026-12-03T00:00:43Z"
+  },
+  {
+   "id": "5001017d0b29f858",
+   "source": "gohub",
+   "title": "Pokémon GO Tour: Alola Kaohsiung 2027",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-kaohsiung-2027/",
+   "summary": "Pokémon GO Tour: Alola comes to Love River Bay and Pier-2 Art Center in Kaohsiung, Taiwan, from Friday, February 19, to Sunday, February 21, 2027. A one-day ticket costs NT$818 and gives you access to the venue from 9:00 a.m. to 5:00 p.m. local time on your chosen day. Type…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-03T00:00:25Z",
+   "first_seen": "2026-12-03T08:21:37Z",
+   "date": "2026-12-03T00:00:25Z"
+  },
+  {
+   "id": "434288d7051fc868",
+   "source": "gohub",
+   "title": "Pokémon GO Tour: Alola Global 2027",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/",
+   "summary": "Pokémon GO Tour: Alola Global is a worldwide event that takes place on Saturday, February 27, and Sunday, February 28, 2027, from 10:00 a.m. to 6:00 p.m. local time each day. Anyone can play for free, Type: Null and the four Tapu appear in five-star raids both days, and Lunala…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-03T00:00:04Z",
+   "first_seen": "2026-12-03T08:21:37Z",
+   "date": "2026-12-03T00:00:04Z"
+  },
+  {
+   "id": "0da139bb2b5ab8be",
+   "source": "official",
+   "title": "Unwrap festive encounters during Pokémon GO’s Winter Holiday event!",
+   "url": "https://pokemongo.com/news/winter-holiday-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-02T18:00:00Z",
+   "first_seen": "2026-12-03T08:21:37Z",
+   "date": "2026-12-02T18:00:00Z"
+  },
+  {
+   "id": "cb7169c6979616b4",
+   "source": "gohub",
+   "title": "Pokémon GO Winter Holiday 2026 Event Guide",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-winter-holiday-2026/",
+   "summary": "Shiny Rolycoly makes its Pokémon GO debut in one-star raids during Winter Holiday 2026, which runs from Tuesday, December 22, at 10:00 a.m. to Monday, December 28, at 8:00 p.m. local time. Four Pokémon are dressing up for the holidays. Look for Tangela and Paldean Wooper in the…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-02T17:54:50Z",
+   "first_seen": "2026-12-03T08:21:37Z",
+   "date": "2026-12-02T17:54:50Z"
+  },
+  {
+   "id": "4687d4a10372a08c",
+   "source": "gohub",
+   "title": "A PvP Analysis on the GBL Season 29 Move Rebalance – Part 2: Rebalanced Moves",
+   "url": "https://pokemongohub.net/post/meta/a-pvp-analysis-on-the-gbl-season-29-move-rebalance-part-2-rebalanced-moves/",
+   "summary": "Here we go again, Pokéfriends: Part 2 of our analysis on the new season’s move rebalance! No time to waste… let’s get right into it with all the rebalanced, recalibrated moves of GBL Season 29. We’re seeing some increasing less subtle power creep in the game, ladies and…",
+   "label": "Guide",
+   "topic": "Features",
+   "published": "2026-12-02T14:42:14Z",
+   "first_seen": "2026-12-03T08:21:37Z",
+   "date": "2026-12-02T14:42:14Z"
+  },
+  {
+   "id": "7717f11d9c1c63b1",
+   "source": "gohub",
+   "title": "Wimpod Spotlight Hour (October 2026): Last Minute Guide",
+   "url": "https://pokemongohub.net/post/tips-and-tricks/wimpod-spotlight-hour-october-2026-last-minute-guide/",
+   "summary": "Wimpod Spotlight Hour takes place on December 3rd, 2026, from 6:00 to 7:00 pm local time, with 2× Transfer Candy bonus. Pokémon Spotlight Hour feature a different Pokémon and a special bonus for one hour at 6:00 p.m. local time on Tuesday during the month of December. This…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-02T11:37:38Z",
+   "first_seen": "2026-12-03T08:21:37Z",
+   "date": "2026-12-02T11:37:38Z"
+  },
   {
    "id": "a4bf79f89aa15de9",
    "source": "scrapedduck",

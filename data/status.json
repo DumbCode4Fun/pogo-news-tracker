@@ -1,58 +1,58 @@
 {
  "official": {
-  "checked": "2026-12-02T03:41:12Z",
+  "checked": "2026-12-03T08:21:37Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-02T03:41:12Z",
+  "success": "2026-12-03T08:21:37Z",
   "fetched": 30
  },
  "scrapedduck": {
-  "checked": "2026-12-02T03:41:12Z",
+  "checked": "2026-12-03T08:21:37Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-02T03:41:12Z",
+  "success": "2026-12-03T08:21:37Z",
   "fetched": 75
  },
  "gohub": {
-  "checked": "2026-12-02T03:41:12Z",
+  "checked": "2026-12-03T08:21:37Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-02T03:41:12Z",
-  "fetched": 22
+  "success": "2026-12-03T08:21:37Z",
+  "fetched": 24
  },
  "gamemaster": {
-  "checked": "2026-12-02T03:41:12Z",
+  "checked": "2026-12-03T08:21:37Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-02T03:41:12Z",
-  "fetched": 12
+  "success": "2026-12-03T08:21:37Z",
+  "fetched": 0
  },
  "assets": {
-  "checked": "2026-12-02T03:41:12Z",
+  "checked": "2026-12-03T08:21:37Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-02T03:41:12Z",
+  "success": "2026-12-03T08:21:37Z",
   "fetched": 0
  },
  "appcompare": {
-  "checked": "2026-12-02T03:41:12Z",
+  "checked": "2026-12-03T08:21:37Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-02T03:41:12Z",
+  "success": "2026-12-03T08:21:37Z",
   "fetched": 0
  },
  "youtube": {
-  "checked": "2026-12-02T03:41:12Z",
+  "checked": "2026-12-03T08:21:37Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-02T03:41:12Z",
+  "success": "2026-12-03T08:21:37Z",
   "fetched": 20
  },
  "eventpages": {
-  "checked": "2026-12-02T03:41:12Z",
+  "checked": "2026-12-03T08:21:37Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-02T03:41:12Z",
+  "success": "2026-12-03T08:21:37Z",
   "fetched": 0
  }
 }

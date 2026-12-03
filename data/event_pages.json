@@ -21,7 +21,7 @@
   },
   "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": {
     "end": "2026-12-21T20:00",
     "name": "Choose Your Path",
@@ -39,12 +39,12 @@
   },
   "https://pokemongo.com/news/clone-special-raid-day-2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": null
   },
   "https://pokemongo.com/news/community-day-december-2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": {
     "end": "2026-12-13T17:00",
     "name": "December Community Day 2026",
@@ -91,7 +91,7 @@
   },
   "https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": {
     "end": "2026-12-05T17:00",
     "name": "Gigantamax Inteleon Max Battle Day",
@@ -100,12 +100,12 @@
   },
   "https://pokemongo.com/news/go-battle-league-daydream-destinations": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": null
   },
   "https://pokemongo.com/news/go-pass-december-2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": null
   },
   "https://pokemongo.com/news/go-wild-area-stamp-rally-details-2026": {
@@ -149,17 +149,17 @@
   },
   "https://pokemongo.com/news/live-events-ticketing-improvements-2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": null
   },
   "https://pokemongo.com/news/monthly-content-update-dec2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": null
   },
   "https://pokemongo.com/news/paid-gifts-2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": null
   },
   "https://pokemongo.com/news/pgo-explorer-gadget-2026-update": {
@@ -169,7 +169,7 @@
   },
   "https://pokemongo.com/news/pikachus-indonesia-journey-2026": {
    "raids": [],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": null
   },
   "https://pokemongo.com/news/pokemon-center-bangkok-opens-2026": {
@@ -215,7 +215,7 @@
      "tier": "five"
     }
    ],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": {
     "end": "2026-12-14T20:00",
     "name": "Pokémon Champions Celebration Event",
@@ -254,7 +254,7 @@
      "tier": "other"
     }
    ],
-   "read": "2026-12-02T03:41:12Z",
+   "read": "2026-12-03T08:21:37Z",
    "window": {
     "end": "2026-12-07T20:00",
     "name": "Tropical Paradise",
@@ -298,6 +298,37 @@
     "end": "2026-11-30T20:00",
     "name": "Twilight Wishes",
     "start": "2026-11-24T10:00"
+   }
+  },
+  "https://pokemongo.com/news/winter-holiday-2026": {
+   "raids": [
+    {
+     "bosses": [
+      "Dedenne wearing holiday attire",
+      "Wooloo wearing holiday attire",
+      "Rolycoly"
+     ],
+     "name": "One-Star Raids",
+     "own_dates": false,
+     "tier": "other"
+    },
+    {
+     "bosses": [
+      "Sudowoodo wearing holiday attire",
+      "Tangrowth wearing holiday attire",
+      "Charjabug wearing holiday attire",
+      "Clodsire wearing holiday attire"
+     ],
+     "name": "Three-Star Raids",
+     "own_dates": false,
+     "tier": "other"
+    }
+   ],
+   "read": "2026-12-03T08:21:37Z",
+   "window": {
+    "end": "2026-12-28T20:00",
+    "name": "Winter Holiday",
+    "start": "2026-12-22T10:00"
    }
   }
  }
