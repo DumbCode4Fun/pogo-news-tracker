@@ -1,7 +1,55 @@
 {
  "version": 1,
- "updated": "2026-12-05T09:25:35Z",
+ "updated": "2026-12-05T09:42:00Z",
  "items": [
+  {
+   "id": "deee7028e17b1b1f",
+   "source": "eventsites",
+   "title": "Pokémon GO Tour: Alola – Global: Shiny Comfey?! No way!",
+   "url": "https://pokemongo.com/gotour/global",
+   "summary": "Shiny Comfey will make its global Pokémon GO debut during Pokémon GO Tour: Alola – Global! Comfey will hatch from 10 km Eggs during the event.",
+   "label": "Official",
+   "topic": "Pokémon",
+   "published": null,
+   "first_seen": "2026-12-05T09:42:00Z",
+   "date": "2026-12-05T09:42:00Z"
+  },
+  {
+   "id": "d59f2fbe1ecd1410",
+   "source": "eventsites",
+   "title": "Pokémon GO Tour: Alola – Global: Looking good, Pikachu!",
+   "url": "https://pokemongo.com/gotour/global",
+   "summary": "During Pokémon GO Tour: Alola, you’ll be able to encounter some stylish Pikachu wearing costumes inspired by Elio and Selene. If you’re lucky, you might encounter a Shiny one!",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "first_seen": "2026-12-05T09:42:00Z",
+   "date": "2026-12-05T09:42:00Z"
+  },
+  {
+   "id": "8189b27c79d7a1b4",
+   "source": "eventsites",
+   "title": "Pokémon GO Tour: Alola – Global: Meet Type: Null and Silvally!",
+   "url": "https://pokemongo.com/gotour/global",
+   "summary": "Type: Null* and Silvally**, the Synthetic Pokémon, will debut in Pokémon GO during Pokémon GO Tour: Alola! You can take on Type: Null in five-star raids during the event. Stay tuned for more information!",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "first_seen": "2026-12-05T09:42:00Z",
+   "date": "2026-12-05T09:42:00Z"
+  },
+  {
+   "id": "69d8a01d3d2f437a",
+   "source": "eventsites",
+   "title": "Pokémon GO Tour: Alola – Global: Shiny Poipole makes its Pokémon GO debut!",
+   "url": "https://pokemongo.com/gotour/global",
+   "summary": "For the first time in Pokémon GO, Trainers will be able to encounter Shiny Poipole! Trainers who purchase a ticket for Pokémon GO Tour: Alola – Global will receive Masterwork Research that leads to an encounter with Shiny Poipole.",
+   "label": "Official",
+   "topic": "Pokémon",
+   "published": null,
+   "first_seen": "2026-12-05T09:42:00Z",
+   "date": "2026-12-05T09:42:00Z"
+  },
   {
    "id": "33acf7a32f566cf7",
    "source": "gohub",
