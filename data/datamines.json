@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29",
+ "checked": "2026-12-05",
  "findings": [
   {
    "id": "worldwide-pokestop-reference",
@@ -98,11 +98,15 @@
    "date": "2026-10-27",
    "title": "17 Memory Shard items for Silvally's types",
    "summary": "Dataminers found 17 new items, one per Silvally type, apparently called Memory Shards in GO. How changing Silvally's type would work is unknown.",
-   "status": "unannounced",
-   "note": "No official announcement of Type: Null or Silvally found.",
+   "status": "announced",
+   "note": "Type: Null and Silvally were announced on 3 December for GO Tour: Alola (27-28 Feb 2027). The announcement does not mention Memory Shards, so what they do is unconfirmed.",
    "app": "Our reading of app 0.439.0 on 29 November found 17 type-named memory_shard images, a generic one, and Silvally form files.",
    "sources": [
     {"name": "Pokémon GO Hub", "date": "2026-10-27", "url": "https://pokemongohub.net/post/speculation/are-ultra-necrozma-and-type-null-coming-to-pokemon-go/"}
+   ],
+   "followups": [
+    {"name": "Pokémon GO event page", "date": "2026-12-03", "title": "Pokémon GO Tour: Alola - Global", "url": "https://pokemongo.com/gotour/global"},
+    {"name": "Pokémon GO Hub", "date": "2026-12-03", "title": "Pokémon GO Tour: Alola Global 2027", "url": "https://pokemongohub.net/post/event/pokemon-go-tour-alola-global-2027/"}
    ]
   },
   {
@@ -126,14 +130,15 @@
    "topic": "Raids",
    "date": "2026-11-03",
    "title": "\"Clone Special Raid Day\" named for 19 December",
-   "summary": "A Pokemod Group post named a Clone Special Raid Day on 19 December with no other detail. The official schedule later listed a Raid Day on that date but did not say which Pokémon appear.",
+   "summary": "A Pokemod Group post named a Clone Special Raid Day on 19 December with no other detail. The official schedule later listed a Raid Day on that date, and the official post of 30 November named the Pokémon.",
    "status": "announced",
-   "note": "Only the date of a Raid Day is official. Clone Pokémon are not confirmed.",
+   "note": "Confirmed officially: Clone Pikachu, Venusaur, Charizard and Blastoise in raids on 19 December, and Armored Mewtwo in five-star raids from 2 to 5 pm.",
    "sources": [
     {"name": "Output Lag (reporting its 3 November coverage)", "date": "2026-11-09", "url": "https://outputlag.com/news/pokemon-go-december-19-raid-day-clone-datamine-calendar/"}
    ],
    "followups": [
-    {"name": "Pokémon GO news", "date": "2026-11-09", "title": "Save the dates for next Season's Community Days", "url": "https://pokemongo.com/news/save-the-date-s25"}
+    {"name": "Pokémon GO news", "date": "2026-11-09", "title": "Save the dates for next Season's Community Days", "url": "https://pokemongo.com/news/save-the-date-s25"},
+    {"name": "Pokémon GO news", "date": "2026-11-30", "title": "Clone Pokémon strike back during Clone Special Raid Day!", "url": "https://pokemongo.com/news/clone-special-raid-day-2026"}
    ]
   },
   {
