@@ -46,10 +46,15 @@ SPECIFIC_GENERIC = (GENERIC - MONTHS) | EXTRA_GENERIC
 
 # A word used by more official posts than this does not say which story is meant.
 RARE = 3
+# Sources whose items are the developer's own words about an event.
+OFFICIAL_SOURCES = ("official", "eventsites")
 # Notes about an event, not the event's own story.
 _NOTICE = re.compile(r"^notice\b|\bclarification\b|\badditional info", re.IGNORECASE)
 
 BEFORE = timedelta(days=60)
+# Tours, fests and the like are announced months ahead.
+BIG_EVENTS = ("pokemon-go-tour", "pokemon-go-fest", "wild-area")
+BIG_BEFORE = timedelta(days=150)
 AFTER = timedelta(days=10)
 UNDATED_WINDOW = timedelta(days=150)
 
@@ -71,7 +76,7 @@ def _name_words(title):
 def _about_words(item):
     """The words that say what an article is about; official addresses name the subject."""
     found = set(words(item["title"]))
-    if item["source"] == "official":
+    if item["source"] in OFFICIAL_SOURCES:
         found |= set(words(item["url"].rsplit("/", 1)[-1].replace("_", " ").replace("-", " ")))
     return found
 
@@ -95,7 +100,8 @@ def _in_time(item, anchor):
         return False
     if start is None:
         return abs(when - _day(anchor["_seen"])) <= UNDATED_WINDOW
-    return start - BEFORE <= when <= (end or start) + AFTER
+    lead = BIG_BEFORE if anchor["type"] in BIG_EVENTS else BEFORE
+    return start - lead <= when <= (end or start) + AFTER
 
 
 def match_event(item, anchors):
@@ -170,8 +176,8 @@ def build(items) -> dict:
         if anchor["id"] in posts:
             anchor["official"].append(posts[anchor["id"]])
 
-    roles = {"official": "official", "youtube": "videos"}
-    official = sorted((i for i in items if i["source"] == "official" and not i.get("event")),
+    roles = {"official": "official", "eventsites": "official", "youtube": "videos"}
+    official = sorted((i for i in items if i["source"] in OFFICIAL_SOURCES and not i.get("event")),
                       key=lambda i: i["date"])
     for item in official:
         if _ROUNDUP.search(item["title"]):
@@ -186,7 +192,7 @@ def build(items) -> dict:
             stories.append(story)
 
     for item in sorted(items, key=lambda i: i["date"]):
-        guide = item["label"] == m.GUIDE and item["source"] != "official"
+        guide = item["label"] == m.GUIDE and item["source"] not in OFFICIAL_SOURCES
         video = item["source"] == "youtube"
         if not (guide or video):
             continue

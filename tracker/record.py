@@ -10,7 +10,7 @@ from . import mentions
 from . import model as m
 
 CLAIMS = (m.DATAMINE, m.LEAK, m.RUMOR, m.TEASE)
-OFFICIAL_SOURCES = ("official", "scrapedduck", "youtube")
+OFFICIAL_SOURCES = ("official", "eventsites", "scrapedduck", "youtube")
 
 
 def _announces(item):

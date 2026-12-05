@@ -31,6 +31,7 @@ TITLE_LIMIT = 200
 # else has been tampered with or has changed; either way the item is refused.
 LINK_HOSTS = {
     "official": ("pokemongo.com",),
+    "eventsites": ("pokemongo.com",),
     "scrapedduck": ("leekduck.com",),
     "gohub": ("pokemongohub.net",),
     "reddit": ("reddit.com",),

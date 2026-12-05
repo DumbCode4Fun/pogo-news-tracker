@@ -69,7 +69,7 @@ def _anchor_phrase(item) -> frozenset:
             phrase.add("season")
         # "Max Battle Day" or "Super Mega Raid Day" alone could be anything.
         return frozenset(phrase) if len(phrase) >= 2 and phrase - GENERIC else frozenset()
-    if item["source"] == "official":
+    if item["source"] in ("official", "eventsites"):
         phrase = frozenset(words(item["title"]))
         return phrase if len(phrase) >= MIN_HEADLINE_WORDS else frozenset()
     return frozenset()

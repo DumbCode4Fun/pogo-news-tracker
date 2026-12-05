@@ -108,7 +108,7 @@ A source that fails is shown as failed on the page and never stops the others.
 | Path | What it holds |
 | --- | --- |
 | `config.json` | which sources are on |
-| `tracker/sources/` | one file per source |
+| `tracker/sources/` | one file per source (`eventsites.py`: announcements on event pages) |
 | `tracker/tagging.py` | the keyword rules for labels and topics |
 | `tracker/chains.py` | which items get linked together |
 | `tracker/events.py` | which news is about which announced event |
@@ -129,6 +129,7 @@ A source that fails is shown as failed on the page and never stops the others.
 | --- | --- | --- |
 | pokemongo.com/news | on, works | No RSS feed. The list page is read; a redesign would break it (reported as failed). |
 | Leek Duck calendar (ScrapedDuck) | on, works | Updated the same day. Unofficial; credit shown on the page. Can lag behind a change: see the calendar checks above. |
+| Official event pages | on | The "What's New" block of the featured event's page (for example pokemongo.com/gotour/global), found through the link in the news header. Each headline is listed once as an official item, the first time it appears; the first run listed everything already there. A page without that block lists nothing. |
 | Event pages | on | New or running official event posts (at most 30 pages a run) and the Leek Duck page of undated entries. |
 | Pokémon GO Hub main feed | on, works | Other games' posts are filtered out. |
 | Pokémon GO Hub datamine tag feed | on, works | Nearly dormant: newest post 6 May 2026. Posts over a year old are skipped. |
@@ -346,7 +347,11 @@ Everything downloaded is treated as untrusted:
   only by support or on social media is not noticed without a hand correction.
 - A date once known is kept when the feed later gives none, even if the event was
   in fact postponed without a new date.
-- Official social accounts and in-game news are not read.
+- Official social accounts and in-game news are not read. Announcements on event
+  pages are read only from their "What's New" block, so a reveal made elsewhere
+  on a page (a raid list, the research section) is not noticed.
+- Datamine statuses in `data/datamines.json` are updated by hand. A push that
+  changes only `data/` does not start a run; use "Run now" afterwards.
 - Calendar entries have no publication date: they are filed under the day they
   were first seen, or under their start date if they had already begun.
 - Only titles, excerpts of at most 280 characters and links are republished from

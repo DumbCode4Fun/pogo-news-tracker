@@ -1,6 +1,7 @@
 {
   "sources": {
     "official": { "enabled": true },
+    "eventsites": { "enabled": true },
     "scrapedduck": { "enabled": true },
     "gohub": { "enabled": true },
     "reddit": { "enabled": false },

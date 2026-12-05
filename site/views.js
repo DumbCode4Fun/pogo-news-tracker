@@ -11,7 +11,7 @@ import {
 } from "./ui.js";
 
 export const PAGE_SIZE = 40;
-const NEWS_SOURCES = new Set(["official", "youtube"]);
+const NEWS_SOURCES = new Set(["official", "eventsites", "youtube"]);
 const CLAIMS = new Set(["Datamine", "Leak", "Rumor"]);
 const MAX_LANES = 6;
 const monthFormat = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric" });
@@ -220,7 +220,7 @@ function newsEntries(ctx) {
 }
 
 function storyCard(ctx, { anchor, members }) {
-  const lead = members.find((i) => i.source === "official") ?? members[0];
+  const lead = members.find((i) => i.source === "official" || i.source === "eventsites") ?? members[0];
   const tease = members.every((i) => i.label === "Official tease");
   return el("article", { class: `card ${tease ? "tease" : "official"} story` },
     el("div", { class: "meta" }, badge(tease ? "Official tease" : "Official"),

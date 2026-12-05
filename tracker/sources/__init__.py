@@ -31,11 +31,12 @@ class Result:
     save: Optional[Callable[[], None]] = None
 
 
-from . import (appcompare, assets, eventpages, gamemaster, gohub, official,  # noqa: E402
-               reddit, scrapedduck, youtube)
+from . import (appcompare, assets, eventpages, eventsites, gamemaster, gohub,  # noqa: E402
+               official, reddit, scrapedduck, youtube)
 
 REGISTRY = {
     "official": official,
+    "eventsites": eventsites,
     "scrapedduck": scrapedduck,
     "gohub": gohub,
     "reddit": reddit,
