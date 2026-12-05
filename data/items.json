@@ -1,7 +1,109 @@
 {
  "version": 1,
- "updated": "2026-12-04T09:50:04Z",
+ "updated": "2026-12-05T01:25:26Z",
  "items": [
+  {
+   "id": "33acf7a32f566cf7",
+   "source": "gohub",
+   "title": "How to Beat Gigantamax Inteleon: Best Counters & Guide",
+   "url": "https://pokemongohub.net/post/guide/how-to-beat-gigantamax-inteleon-best-counters-guide/",
+   "summary": "Gigantamax Inteleon is a Tier 6 Max Battle in Pokémon GO. It will cost 800 Max Particles to participate in this Max Battle, which will only be consumed if you defeat Inteleon successfully. Gigantamax Inteleon cannot be shiny from Max Battles. Being a pure Water type, it is weak…",
+   "label": "Guide",
+   "topic": "Pokémon",
+   "published": "2026-12-04T19:20:12Z",
+   "first_seen": "2026-12-05T01:25:26Z",
+   "date": "2026-12-04T19:20:12Z"
+  },
+  {
+   "id": "72bd7c3f891ad995",
+   "source": "youtube",
+   "title": "Pyukumuku makes its Pokémon GO debut during the Tropical Paradise event!",
+   "url": "https://www.youtube.com/watch?v=-i6Qt5slw-c",
+   "summary": "🏖️🌴☀️😎 #PokemonGO",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-04T18:00:12Z",
+   "first_seen": "2026-12-05T01:25:26Z",
+   "date": "2026-12-04T18:00:12Z",
+   "also": [
+    {
+     "id": "d8c202ec799b4c0f",
+     "url": "https://www.youtube.com/watch?v=0_Z0rZuJtQo"
+    }
+   ]
+  },
+  {
+   "id": "52bda710800cc275",
+   "source": "gohub",
+   "title": "Pokémon GO Summer Splash 2026",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-summer-splash-2026/",
+   "summary": "While the Northern Hemisphere is all set to ring in winter during the end of the year, the Southern Hemisphere is preparing for a sunny, hot summer! Thankfully, Pokémon GO Trainers in this part of the world can cool off with an exclusive event celebrating popular Water-type…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-04T17:29:36Z",
+   "first_seen": "2026-12-05T01:25:26Z",
+   "date": "2026-12-04T17:29:36Z"
+  },
+  {
+   "id": "9a1ac6aa18afb415",
+   "source": "official",
+   "title": "Enjoy summer in the Southern Hemisphere with Water-type Pokémon!",
+   "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-04T14:41:02Z",
+   "first_seen": "2026-12-05T01:25:26Z",
+   "date": "2026-12-04T14:41:02Z"
+  },
+  {
+   "id": "fa43a3d3c3746db7",
+   "source": "gamemaster",
+   "title": "Move changed: Multi Attack Normal",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "Trainer battles: power 120.0 → 75.0; Trainer battles: energy -55 → -40; Raids and gyms: power 120.0 → 125.0; Raids and gyms: energy -100 → -33; Raids and gyms: duration (ms) 2000 → 3000",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-04T11:14:20Z",
+   "first_seen": "2026-12-05T01:25:26Z",
+   "date": "2026-12-04T11:14:20Z"
+  },
+  {
+   "id": "700c18c5dd95dcee",
+   "source": "gamemaster",
+   "title": "Game files: 3 other entries added (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION, BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION, BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-04T11:14:20Z",
+   "first_seen": "2026-12-05T01:25:26Z",
+   "date": "2026-12-04T11:14:20Z"
+  },
+  {
+   "id": "4babc38b7f83dff2",
+   "source": "gamemaster",
+   "title": "Game files: 3 other entries added (Shop)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "bundle.gmaxinteleon.20261204.1, bundle.summer_splash.1, bundle.summer_splash.2",
+   "label": "Datamine",
+   "topic": "Shop",
+   "published": "2026-12-04T11:14:20Z",
+   "first_seen": "2026-12-05T01:25:26Z",
+   "date": "2026-12-04T11:14:20Z"
+  },
+  {
+   "id": "45fa302a758256c7",
+   "source": "gamemaster",
+   "title": "17 new moves added",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "Multi Attack Fighting, Multi Attack Flying, Multi Attack Poison, Multi Attack Ground, Multi Attack Rock, Multi Attack Bug, Multi Attack Ghost, Multi Attack Steel, Multi Attack Fire, Multi Attack Water, Multi Attack Grass, Multi Attack Electric, Multi Attack Psychic, Multi…",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-04T11:14:20Z",
+   "first_seen": "2026-12-05T01:25:26Z",
+   "date": "2026-12-04T11:14:20Z"
+  },
   {
    "id": "6cbde144d70340cc",
    "source": "scrapedduck",
