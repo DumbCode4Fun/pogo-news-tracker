@@ -1,7 +1,19 @@
 {
  "version": 1,
- "updated": "2026-12-06T00:37:15Z",
+ "updated": "2026-12-06T15:58:56Z",
  "items": [
+  {
+   "id": "717564657bf71b81",
+   "source": "gohub",
+   "title": "This Week in Pokémon GO (December 7–13, 2026): Community Day Weekend and Pokémon Champions Raids",
+   "url": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-december-7-13-2026/",
+   "summary": "The Pokémon Champions Celebration begins Tuesday, December 8, bringing back several raid bosses and giving Trainers a chance to catch them with a Special Background. On Friday, December 11, two new Minior core colours debut, one in each hemisphere. On December 12 and 13…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-06T06:40:11Z",
+   "first_seen": "2026-12-06T15:58:56Z",
+   "date": "2026-12-06T06:40:11Z"
+  },
   {
    "id": "8cf2788ad9fcb9ee",
    "source": "gamemaster",
