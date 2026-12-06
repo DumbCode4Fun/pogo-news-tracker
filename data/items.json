@@ -1,7 +1,79 @@
 {
  "version": 1,
- "updated": "2026-12-05T15:57:41Z",
+ "updated": "2026-12-06T00:37:15Z",
  "items": [
+  {
+   "id": "8cf2788ad9fcb9ee",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry removed (Shop)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "bundle.gmaxinteleon.20261204.1",
+   "label": "Datamine",
+   "topic": "Shop",
+   "published": "2026-12-05T19:38:14Z",
+   "first_seen": "2026-12-06T00:37:15Z",
+   "date": "2026-12-05T19:38:14Z"
+  },
+  {
+   "id": "6525315152133ab0",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries changed (Raids)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BREAD_BATTLE_CLIENT_SETTINGS, REMOTE_RAID_LIMIT_SETTINGS",
+   "label": "Datamine",
+   "topic": "Raids",
+   "published": "2026-12-05T19:38:14Z",
+   "first_seen": "2026-12-06T00:37:15Z",
+   "date": "2026-12-05T19:38:14Z"
+  },
+  {
+   "id": "58b80abdbbbf2b1b",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries removed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "SPATIAL_DISCOVERY_FEATURE_GATE, general2.ticket.9",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-05T19:38:14Z",
+   "first_seen": "2026-12-06T00:37:15Z",
+   "date": "2026-12-05T19:38:14Z"
+  },
+  {
+   "id": "3a730e1d5c3228e1",
+   "source": "gamemaster",
+   "title": "Game files: 18 other entries changed (Items)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "STICKER_8ANNIV_1.3, STICKER_8ANNIV_1.5, STICKER_FUNAWARI_22_312.3, STICKER_FUNAWARI_22_312.5, STICKER_GIFTTHANKYOU.3, STICKER_GIFTTHANKYOU.5, STICKER_NAGANO_06_312.3, STICKER_NAGANO_06_312.5 and 10 more",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-05T19:38:14Z",
+   "first_seen": "2026-12-06T00:37:15Z",
+   "date": "2026-12-05T19:38:14Z"
+  },
+  {
+   "id": "2ffd7c049ad86cc0",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_EVENT_PASS_POINT_LIVE_OPS_01",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-05T19:38:14Z",
+   "first_seen": "2026-12-06T00:37:15Z",
+   "date": "2026-12-05T19:38:14Z"
+  },
+  {
+   "id": "195181edad82b835",
+   "source": "gamemaster",
+   "title": "Game files: 8 other entries added (Items)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "STICKER_NAGANO_08.3, STICKER_NAGANO_08.5, STICKER_SECRETSOFTHEJUNGLE_5.3, STICKER_SECRETSOFTHEJUNGLE_5.5, STICKER_WINTER_2026_1.3, STICKER_WINTER_2026_1.5, STICKER_WINTER_2026_2.3, STICKER_WINTER_2026_2.5",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-05T19:38:14Z",
+   "first_seen": "2026-12-06T00:37:15Z",
+   "date": "2026-12-05T19:38:14Z"
+  },
   {
    "id": "deee7028e17b1b1f",
    "source": "eventsites",
