@@ -1,7 +1,79 @@
 {
  "version": 1,
- "updated": "2026-12-07T00:42:32Z",
+ "updated": "2026-12-07T20:16:45Z",
  "items": [
+  {
+   "id": "7742ccbf3290495b",
+   "source": "gohub",
+   "title": "Pokémon GO Increases Guaranteed Lucky Trade Limit to 55, Adds 2021 Pokémon",
+   "url": "https://pokemongohub.net/post/news/pokemon-go-increases-guaranteed-lucky-trade-limit-to-55-adds-2021-pokemon/",
+   "summary": "Trainers, it’s time to dust off those old Pokémon sitting in your storage! Pokémon GO has announced another major update to guaranteed Lucky Trades as part of the upcoming New Year’s 2027 event, increasing the limit from 45 to 55 and expanding eligibility to Pokémon caught in…",
+   "label": "Guide",
+   "topic": "Features",
+   "published": "2026-12-07T19:31:48Z",
+   "first_seen": "2026-12-07T20:16:45Z",
+   "date": "2026-12-07T19:31:48Z"
+  },
+  {
+   "id": "2c26e6cfa4f06154",
+   "source": "gohub",
+   "title": "Pokémon GO New Year’s 2027 Event Guide",
+   "url": "https://pokemongohub.net/post/event/new-years-2027/",
+   "summary": "Pokémon GO’s New Year’s event starts on Tuesday, December 29, 2026, at 10:00 a.m. and ends on Monday, January 4, 2027, at 8:00 p.m. Both times are local. If you’re hunting Shiny Abra, Aipom, or Popplio, start with research. All three have an increased Shiny chance in Field…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-07T18:41:28Z",
+   "first_seen": "2026-12-07T20:16:45Z",
+   "date": "2026-12-07T18:41:28Z"
+  },
+  {
+   "id": "62bf04af7576ef30",
+   "source": "official",
+   "title": "Celebrate the start of 2027 with Pokémon GO’s New Year’s event!",
+   "url": "https://pokemongo.com/news/new-years-2027",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-07T18:00:00Z",
+   "first_seen": "2026-12-07T20:16:45Z",
+   "date": "2026-12-07T18:00:00Z"
+  },
+  {
+   "id": "86e60661732b2813",
+   "source": "gohub",
+   "title": "Pokémon GO Champions Celebration: PvE Tier List for Five-Star Raids",
+   "url": "https://pokemongohub.net/post/meta/pokemon-go-champions-celebration-pve-tier-list-for-five-star-raids/",
+   "summary": "Greetings Trainers! We have a new tie-up event. Pokémon GO is celebrating Pokémon Champions with the Champions Celebration Event. The event highlights Pokémon popular in Pokémon Champions and even has an event bonus tied to Pokémon HOME. What this event brings is a plethora of…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-07T14:32:31Z",
+   "first_seen": "2026-12-07T20:16:45Z",
+   "date": "2026-12-07T14:32:31Z"
+  },
+  {
+   "id": "23dcdcf20987de0c",
+   "source": "gohub",
+   "title": "Raichu Raid Guide",
+   "url": "https://pokemongohub.net/post/guide/raichu-raid-guide/",
+   "summary": "Raichu is a Tier 3 Raid boss in Pokémon GO. It can be caught with the following CP values: Raichu is a pure Electric type Pokémon, meaning that it is only weak to Ground moves. High-level trainers with optimal counters can solo Raichu. In all other cases, trainers might want to…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-07T08:20:08Z",
+   "first_seen": "2026-12-07T20:16:45Z",
+   "date": "2026-12-07T08:20:08Z"
+  },
+  {
+   "id": "1192623282baddff",
+   "source": "gohub",
+   "title": "Rillaboom Raid Guide",
+   "url": "https://pokemongohub.net/post/guide/rillaboom-raid-guide/",
+   "summary": "Rillaboom is a Tier 3 Raid boss in Pokémon GO. It can be caught with the following CP values: Rillaboom is a pure Grass type Pokémon, with weaknesses to Bug, Fire, Flying, Ice, and Poison –type moves. High-level trainers with optimal counters can solo Rillaboom. In all other…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-07T08:19:32Z",
+   "first_seen": "2026-12-07T20:16:45Z",
+   "date": "2026-12-07T08:19:32Z"
+  },
   {
    "id": "717564657bf71b81",
    "source": "gohub",

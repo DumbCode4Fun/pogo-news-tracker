@@ -21,7 +21,7 @@
   },
   "https://pokemongo.com/news/chingling-hatch-day-2026": {
    "raids": [],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": {
     "end": "2026-12-26T17:00",
     "name": "Chingling Hatch Day",
@@ -30,7 +30,7 @@
   },
   "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026": {
    "raids": [],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": {
     "end": "2026-12-21T20:00",
     "name": "Choose Your Path",
@@ -48,12 +48,12 @@
   },
   "https://pokemongo.com/news/clone-special-raid-day-2026": {
    "raids": [],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": null
   },
   "https://pokemongo.com/news/community-day-december-2026": {
    "raids": [],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": {
     "end": "2026-12-13T17:00",
     "name": "December Community Day 2026",
@@ -158,13 +158,33 @@
   },
   "https://pokemongo.com/news/live-events-ticketing-improvements-2026": {
    "raids": [],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": null
   },
   "https://pokemongo.com/news/monthly-content-update-dec2026": {
    "raids": [],
    "read": "2026-12-04T09:50:04Z",
    "window": null
+  },
+  "https://pokemongo.com/news/new-years-2027": {
+   "raids": [
+    {
+     "bosses": [
+      "Pikachu wearing a party top hat",
+      "Jigglypuff wearing a ribbon",
+      "Hoothoot wearing a New Year’s outfit"
+     ],
+     "name": "One-Star Raids",
+     "own_dates": false,
+     "tier": "other"
+    }
+   ],
+   "read": "2026-12-07T20:16:45Z",
+   "window": {
+    "end": "2027-01-04T20:00",
+    "name": "New Year’s 2027",
+    "start": "2026-12-29T10:00"
+   }
   },
   "https://pokemongo.com/news/paid-gifts-2026": {
    "raids": [],
@@ -178,7 +198,7 @@
   },
   "https://pokemongo.com/news/pikachus-indonesia-journey-2026": {
    "raids": [],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": null
   },
   "https://pokemongo.com/news/pokemon-center-bangkok-opens-2026": {
@@ -224,7 +244,7 @@
      "tier": "five"
     }
    ],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": {
     "end": "2026-12-14T20:00",
     "name": "Pokémon Champions Celebration Event",
@@ -238,7 +258,7 @@
   },
   "https://pokemongo.com/news/pokemon-go-summer-splash-2026": {
    "raids": [],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": {
     "end": "2027-01-31T20:00",
     "name": "Summer Splash",
@@ -272,7 +292,7 @@
      "tier": "other"
     }
    ],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": {
     "end": "2026-12-07T20:00",
     "name": "Tropical Paradise",
@@ -342,7 +362,7 @@
      "tier": "other"
     }
    ],
-   "read": "2026-12-06T15:58:56Z",
+   "read": "2026-12-07T20:16:45Z",
    "window": {
     "end": "2026-12-28T20:00",
     "name": "Winter Holiday",
