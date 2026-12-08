@@ -1,7 +1,91 @@
 {
  "version": 1,
- "updated": "2026-12-07T20:16:45Z",
+ "updated": "2026-12-08T19:08:37Z",
  "items": [
+  {
+   "id": "bb84811270fe65ea",
+   "source": "gohub",
+   "title": "LAIC 2026: My Experience",
+   "url": "https://pokemongohub.net/post/story/laic-2026-my-experience/",
+   "summary": "Travelling across the world to compete in a tournament is not something you get to do every day. However, this was the case for me. Coming all the way from Perth, Western Australia, to São Paulo, Brazil, meant around 28 hours of flying with only one stopover. This was the…",
+   "label": "Guide",
+   "topic": "Features",
+   "published": "2026-12-08T11:35:04Z",
+   "first_seen": "2026-12-08T19:08:37Z",
+   "date": "2026-12-08T11:35:04Z"
+  },
+  {
+   "id": "eeeaa5a880042ecc",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries removed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "GET_FRIEND_DETAILS_PAGINATED_ROLL_BACK, STAMP_RALLY_TIME_TRAVEL_CLIENT_FEATURE_GATE",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-08T10:55:29Z",
+   "first_seen": "2026-12-08T19:08:37Z",
+   "date": "2026-12-08T10:55:29Z"
+  },
+  {
+   "id": "e189bda5d78d5a68",
+   "source": "gamemaster",
+   "title": "Game files: 6 other entries changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_EVENT_PASS_POINT_LIVE_OPS_01, ITEM_EVENT_TICKET_S25_2026_01, ITEM_EVENT_TICKET_S25_2026_02, ITEM_EVENT_TICKET_S25_2026_03, ITEM_EVENT_TICKET_S25_2026_04, ITEM_EVENT_TICKET_S25_2026_16",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-08T10:55:29Z",
+   "first_seen": "2026-12-08T19:08:37Z",
+   "date": "2026-12-08T10:55:29Z"
+  },
+  {
+   "id": "dde2a1d102e01b48",
+   "source": "gamemaster",
+   "title": "Game files: 3 other entries changed (Raids)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BREAD_BATTLE_CLIENT_SETTINGS, RAID_CLIENT_SETTINGS, REMOTE_RAID_LIMIT_SETTINGS",
+   "label": "Datamine",
+   "topic": "Raids",
+   "published": "2026-12-08T10:55:29Z",
+   "first_seen": "2026-12-08T19:08:37Z",
+   "date": "2026-12-08T10:55:29Z"
+  },
+  {
+   "id": "588c75bbf5104ab1",
+   "source": "gamemaster",
+   "title": "Game files: 124 other entries added (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_FREE, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_PREMIUM, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_FREE, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_PREMIUM, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_FREE…",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-08T10:55:29Z",
+   "first_seen": "2026-12-08T19:08:37Z",
+   "date": "2026-12-08T10:55:29Z"
+  },
+  {
+   "id": "55bca9c51edb1ed5",
+   "source": "gamemaster",
+   "title": "Game files: 25 other entries changed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BADGE_GO_TOUR_2027_GLOBAL, BADGE_GO_TOUR_2027_GLOBAL_MOON_VERSION, BADGE_GO_TOUR_2027_GLOBAL_SUN_VERSION, BADGE_GO_TOUR_2027_ISLAND_CHALLENGE_CHAMPION, EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_A, EXTENDED_V0025_POKEMON_PIKACHU_GOTOUR_2027_A_02…",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-08T10:55:29Z",
+   "first_seen": "2026-12-08T19:08:37Z",
+   "date": "2026-12-08T10:55:29Z"
+  },
+  {
+   "id": "37fc049c324f41d6",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries added (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "MEP_BATTLE_DURABILITY_FEATURE_GATE, SPATIAL_DISCOVERY_FEATURE_GATE",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-08T10:55:29Z",
+   "first_seen": "2026-12-08T19:08:37Z",
+   "date": "2026-12-08T10:55:29Z"
+  },
   {
    "id": "7742ccbf3290495b",
    "source": "gohub",
@@ -2074,7 +2158,7 @@
   {
    "id": "1466c086ec0dc3bc",
    "source": "scrapedduck",
-   "title": "Unannounced Raid Hour",
+   "title": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
    "url": "https://leekduck.com/events/raidhour20261209/",
    "summary": "Raid Hour",
    "label": "Official",
