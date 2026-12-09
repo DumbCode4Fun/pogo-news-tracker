@@ -1,7 +1,55 @@
 {
  "version": 1,
- "updated": "2026-12-08T19:08:37Z",
+ "updated": "2026-12-09T21:47:56Z",
  "items": [
+  {
+   "id": "e1014dcc8c3ae671",
+   "source": "youtube",
+   "title": "Just casually catching Pokémon in #PokemonGO and keeping our @Duolingo streak alive 🔥",
+   "url": "https://www.youtube.com/watch?v=tQasJVln2fw",
+   "summary": "This @duolingo Timed Research in #PokemonGO isn’t going to finish itself. 🙂‍↕️",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-09T21:00:33Z",
+   "first_seen": "2026-12-09T21:47:56Z",
+   "date": "2026-12-09T21:00:33Z"
+  },
+  {
+   "id": "fb90c654325fd893",
+   "source": "gohub",
+   "title": "Starly Spotlight Hour (December 2026): Last Minute Guide",
+   "url": "https://pokemongohub.net/post/tips-and-tricks/starly-spotlight-hour-december-2026-last-minute-guide/",
+   "summary": "Starly Spotlight Hour takes place on December 10th, 2026, from 6:00 to 7:00 pm local time, with a bonus of 2x stardust for catching Pokémon. This Spotlight Hour is the second December 2026 Pokémon spotlight and is especially exciting as Starly can be shiny. Get your Star Pieces…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-09T13:46:45Z",
+   "first_seen": "2026-12-09T21:47:56Z",
+   "date": "2026-12-09T13:46:45Z"
+  },
+  {
+   "id": "c9099fd8a6ca2cdc",
+   "source": "gohub",
+   "title": "8 Legendary Bosses Take Over Pokémon GO’s Five-Star Raids",
+   "url": "https://pokemongohub.net/post/news/pokemon-go-legendary-raids-december-9-15-2026/",
+   "summary": "Trainers, eight Legendary Pokémon are featured in Pokémon GO’s five-star raid rotation from December 9 to 15, 2026. The lineup includes Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago. If you’re chasing a Shiny or a Pokémon Champions Special…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-09T08:35:59Z",
+   "first_seen": "2026-12-09T21:47:56Z",
+   "date": "2026-12-09T08:35:59Z"
+  },
+  {
+   "id": "e208ea6d4dc83e94",
+   "source": "gohub",
+   "title": "Niantic Spatial Turns Years of 3D Mapping Into Vega, an AI Model for Robotics and Defense",
+   "url": "https://pokemongohub.net/post/news/niantic-spatial-turns-years-of-3d-mapping-into-vega-an-ai-model-for-robotics-and-defense/",
+   "summary": "After years of teasing its spatial AI plans, Niantic Spatial has officially unveiled Vega. Announced on December 8, 2026, by the company formed after Scopely bought Pokémon GO, the model turns phone footage, 360-degree video, drone surveys, and LiDAR scans into real-world 3D…",
+   "label": "Guide",
+   "topic": "Pokémon",
+   "published": "2026-12-09T06:15:17Z",
+   "first_seen": "2026-12-09T21:47:56Z",
+   "date": "2026-12-09T06:15:17Z"
+  },
   {
    "id": "bb84811270fe65ea",
    "source": "gohub",
