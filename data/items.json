@@ -1,7 +1,55 @@
 {
  "version": 1,
- "updated": "2026-12-09T21:47:56Z",
+ "updated": "2026-12-10T23:36:54Z",
  "items": [
+  {
+   "id": "c60e88ac34367efa",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry added (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "QUEST_SHARED_SETTINGS",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-10T18:23:48Z",
+   "first_seen": "2026-12-10T23:36:54Z",
+   "date": "2026-12-10T18:23:48Z"
+  },
+  {
+   "id": "636dd6eef702629a",
+   "source": "gamemaster",
+   "title": "Game files: 44 other entries changed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "POKEMON_HOME_SETTINGS, VS_SEEKER_CLIENT_SETTINGS, VS_SEEKER_LOOT_PER_WIN_SETTINGS_RANK_10_FREE, VS_SEEKER_LOOT_PER_WIN_SETTINGS_RANK_10_PREMIUM, VS_SEEKER_LOOT_PER_WIN_SETTINGS_RANK_11_FREE, VS_SEEKER_LOOT_PER_WIN_SETTINGS_RANK_11_PREMIUM…",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-10T18:23:48Z",
+   "first_seen": "2026-12-10T23:36:54Z",
+   "date": "2026-12-10T18:23:48Z"
+  },
+  {
+   "id": "02c98a03f3673469",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry removed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "COMBINE_COMPASS_AND_WEATHER_FEATURE_GATE",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-10T18:23:48Z",
+   "first_seen": "2026-12-10T23:36:54Z",
+   "date": "2026-12-10T18:23:48Z"
+  },
+  {
+   "id": "1edbc579aa6b1ffd",
+   "source": "gohub",
+   "title": "Pokémon GO December 2026 Community Day PvE Tier List",
+   "url": "https://pokemongohub.net/post/meta/december-2026-community-day-pve-tier-list/",
+   "summary": "Greetings Trainers! The December Community Day recap brings back every Pokémon featured in the 2026 Community Days. Evolving the featured lines during the event window grants each one its Community Day move again. That makes it a good chance for Trainers who missed a Community…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-10T13:19:39Z",
+   "first_seen": "2026-12-10T23:36:54Z",
+   "date": "2026-12-10T13:19:39Z"
+  },
   {
    "id": "e1014dcc8c3ae671",
    "source": "youtube",
