@@ -1,65 +1,65 @@
 {
  "official": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
+  "success": "2026-12-12T22:46:40Z",
   "fetched": 30
  },
  "scrapedduck": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
-  "fetched": 66
+  "success": "2026-12-12T22:46:40Z",
+  "fetched": 61
  },
  "gohub": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
+  "success": "2026-12-12T22:46:40Z",
   "fetched": 26
  },
  "gamemaster": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
-  "fetched": 9
+  "success": "2026-12-12T22:46:40Z",
+  "fetched": 2
  },
  "assets": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
+  "success": "2026-12-12T22:46:40Z",
   "fetched": 0
  },
  "appcompare": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
+  "success": "2026-12-12T22:46:40Z",
   "fetched": 0
  },
  "youtube": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
+  "success": "2026-12-12T22:46:40Z",
   "fetched": 20
  },
  "eventpages": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
+  "success": "2026-12-12T22:46:40Z",
   "fetched": 0
  },
  "eventsites": {
-  "checked": "2026-12-11T23:58:04Z",
+  "checked": "2026-12-12T22:46:40Z",
   "ok": true,
   "error": null,
-  "success": "2026-12-11T23:58:04Z",
+  "success": "2026-12-12T22:46:40Z",
   "fetched": 0
  }
 }

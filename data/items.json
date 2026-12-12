@@ -1,7 +1,49 @@
 {
  "version": 1,
- "updated": "2026-12-11T23:58:04Z",
+ "updated": "2026-12-12T22:46:40Z",
  "items": [
+  {
+   "id": "d2308f457a65a391",
+   "source": "youtube",
+   "title": "Join your community and catch Pokémon featured in 2026 Community Days!",
+   "url": "https://www.youtube.com/watch?v=JegZA1AH2uw",
+   "summary": "A weekend full of #PokemonGOCommunityDay fun has begun in areas around the world! 🌐🤩",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-12T22:00:15Z",
+   "first_seen": "2026-12-12T22:46:40Z",
+   "date": "2026-12-12T22:00:15Z",
+   "also": [
+    {
+     "id": "f75f77496586a0ab",
+     "url": "https://www.youtube.com/watch?v=jwfU7L_jJ2o"
+    }
+   ]
+  },
+  {
+   "id": "ba280104826e6f85",
+   "source": "gamemaster",
+   "title": "Game files: 5 other entries changed (Items)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_INCENSE_ORDINARY, ITEM_INCUBATOR_BASIC, ITEM_INCUBATOR_BASIC_UNLIMITED, ITEM_INCUBATOR_SUPER, ITEM_INCUBATOR_TIMED",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-12T13:45:54Z",
+   "first_seen": "2026-12-12T22:46:40Z",
+   "date": "2026-12-12T13:45:54Z"
+  },
+  {
+   "id": "4876b4e4c7d1ec41",
+   "source": "gamemaster",
+   "title": "Game files: 3 other entries changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BISHARP_KINGAMBIT_EVOLUTION_QUEST, EVENT_SERVER_SETTINGS, ITEM_EVENT_PASS_POINT_LIVE_OPS_02",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-12T13:45:54Z",
+   "first_seen": "2026-12-12T22:46:40Z",
+   "date": "2026-12-12T13:45:54Z"
+  },
   {
    "id": "f4d54831b83aef05",
    "source": "gamemaster",
@@ -2960,9 +3002,9 @@
   {
    "id": "e8ae3897e084a527",
    "source": "gohub",
-   "title": "Pokémon GO December 2026 Community Day: All featured Pokémon, Bonuses & Exclusive Moves",
+   "title": "Pokémon GO December 2026 Community Day",
    "url": "https://pokemongohub.net/post/event/pokemon-go-december-2026-community-day/",
-   "summary": "Pokémon GO December 2026 Community Day takes place Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time and features all of the Community Day Pokémon from 2026. As in past years, two sets of Pokémon will be featured each day of the…",
+   "summary": "Pokémon GO December 2026 Community Day takes place Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time and features all of the Community Day Pokémon from 2026. As in past years, a different lineup is featured from 2:00 to 5:00 p.m. local…",
    "label": "Guide",
    "topic": "Events",
    "published": "2026-11-20T17:55:06Z",
