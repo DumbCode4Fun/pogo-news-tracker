@@ -1,7 +1,37 @@
 {
  "version": 1,
- "updated": "2026-12-12T22:46:40Z",
+ "updated": "2026-12-13T22:21:18Z",
  "items": [
+  {
+   "id": "649d0aa0a19dff86",
+   "source": "youtube",
+   "title": "Join your community in catching Nickit, Zorua, Pawniard, and more! 🌐🤩",
+   "url": "https://www.youtube.com/watch?v=7JY-mN-KVxA",
+   "summary": "Day 2 of #PokemonGOCommunityDay is here!",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-13T22:00:06Z",
+   "first_seen": "2026-12-13T22:21:18Z",
+   "date": "2026-12-13T22:00:06Z",
+   "also": [
+    {
+     "id": "414676e4048216ef",
+     "url": "https://www.youtube.com/watch?v=1GFGSZu9ftc"
+    }
+   ]
+  },
+  {
+   "id": "5070d55a00448986",
+   "source": "gohub",
+   "title": "This Week in Pokémon GO: December 14–20, 2026 (Armored Mewtwo and Clone Pokémon Return!)",
+   "url": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-december-14-20-2026-armored-mewtwo-and-clone-pokemon-return/",
+   "summary": "Armored Mewtwo is back in Pokémon GO this Saturday, December 19! You’ve got three hours to raid it, from 2:00 to 5:00 p.m. local time. If you’re after Clone Pikachu, Venusaur, Charizard or Blastoise, head out before 2:00 p.m. or stick around after 5:00 p.m. The Pokémon…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-13T16:34:52Z",
+   "first_seen": "2026-12-13T22:21:18Z",
+   "date": "2026-12-13T16:34:52Z"
+  },
   {
    "id": "d2308f457a65a391",
    "source": "youtube",
