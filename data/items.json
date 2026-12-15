@@ -1,7 +1,55 @@
 {
  "version": 1,
- "updated": "2026-12-13T22:21:18Z",
+ "updated": "2026-12-15T02:52:21Z",
  "items": [
+  {
+   "id": "b47144cdeb1ad584",
+   "source": "gohub",
+   "title": "Pokémon GO January 2027 Events",
+   "url": "https://pokemongohub.net/post/event/pokemon-go-january-2027-events/",
+   "summary": "The Pokémon GO January 2027 events schedule is here! We’re kicking off the second month of Daydream Destinations with Treecko Community Day Classic on January 2, followed by Winter Marathon: Warming Up on January 5. We’re getting two Super Mega Raid Days this month, on January…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-14T21:21:31Z",
+   "first_seen": "2026-12-15T02:52:21Z",
+   "date": "2026-12-14T21:21:31Z"
+  },
+  {
+   "id": "2ed83c32b7c95480",
+   "source": "official",
+   "title": "January Content Update & Gameplay and Quality-of-Life Updates",
+   "url": "https://pokemongo.com/news/monthly-content-update-jan2027",
+   "summary": "",
+   "label": "Official",
+   "topic": "Features",
+   "published": "2026-12-14T21:00:40Z",
+   "first_seen": "2026-12-15T02:52:21Z",
+   "date": "2026-12-14T21:00:40Z"
+  },
+  {
+   "id": "75ffa567e0378cd5",
+   "source": "official",
+   "title": "January 2027 Community Day Classic: Treecko",
+   "url": "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-14T18:00:12Z",
+   "first_seen": "2026-12-15T02:52:21Z",
+   "date": "2026-12-14T18:00:12Z"
+  },
+  {
+   "id": "6e19ff21fb7248b4",
+   "source": "gohub",
+   "title": "Treecko Community Day Classic (January 2027)",
+   "url": "https://pokemongohub.net/post/event/treecko-community-day-classic-january-2027/",
+   "summary": "Pokémon GO January 2027 Community Day Classic features Treecko, the Wood Gecko Pokémon! It returns with its exclusive move, Frenzy Plant, for Sceptile. Join the event on Saturday, January 2, 2027, from 2:00 p.m. to 5:00 p.m. local time to enjoy 3× XP for catching Pokémon…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-14T09:22:07Z",
+   "first_seen": "2026-12-15T02:52:21Z",
+   "date": "2026-12-14T09:22:07Z"
+  },
   {
    "id": "649d0aa0a19dff86",
    "source": "youtube",
@@ -2276,9 +2324,9 @@
   {
    "id": "2b658c9b3726bbdb",
    "source": "scrapedduck",
-   "title": "January Community Day Classic",
+   "title": "Treecko Community Day Classic",
    "url": "https://leekduck.com/events/january-communitydayclassic2027/",
-   "summary": "Community Day",
+   "summary": "Community Day · Featured: Treecko",
    "label": "Official",
    "topic": "Events",
    "published": null,

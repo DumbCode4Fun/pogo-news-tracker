@@ -21,7 +21,7 @@
   },
   "https://pokemongo.com/news/chingling-hatch-day-2026": {
    "raids": [],
-   "read": "2026-12-13T22:21:18Z",
+   "read": "2026-12-15T02:52:21Z",
    "window": {
     "end": "2026-12-26T17:00",
     "name": "Chingling Hatch Day",
@@ -30,7 +30,7 @@
   },
   "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026": {
    "raids": [],
-   "read": "2026-12-13T22:21:18Z",
+   "read": "2026-12-15T02:52:21Z",
    "window": {
     "end": "2026-12-21T20:00",
     "name": "Choose Your Path",
@@ -72,6 +72,15 @@
     "end": "2026-11-21T17:00",
     "name": "November 2026 Community Day: Pawniard",
     "start": "2026-11-21T14:00"
+   }
+  },
+  "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027": {
+   "raids": [],
+   "read": "2026-12-15T02:52:21Z",
+   "window": {
+    "end": "2027-01-02T17:00",
+    "name": "January 2027 Community Day Classic: Treecko",
+    "start": "2027-01-02T14:00"
    }
   },
   "https://pokemongo.com/news/duolingo-2026": {
@@ -166,6 +175,11 @@
    "read": "2026-12-04T09:50:04Z",
    "window": null
   },
+  "https://pokemongo.com/news/monthly-content-update-jan2027": {
+   "raids": [],
+   "read": "2026-12-15T02:52:21Z",
+   "window": null
+  },
   "https://pokemongo.com/news/new-years-2027": {
    "raids": [
     {
@@ -179,7 +193,7 @@
      "tier": "other"
     }
    ],
-   "read": "2026-12-13T22:21:18Z",
+   "read": "2026-12-15T02:52:21Z",
    "window": {
     "end": "2027-01-04T20:00",
     "name": "New Year’s 2027",
@@ -244,7 +258,7 @@
      "tier": "five"
     }
    ],
-   "read": "2026-12-13T22:21:18Z",
+   "read": "2026-12-15T02:52:21Z",
    "window": {
     "end": "2026-12-14T20:00",
     "name": "Pokémon Champions Celebration Event",
@@ -258,7 +272,7 @@
   },
   "https://pokemongo.com/news/pokemon-go-summer-splash-2026": {
    "raids": [],
-   "read": "2026-12-13T22:21:18Z",
+   "read": "2026-12-15T02:52:21Z",
    "window": {
     "end": "2027-01-31T20:00",
     "name": "Summer Splash",
@@ -362,7 +376,7 @@
      "tier": "other"
     }
    ],
-   "read": "2026-12-13T22:21:18Z",
+   "read": "2026-12-15T02:52:21Z",
    "window": {
     "end": "2026-12-28T20:00",
     "name": "Winter Holiday",
