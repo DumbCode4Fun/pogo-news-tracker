@@ -1,7 +1,120 @@
 {
  "version": 1,
- "updated": "2026-12-16T02:40:41Z",
+ "updated": "2026-12-16T17:37:50Z",
  "items": [
+  {
+   "id": "defee2da590ac1fd",
+   "source": "scrapedduck",
+   "title": "Holiday Gift Timed Research",
+   "url": "https://leekduck.com/events/holiday-gift-timed-research/",
+   "summary": "Timed Research",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-25T00:00:00.000",
+    "end": "2026-12-28T20:00:00.000",
+    "type": "timed-research"
+   },
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T17:37:50Z"
+  },
+  {
+   "id": "9691c1dab23803ce",
+   "source": "gohub",
+   "title": "Bergmite Spotlight Hour: Last Minute Guide (December 2026)",
+   "url": "https://pokemongohub.net/post/tips-and-tricks/bergmite-spotlight-hour-last-minute-guide-december-2026/",
+   "summary": "Pokémon Spotlight Hour will feature a different Pokémon and a special bonus for one hour at 6:00 p.m. local time on Thursday during the month of December. Halloween Bergmite Spotlight Hour takes place on December 17th, 2026, from 6:00 to 7:00 pm local time, with a bonus of 2x…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-16T13:11:59Z",
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T13:11:59Z"
+  },
+  {
+   "id": "c61ecf29bf0829fb",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries added (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BADGE_EVENT_0256, BADGE_EVENT_0265",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-16T07:53:54Z",
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T07:53:54Z"
+  },
+  {
+   "id": "840d530335fb1de0",
+   "source": "gamemaster",
+   "title": "Game files: 5 other entries changed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "EXTENDED_V0478_POKEMON_FROSLASS, EXTENDED_V0478_POKEMON_FROSLASS_NORMAL, V0361_FAMILY_SNORUNT, VS_SEEKER_CLIENT_SETTINGS, battlepassticket.1",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-16T07:53:54Z",
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T07:53:54Z"
+  },
+  {
+   "id": "6026193e4813be05",
+   "source": "gamemaster",
+   "title": "New Mega data: Froslass",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "new temporary evolution: Mega",
+   "label": "Datamine",
+   "topic": "Pokémon",
+   "published": "2026-12-16T07:53:54Z",
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T07:53:54Z"
+  },
+  {
+   "id": "3ea84b45ee34b80b",
+   "source": "gamemaster",
+   "title": "Game files: 4 other entries changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_EVENT_PASS_POINT_LIVE_OPS_04, ITEM_EVENT_PASS_POINT_MONTHLY_02, ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_04, ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_MONTHLY_02",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-16T07:53:54Z",
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T07:53:54Z"
+  },
+  {
+   "id": "3c8c9a3fe11aacfa",
+   "source": "gamemaster",
+   "title": "Game files: 10 other entries added (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "COMBAT_VM_MOVE_TEMP_EVOLUTION_MEGA_V0478_POKEMON_FROSLASS, DISABLE_SHADOW_FUSE_FEATURE_GATE_SR, MEGA_EVOLUTION_LEVEL_0_V0478_POKEMON_FROSLASS, MEGA_EVOLUTION_LEVEL_1_V0478_POKEMON_FROSLASS, MEGA_EVOLUTION_LEVEL_2_V0478_POKEMON_FROSLASS…",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-16T07:53:54Z",
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T07:53:54Z"
+  },
+  {
+   "id": "24581ff6af173d19",
+   "source": "gamemaster",
+   "title": "New item added: Event Ticket S25 2026 06",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-16T07:53:54Z",
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T07:53:54Z"
+  },
+  {
+   "id": "18b97e4d82531d40",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry changed (Items)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_INCENSE_DAILY_ADVENTURE",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-16T07:53:54Z",
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-16T07:53:54Z"
+  },
   {
    "id": "f62000a81bf3d3f9",
    "source": "scrapedduck",
@@ -406,6 +519,23 @@
    "published": "2026-12-15T18:00:37Z",
    "first_seen": "2026-12-16T02:40:41Z",
    "date": "2026-12-15T18:00:37Z"
+  },
+  {
+   "id": "2d547801250a79e5",
+   "source": "scrapedduck",
+   "title": "Earn XP Every Day",
+   "url": "https://leekduck.com/events/earn-xp-every-day/",
+   "summary": "Timed Research",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2026-12-15T10:00:00.000",
+    "end": "2027-01-03T10:00:00.000",
+    "type": "timed-research"
+   },
+   "first_seen": "2026-12-16T17:37:50Z",
+   "date": "2026-12-15T10:00:00Z"
   },
   {
    "id": "eeec10dbec3e0aa1",
@@ -2791,9 +2921,9 @@
   {
    "id": "3595cd56fc81cc8f",
    "source": "scrapedduck",
-   "title": "January Community Day",
+   "title": "Charcadet Community Day",
    "url": "https://leekduck.com/events/january-communityday2027/",
-   "summary": "Community Day",
+   "summary": "Community Day · Featured: Charcadet",
    "label": "Official",
    "topic": "Events",
    "published": null,
