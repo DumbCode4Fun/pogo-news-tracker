@@ -1,7 +1,496 @@
 {
  "version": 1,
- "updated": "2026-12-15T02:52:21Z",
+ "updated": "2026-12-16T02:40:41Z",
  "items": [
+  {
+   "id": "f62000a81bf3d3f9",
+   "source": "scrapedduck",
+   "title": "Gone Fishing",
+   "url": "https://leekduck.com/events/gone-fishing-2027/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-19T10:00:00.000",
+    "end": "2027-01-25T20:00:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "d41a2a3fc38f7d3d",
+   "source": "scrapedduck",
+   "title": "Shroomish Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+   "summary": "Pokémon Spotlight Hour · Featured: Shroomish · Bonus: 2× Catch Stardust",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-14T18:00:00.000",
+    "end": "2027-01-14T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "cca286253ed7f028",
+   "source": "scrapedduck",
+   "title": "Stunky Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+   "summary": "Pokémon Spotlight Hour · Featured: Stunky · Bonus: 2× Catch XP",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-28T18:00:00.000",
+    "end": "2027-01-28T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "ca708364a5f55e4b",
+   "source": "scrapedduck",
+   "title": "Mega Latios in Mega Raids",
+   "url": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+   "summary": "Raid Battles · Bosses: Mega Latios",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-06T06:00:00.000",
+    "end": "2027-01-12T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "bbb940e29609ab7e",
+   "source": "scrapedduck",
+   "title": "Reshiram in 5-star Raid Battles",
+   "url": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+   "summary": "Raid Battles · Bosses: Reshiram",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-27T06:00:00.000",
+    "end": "2027-02-02T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "b649abc719ed8bd1",
+   "source": "scrapedduck",
+   "title": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+   "url": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+   "summary": "Raid Battles · Bosses: Raikou, Entei, Suicune",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-20T06:00:00.000",
+    "end": "2027-01-26T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "b046dadf6d6b7481",
+   "source": "scrapedduck",
+   "title": "Shadow Palkia in Shadow Raids",
+   "url": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+   "summary": "Raid Battles · Bosses: Palkia",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-06T06:00:00.000",
+    "end": "2027-02-02T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "a74577593c8bceb6",
+   "source": "scrapedduck",
+   "title": "Dynamax Trapinch during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-25/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-25T06:00:00.000",
+    "end": "2027-01-25T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "a4861dace3b9f3a8",
+   "source": "scrapedduck",
+   "title": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+   "summary": "Pokémon Spotlight Hour · Featured: Goldeen, Remoraid, Finneon · Bonus: 2× Evolution XP",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-21T18:00:00.000",
+    "end": "2027-01-21T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "8edb1f64960f100e",
+   "source": "scrapedduck",
+   "title": "Reshiram Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20270127/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-27T18:00:00.000",
+    "end": "2027-01-27T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "802656fdd118c105",
+   "source": "scrapedduck",
+   "title": "Mega Latias in Mega Raids",
+   "url": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+   "summary": "Raid Battles · Bosses: Mega Latias",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-13T06:00:00.000",
+    "end": "2027-01-19T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "5da6fbd00d2268af",
+   "source": "scrapedduck",
+   "title": "Mega Latias Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20270113/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-13T18:00:00.000",
+    "end": "2027-01-13T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "58c3bb811d52aa5c",
+   "source": "scrapedduck",
+   "title": "Dynamax Roggenrola during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-04/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-04T06:00:00.000",
+    "end": "2027-01-04T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "465b8014249e3e18",
+   "source": "scrapedduck",
+   "title": "Raikou, Entei, and Suicune Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20270120/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-20T18:00:00.000",
+    "end": "2027-01-20T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "4210511cdfe4303d",
+   "source": "scrapedduck",
+   "title": "Mega Steelix in Mega Raids",
+   "url": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+   "summary": "Raid Battles · Bosses: Mega Steelix",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-27T06:00:00.000",
+    "end": "2027-02-02T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "338d061dc797eb0b",
+   "source": "scrapedduck",
+   "title": "Mega Latios Raid Hour",
+   "url": "https://leekduck.com/events/raidhour20270106/",
+   "summary": "Raid Hour",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-06T18:00:00.000",
+    "end": "2027-01-06T19:00:00.000",
+    "type": "raid-hour"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "270961bd8ff3ddb1",
+   "source": "scrapedduck",
+   "title": "Winter Marathon: Warming Up",
+   "url": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+   "summary": "Event",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-05T10:00:00.000",
+    "end": "2027-01-11T20:00:00.000",
+    "type": "event"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "252552390d78b38d",
+   "source": "scrapedduck",
+   "title": "Dynamax Mareanie during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-18/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-18T06:00:00.000",
+    "end": "2027-01-18T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "1b57458047a6b2c6",
+   "source": "scrapedduck",
+   "title": "Machop Spotlight Hour",
+   "url": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+   "summary": "Pokémon Spotlight Hour · Featured: Machop · Bonus: 2× Transfer Candy",
+   "label": "Official",
+   "topic": "Events",
+   "published": null,
+   "event": {
+    "start": "2027-01-07T18:00:00.000",
+    "end": "2027-01-07T19:00:00.000",
+    "type": "pokemon-spotlight-hour"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "0ab1f2ee85baf1e0",
+   "source": "scrapedduck",
+   "title": "Dynamax Slowpoke during Max Monday",
+   "url": "https://leekduck.com/events/max-mondays-2027-01-11/",
+   "summary": "Max Mondays",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-11T06:00:00.000",
+    "end": "2027-01-11T21:00:00.000",
+    "type": "max-mondays"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "025aaabbae05e116",
+   "source": "scrapedduck",
+   "title": "Mega Mawile in Mega Raids",
+   "url": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+   "summary": "Raid Battles · Bosses: Mega Mawile",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-20T06:00:00.000",
+    "end": "2027-01-26T22:00:00.000",
+    "type": "raid-battles"
+   },
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-16T02:40:41Z"
+  },
+  {
+   "id": "c0bb97f07eb88fe3",
+   "source": "gohub",
+   "title": "Winter Marathon: Warming Up",
+   "url": "https://pokemongohub.net/post/event/winter-marathon-warming-up/",
+   "summary": "Winter Marathon: Warming Up runs from Tuesday, January 5, at 10:00 a.m. to Monday, January 11, 2027, at 8:00 p.m. local time. The event introduces Shiny Clobbopus! The event increases the chance to encounter Shiny Machop and Shiny Scraggy, special 5km eggs, and you can also…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-15T21:43:28Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T21:43:28Z"
+  },
+  {
+   "id": "cab847a8799048bb",
+   "source": "official",
+   "title": "Warm up for a new year of adventure during Winter Marathon: Warming Up!",
+   "url": "https://pokemongo.com/news/winter-marathon-warming-up-2027",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-15T21:00:05Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T21:00:05Z"
+  },
+  {
+   "id": "a0d82ade069840d3",
+   "source": "gohub",
+   "title": "Charcadet Community Day (January 2027)",
+   "url": "https://pokemongohub.net/post/event/charcadet-community-day-january-2027/",
+   "summary": "The January 2027 Community Day features Charcadet, the Fire Child Pokémon! Join the event on Saturday, January 16, 2027, from 2:00 p.m. to 5:00 p.m. local time to enjoy 3x Stardust, increased Charcadet spawns, and a chance to encounter Shiny Charcadet! Evolve Charcadet from…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-15T18:02:46Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T18:02:46Z"
+  },
+  {
+   "id": "8ebd656b6f6dbba1",
+   "source": "official",
+   "title": "January 2027 Community Day: Charcadet",
+   "url": "https://pokemongo.com/news/communityday-january-2027-charcadet",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-15T18:00:37Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T18:00:37Z"
+  },
+  {
+   "id": "eeec10dbec3e0aa1",
+   "source": "gamemaster",
+   "title": "Game files: 8 other entries changed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "APPRAISAL_FEATURE_GATE, COMBAT_LEAGUE_VS_SEEKER_GREAT_FIGHTING, COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY, COMBAT_LEAGUE_VS_SEEKER_MOUNTAIN_GREAT, GARBAGE_COLLECT_INCREMENTAL_FEATURE_GATE, MEGA_EVOLUTION_LEVEL_4_V0036_POKEMON_CLEFABLE, POKEMON_HOME_SETTINGS…",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-15T08:25:14Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T08:25:14Z"
+  },
+  {
+   "id": "ea9fe2abd5767112",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry added (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "MICHELIN_WEATHER_BOOST_QUEST_TUTORIAL_FEATURE_GATE",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-15T08:25:14Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T08:25:14Z"
+  },
+  {
+   "id": "dbe4e70585155992",
+   "source": "gamemaster",
+   "title": "Game files: 5 other entries changed (Items)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_INCENSE_ORDINARY, ITEM_INCUBATOR_BASIC, ITEM_INCUBATOR_BASIC_UNLIMITED, ITEM_INCUBATOR_SUPER, ITEM_INCUBATOR_TIMED",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-15T08:25:14Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T08:25:14Z"
+  },
+  {
+   "id": "b5c0db821662ddc2",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries added (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "HEALTH_CONNECT_FEATURE_GATE, MICHELIN_NEW_WEATHER_BOOST_RING_FEATURE_GATE",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-15T08:25:14Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T08:25:14Z"
+  },
+  {
+   "id": "7fee880199c72876",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries removed (Shop)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "bundle.decembercd.20261211.1, bundle.decembercd.20261211.2",
+   "label": "Datamine",
+   "topic": "Shop",
+   "published": "2026-12-15T08:25:14Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T08:25:14Z"
+  },
+  {
+   "id": "6c0e5d663cc420b1",
+   "source": "gamemaster",
+   "title": "Game files: 3 other entries changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BISHARP_KINGAMBIT_EVOLUTION_QUEST, EVENT_SERVER_SETTINGS, ITEM_EVENT_PASS_POINT_LIVE_OPS_02",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-15T08:25:14Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T08:25:14Z"
+  },
+  {
+   "id": "3d6310a38550d53c",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry removed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "general2.ticket.5",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-15T08:25:14Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-15T08:25:14Z"
+  },
   {
    "id": "b47144cdeb1ad584",
    "source": "gohub",
@@ -421,6 +910,18 @@
    "published": "2026-12-08T10:55:29Z",
    "first_seen": "2026-12-08T19:08:37Z",
    "date": "2026-12-08T10:55:29Z"
+  },
+  {
+   "id": "bb75334c9d1dad57",
+   "source": "gohub",
+   "title": "Alolan Golem Raid Guide",
+   "url": "https://pokemongohub.net/post/guide/alolan-golem-raid-guide/",
+   "summary": "Alolan Golem is a Rock/Electric-type Tier 3 Raid Boss in Pokémon GO. Top counters include strong Ground-type Pokémon (owing to its double weakness) as well as Fighting, Grass. and Water types. After the raid, you’ll encounter an Alolan Golem with the following CP values: For an…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-08T02:23:03Z",
+   "first_seen": "2026-12-16T02:40:41Z",
+   "date": "2026-12-08T02:23:03Z"
   },
   {
    "id": "7742ccbf3290495b",
@@ -2781,7 +3282,7 @@
   {
    "id": "8e71e251f65db36e",
    "source": "gohub",
-   "title": "Daydream Destinations: Choose Your Path Timed Research Dates",
+   "title": "Daydream Destinations: Choose Your Path Timed Research",
    "url": "https://pokemongohub.net/post/research/daydream-destinations-choose-your-path-timed-research/",
    "summary": "Choose Your Path Timed Research returns to non-event weeks in Pokémon GO during the season of Daydream Destinations, letting Trainers experience the game in the way they want! Through the Choose Your Path Timed Research, you’ll get the option to pick one of three paths…",
    "label": "Guide",
