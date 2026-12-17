@@ -1,7 +1,48 @@
 {
  "version": 1,
- "updated": "2026-12-17T13:50:20Z",
+ "updated": "2026-12-17T22:33:06Z",
  "items": [
+  {
+   "id": "270907f602e4476b",
+   "source": "scrapedduck",
+   "title": "Froslass Super Mega Raid Day",
+   "url": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+   "summary": "Raid Day",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-09T14:00:00.000",
+    "end": "2027-01-09T17:00:00.000",
+    "type": "raid-day"
+   },
+   "first_seen": "2026-12-17T22:33:06Z",
+   "date": "2026-12-17T22:33:06Z"
+  },
+  {
+   "id": "f77832d8c60fd91e",
+   "source": "gohub",
+   "title": "Super Mega Froslass Raid Day",
+   "url": "https://pokemongohub.net/post/event/super-mega-froslass-raid-day/",
+   "summary": "Mega Froslass debuts during Froslass Super Mega Raid Day on Saturday, January 9, 2027, from 2:00 p.m. to 5:00 p.m. local time. Mega Frolass appears in Super Mega Raids with an increased chance to be Shiny, and you can get up to six free Raid Passes from Gyms. Frolass caught…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-17T18:02:51Z",
+   "first_seen": "2026-12-17T22:33:06Z",
+   "date": "2026-12-17T18:02:51Z"
+  },
+  {
+   "id": "31a4931d9e71cf78",
+   "source": "official",
+   "title": "A chilling spectral presence arrives for Froslass Super Mega Raid Day!",
+   "url": "https://pokemongo.com/news/froslass-super-mega-raid-day-2027",
+   "summary": "",
+   "label": "Official",
+   "topic": "Raids",
+   "published": "2026-12-17T18:00:34Z",
+   "first_seen": "2026-12-17T22:33:06Z",
+   "date": "2026-12-17T18:00:34Z"
+  },
   {
    "id": "bd5984b8460c3d16",
    "source": "gohub",
