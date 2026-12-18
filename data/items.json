@@ -1,7 +1,156 @@
 {
  "version": 1,
- "updated": "2026-12-17T22:33:06Z",
+ "updated": "2026-12-18T13:26:59Z",
  "items": [
+  {
+   "id": "5f3fcac490708650",
+   "source": "scrapedduck",
+   "title": "[Makeup] Gigantamax Inteleon Max Battle Day",
+   "url": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+   "summary": "Max Battles",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-17T14:00:00.000",
+    "end": "2027-01-17T17:00:00.000",
+    "type": "max-battles"
+   },
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T13:26:59Z"
+  },
+  {
+   "id": "bd60a0243727b4dc",
+   "source": "gamemaster",
+   "title": "New item added: Event Ticket S25 2026 05",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "a1fbe244ab7022ac",
+   "source": "gamemaster",
+   "title": "New item added: Event Ticket S25 2026 07",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "6fc61184ee866501",
+   "source": "gamemaster",
+   "title": "New move added: Armor Cannon",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "Raids and gyms: Fire, power 160.0, energy -100. Trainer battles: Fire, power 90.0, energy -40",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "65c082de209e6737",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry added (Shop)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "bundle.armoredmewtwo.20261217.1",
+   "label": "Datamine",
+   "topic": "Shop",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "5e834d891cc8e623",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry removed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ML_PERSONALIZED_RESEARCH_FEATURE_GATE",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "5e2f52afe384c9f7",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_04",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "4335b87c3845dd32",
+   "source": "gamemaster",
+   "title": "Game files: 124 other entries removed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "EVENT_PASS_SYNAPSE_WINTER_2027_EVENT, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_FREE, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_10_PREMIUM, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_FREE, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_11_PREMIUM, EVENT_PASS_SYNAPSE_WINTER_2027_EVENT_12_FREE…",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "3e8ff96c2b2bddc2",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry changed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "general1.ticket.5",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "13cc0a80c1a01f6f",
+   "source": "gamemaster",
+   "title": "New move added: Bitter Blade",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "Raids and gyms: Fire, power 75.0, energy -33. Trainer battles: Fire, power 60.0, energy -40",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-18T08:13:17Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T08:13:17Z"
+  },
+  {
+   "id": "7087a3a3d408dd78",
+   "source": "gohub",
+   "title": "Gigantamax Inteleon Special Max Battle Event (GMT+8 to GMT+14 Only)",
+   "url": "https://pokemongohub.net/post/event/gigantamax-inteleon-special-max-battle-event/",
+   "summary": "To compensate for the technical issues that occurred during the original event, Scopely is holding a special Gigantamax Inteleon Max Battle makeup event for affected Trainers on Sunday, January 17, 2027 in the GMT+8 through GMT+14 time zones only. Original ticket holders in…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-18T01:41:07Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T01:41:07Z"
+  },
+  {
+   "id": "2aa67c04492a3af2",
+   "source": "official",
+   "title": "Gigantamax Inteleon returns in a special Max Battle event.",
+   "url": "https://pokemongo.com/news/gmax-inteleon-returns",
+   "summary": "",
+   "label": "Official",
+   "topic": "Raids",
+   "published": "2026-12-18T00:00:34Z",
+   "first_seen": "2026-12-18T13:26:59Z",
+   "date": "2026-12-18T00:00:34Z"
+  },
   {
    "id": "270907f602e4476b",
    "source": "scrapedduck",
@@ -3807,7 +3956,7 @@
    "topic": "Events",
    "published": null,
    "event": {
-    "start": "2026-11-17T10:00:00.000",
+    "start": "2026-11-17T01:00:00.000Z",
     "end": "2026-12-31T23:59:00.000",
     "type": "timed-research"
    },
