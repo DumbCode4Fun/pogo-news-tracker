@@ -1,7 +1,67 @@
 {
  "version": 1,
- "updated": "2026-12-18T22:29:06Z",
+ "updated": "2026-12-19T12:49:39Z",
  "items": [
+  {
+   "id": "dfb54fff4affa1ea",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries changed (Raids)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BREAD_BATTLE_CLIENT_SETTINGS, REMOTE_RAID_LIMIT_SETTINGS",
+   "label": "Datamine",
+   "topic": "Raids",
+   "published": "2026-12-19T09:36:43Z",
+   "first_seen": "2026-12-19T12:49:39Z",
+   "date": "2026-12-19T09:36:43Z"
+  },
+  {
+   "id": "1b0a9415b106d4f7",
+   "source": "gamemaster",
+   "title": "Game files: 20 other entries added (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "COMBAT_VNEXT_USE_NON_BLOCKING_PARAM_FOR_CINEMATICS, IGNORE_DISPLAY_IBFC_STAT_MODIFIER_FEATURE_GATE, NON_COMBAT_V0597_MOVE_MULTI_ATTACK_NORMAL, NON_COMBAT_V0598_MOVE_MULTI_ATTACK_FIGHTING, NON_COMBAT_V0599_MOVE_MULTI_ATTACK_FLYING, NON_COMBAT_V0600_MOVE_MULTI_ATTACK_POISON…",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-19T09:36:43Z",
+   "first_seen": "2026-12-19T12:49:39Z",
+   "date": "2026-12-19T09:36:43Z"
+  },
+  {
+   "id": "09f134c4da1e46fc",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_04",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-19T09:36:43Z",
+   "first_seen": "2026-12-19T12:49:39Z",
+   "date": "2026-12-19T09:36:43Z"
+  },
+  {
+   "id": "7d59fc0eb8351fd3",
+   "source": "gohub",
+   "title": "Scopely reveals how Silvally’s Adventure Effect works",
+   "url": "https://pokemongohub.net/post/news/pokemon-go-tour-alola-type-null-silvally-memory-shards/",
+   "summary": "In its latest official announcement for Pokémon GO Tour: Alola, Scopely has confirmed that Silvally’s signature move, Multi-Attack, will have an Adventure Effect that changes with Silvally’s type. When we first wrote about the February 2027 Kaohsiung and Los Angeles events, we…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-19T00:00:39Z",
+   "first_seen": "2026-12-19T12:49:39Z",
+   "date": "2026-12-19T00:00:39Z"
+  },
+  {
+   "id": "4074feef36ef6b85",
+   "source": "official",
+   "title": "Type: Null and Silvally arrive in Pokémon GO during Pokémon GO Tour: Alola!",
+   "url": "https://pokemongo.com/news/type-null-and-silvally",
+   "summary": "",
+   "label": "Official",
+   "topic": "Events",
+   "published": "2026-12-19T00:00:09Z",
+   "first_seen": "2026-12-19T12:49:39Z",
+   "date": "2026-12-19T00:00:09Z"
+  },
   {
    "id": "939a0685662ac94e",
    "source": "scrapedduck",
@@ -2249,7 +2309,7 @@
   {
    "id": "856573610a5bd906",
    "source": "gohub",
-   "title": "Clone Special Raid Day (2026)",
+   "title": "Clone Special Raid Day 2026 (Armored Mewtwo from 2 to 5 PM)",
    "url": "https://pokemongohub.net/post/event/clone-special-raid-day-2026/",
    "summary": "Clone Pikachu, Clone Venusaur, Clone Charizard, and Clone Blastoise return to Pokémon GO on Saturday, December 19, 2026, for Clone Special Raid Day. These four Pokémon made their GO debut during the Pokémon Day celebration in February 2020. If you want all four clones and…",
    "label": "Guide",
