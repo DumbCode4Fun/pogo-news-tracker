@@ -1,7 +1,31 @@
 {
  "version": 1,
- "updated": "2026-12-19T21:44:40Z",
+ "updated": "2026-12-20T12:54:33Z",
  "items": [
+  {
+   "id": "fb7166e3111634a8",
+   "source": "gohub",
+   "title": "This Week in Pokémon GO: December 21–27, 2026",
+   "url": "https://pokemongohub.net/post/event/this-week-in-pokemon-go-december-21-27-2026/",
+   "summary": "Happy holidays, Trainers! If you’re hoping to hatch a Shiny Chingling this Saturday, start clearing out your Egg storage on Tuesday. Once you reach Rank 1 on the Winter Holiday GO Pass, Eggs you put in Incubators during the event take half the usual distance to hatch. Shiny…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-20T11:01:16Z",
+   "first_seen": "2026-12-20T12:54:33Z",
+   "date": "2026-12-20T11:01:16Z"
+  },
+  {
+   "id": "1f863df483da2d7a",
+   "source": "gohub",
+   "title": "Dynamax Alolan Sandshrew Max Monday: Event Guide",
+   "url": "https://pokemongohub.net/post/news/dynamax-alolan-sandshrew-max-monday-event-guide/",
+   "summary": "Alolan Sandshrew Max Monday takes place on Monday, December 21, 2026, from 6:00 a.m. to 7:00 p.m. local time, when Sandshrew will be appearing in Power Spots. This Max Monday is the third in December and it is the debut of Dynamax Alolan Sandshrew! Dynamax Alolan Sandshrew is a…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-20T10:02:02Z",
+   "first_seen": "2026-12-20T12:54:33Z",
+   "date": "2026-12-20T10:02:02Z"
+  },
   {
    "id": "dfb54fff4affa1ea",
    "source": "gamemaster",
