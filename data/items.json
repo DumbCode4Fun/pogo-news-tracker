@@ -1,7 +1,19 @@
 {
  "version": 1,
- "updated": "2026-12-20T21:57:41Z",
+ "updated": "2026-12-21T16:19:33Z",
  "items": [
+  {
+   "id": "65611a933de6b71b",
+   "source": "gohub",
+   "title": "Holiday Cup 2026 PvP Meta Analysis",
+   "url": "https://pokemongohub.net/post/meta/holiday-cup-2026-pvp-meta-analysis/",
+   "summary": "I have found as I have gotten older that I am not who I once was, and have to adjust accordingly. As a Pokémon GO player, my early years in the game of heavy grinding and hitting every community event have morphed into making it when I can as my schedule now centers around my…",
+   "label": "Guide",
+   "topic": "Features",
+   "published": "2026-12-21T08:27:05Z",
+   "first_seen": "2026-12-21T16:19:33Z",
+   "date": "2026-12-21T08:27:05Z"
+  },
   {
    "id": "fb7166e3111634a8",
    "source": "gohub",
@@ -13,6 +25,18 @@
    "published": "2026-12-20T11:01:16Z",
    "first_seen": "2026-12-20T12:54:33Z",
    "date": "2026-12-20T11:01:16Z"
+  },
+  {
+   "id": "be8111d92a953cf3",
+   "source": "gohub",
+   "title": "Dynamax Alolan Sandshrew Max Monday: Event Guide",
+   "url": "https://pokemongohub.net/post/guide/dynamax-alolan-sandshrew-max-monday-event-guide/",
+   "summary": "Alolan Sandshrew Max Monday takes place on Monday, December 21, 2026, from 6:00 a.m. to 7:00 p.m. local time, when Sandshrew will be appearing in Power Spots. This Max Monday is the third in December and it is the debut of Dynamax Alolan Sandshrew! Dynamax Alolan Sandshrew is a…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-20T10:02:02Z",
+   "first_seen": "2026-12-21T16:19:33Z",
+   "date": "2026-12-20T10:02:02Z"
   },
   {
    "id": "1f863df483da2d7a",
