@@ -1,7 +1,24 @@
 {
  "version": 1,
- "updated": "2026-12-21T16:19:33Z",
+ "updated": "2026-12-22T01:02:37Z",
  "items": [
+  {
+   "id": "419735c8ad830fbc",
+   "source": "scrapedduck",
+   "title": "Gigantamax Toxtricity Max Battle Day",
+   "url": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+   "summary": "Max Battles",
+   "label": "Official",
+   "topic": "Raids",
+   "published": null,
+   "event": {
+    "start": "2027-01-23T14:00:00.000",
+    "end": "2027-01-23T17:00:00.000",
+    "type": "max-battles"
+   },
+   "first_seen": "2026-12-22T01:02:37Z",
+   "date": "2026-12-22T01:02:37Z"
+  },
   {
    "id": "65611a933de6b71b",
    "source": "gohub",
@@ -49,6 +66,30 @@
    "published": "2026-12-20T10:02:02Z",
    "first_seen": "2026-12-20T12:54:33Z",
    "date": "2026-12-20T10:02:02Z"
+  },
+  {
+   "id": "4c953d3228e80a02",
+   "source": "gohub",
+   "title": "Clodsire Raid Guide",
+   "url": "https://pokemongohub.net/post/guide/clodsire-raid-guide/",
+   "summary": "Clodsire is a Tier 3 Poison/Ground-type Raid Boss in Pokemon GO. The best counters to Clodsire are strong Ground, Ice, Psychic, and Water types. When captured, Clodsire can have the following CP ranges: This is a fairly easy tier 3 raid boss for high-level trainers, but…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-19T22:08:27Z",
+   "first_seen": "2026-12-22T01:02:37Z",
+   "date": "2026-12-19T22:08:27Z"
+  },
+  {
+   "id": "d73a66404b28eda9",
+   "source": "gohub",
+   "title": "Tangrowth Raid Guide",
+   "url": "https://pokemongohub.net/post/guide/tangrowth-raid-guide/",
+   "summary": "Tangrowth is a Tier 3 Grass-type Raid Boss in Pokemon GO. The best Tangrowth counters are strong Bug, Fire, Flying, Ice, and Poison types. When captured, Tangrowth can have the following CP ranges: This is a fairly easy tier 3 raid boss for high-level trainers, but lower-level…",
+   "label": "Guide",
+   "topic": "Raids",
+   "published": "2026-12-19T22:07:20Z",
+   "first_seen": "2026-12-22T01:02:37Z",
+   "date": "2026-12-19T22:07:20Z"
   },
   {
    "id": "dfb54fff4affa1ea",
@@ -2102,7 +2143,7 @@
    "source": "gohub",
    "title": "Pokémon GO Winter Holiday 2026 Event Guide",
    "url": "https://pokemongohub.net/post/event/pokemon-go-winter-holiday-2026/",
-   "summary": "Shiny Rolycoly makes its Pokémon GO debut in one-star raids during Winter Holiday 2026, which runs from Tuesday, December 22, at 10:00 a.m. to Monday, December 28, at 8:00 p.m. local time. Four Pokémon are dressing up for the holidays. Look for Tangela and Paldean Wooper in the…",
+   "summary": "Shiny Rolycoly makes its Pokémon GO debut in one-star raids and GO Pass encounters during Winter Holiday 2026, which runs from Tuesday, December 22, at 10:00 a.m. to Monday, December 28, at 8:00 p.m. local time. Four Pokémon are dressing up for the holidays. Look for Tangela…",
    "label": "Guide",
    "topic": "Events",
    "published": "2026-12-02T17:54:50Z",
