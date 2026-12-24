@@ -1,7 +1,91 @@
 {
  "version": 1,
- "updated": "2026-12-24T14:27:09Z",
+ "updated": "2026-12-24T23:17:24Z",
  "items": [
+  {
+   "id": "c309dc6fb88eafb6",
+   "source": "gohub",
+   "title": "Pokémon GO Holiday Gift Timed Research Tasks and Rewards",
+   "url": "https://pokemongohub.net/post/news/pokemon-go-holiday-gift-timed-research-2026/",
+   "summary": "Trainers, log in to Pokémon GO on Friday, December 25, 2026 to receive a free Holiday Gift Timed Research featuring Delibird wearing a holiday ribbon, Sudowoodo wearing holiday attire, and Rolycoly! All five tasks are already completed! You have until Monday, December 28, at…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-24T18:05:11Z",
+   "first_seen": "2026-12-24T23:17:24Z",
+   "date": "2026-12-24T18:05:11Z"
+  },
+  {
+   "id": "f76642650a0d4af1",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry added (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "BADGE_EVENT_0266",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-24T16:41:48Z",
+   "first_seen": "2026-12-24T23:17:24Z",
+   "date": "2026-12-24T16:41:48Z"
+  },
+  {
+   "id": "c44bc0aeca5478c9",
+   "source": "gamemaster",
+   "title": "Game files: 1 other entry added (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "general2.ticket.2",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-24T16:41:48Z",
+   "first_seen": "2026-12-24T23:17:24Z",
+   "date": "2026-12-24T16:41:48Z"
+  },
+  {
+   "id": "b37a3c297284a084",
+   "source": "gamemaster",
+   "title": "Game files: 7 other entries changed (Events)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_EVENT_PASS_POINT_LIVE_OPS_05, ITEM_EVENT_TICKET_S25_2026_06, ITEM_EXPIRATION_ITEM_EVENT_PASS_POINT_LIVE_OPS_05, WEEKLY_CHALLENGE_PARTY_QUEST_WEEK1, WEEKLY_CHALLENGE_PARTY_QUEST_WEEK2, WEEKLY_CHALLENGE_PARTY_QUEST_WEEK3, WEEKLY_CHALLENGE_PARTY_QUEST_WEEK4",
+   "label": "Datamine",
+   "topic": "Events",
+   "published": "2026-12-24T16:41:48Z",
+   "first_seen": "2026-12-24T23:17:24Z",
+   "date": "2026-12-24T16:41:48Z"
+  },
+  {
+   "id": "ae0af2890528ad41",
+   "source": "gamemaster",
+   "title": "Game files: 5 other entries changed (Items)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "ITEM_INCUBATOR_BASIC, ITEM_INCUBATOR_BASIC_UNLIMITED, ITEM_INCUBATOR_SUPER, ITEM_INCUBATOR_TIMED, WEEKLY_CHALLENGE_S25_DEC2026_STICKERS",
+   "label": "Datamine",
+   "topic": "Items",
+   "published": "2026-12-24T16:41:48Z",
+   "first_seen": "2026-12-24T23:17:24Z",
+   "date": "2026-12-24T16:41:48Z"
+  },
+  {
+   "id": "7b3c2dc828737e28",
+   "source": "gamemaster",
+   "title": "Game files: 2 other entries removed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "COMBAT_LEAGUE_VS_SEEKER_GREAT_CHAMPIONSHIPS_LEGACY, COMBAT_LEAGUE_VS_SEEKER_GREAT_PVP_NEXT_PREVIEW",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-24T16:41:48Z",
+   "first_seen": "2026-12-24T23:17:24Z",
+   "date": "2026-12-24T16:41:48Z"
+  },
+  {
+   "id": "4a1f7820950e8ca4",
+   "source": "gamemaster",
+   "title": "Game files: 51 other entries changed (Features)",
+   "url": "https://github.com/alexelgt/game_masters/commits/master/GAME_MASTER.json",
+   "summary": "COMBAT_LEAGUE_VS_SEEKER_GREAT_FIGHTING, COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY, COMBAT_LEAGUE_VS_SEEKER_GREAT_JUNGLE, COMBAT_LEAGUE_VS_SEEKER_GREAT_MEGAS, COMBAT_LEAGUE_VS_SEEKER_MASTER_MEGAS, COMBAT_LEAGUE_VS_SEEKER_ULTRA_MEGAS, VS_SEEKER_CLIENT_SETTINGS…",
+   "label": "Datamine",
+   "topic": "Features",
+   "published": "2026-12-24T16:41:48Z",
+   "first_seen": "2026-12-24T23:17:24Z",
+   "date": "2026-12-24T16:41:48Z"
+  },
   {
    "id": "344c9a318c35b4b2",
    "source": "gohub",
