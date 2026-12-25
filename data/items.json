@@ -1,7 +1,19 @@
 {
  "version": 1,
- "updated": "2026-12-24T23:17:24Z",
+ "updated": "2026-12-25T14:21:05Z",
  "items": [
+  {
+   "id": "d73b93ed09c5bbdc",
+   "source": "gohub",
+   "title": "Pokémon GO Introduces New Privacy Setting to Hide Catch Locations",
+   "url": "https://pokemongohub.net/post/news/pokemon-go-introduces-new-privacy-setting-to-hide-catch-locations/",
+   "summary": "If you’ve ever had to crop out the bottom of a Pokémon screenshot to hide where you caught it, we have some good news for you! Scopely has updated the official Pokémon GO Help Center with information about a new privacy setting that allows Trainers to temporarily hide where…",
+   "label": "Guide",
+   "topic": "Pokémon",
+   "published": "2026-12-25T08:46:06Z",
+   "first_seen": "2026-12-25T14:21:05Z",
+   "date": "2026-12-25T08:46:06Z"
+  },
   {
    "id": "c309dc6fb88eafb6",
    "source": "gohub",
