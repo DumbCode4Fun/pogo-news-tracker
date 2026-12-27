@@ -1,7 +1,19 @@
 {
  "version": 1,
- "updated": "2026-12-26T22:28:55Z",
+ "updated": "2026-12-27T14:02:45Z",
  "items": [
+  {
+   "id": "5bcb647a99f5fa76",
+   "source": "gohub",
+   "title": "This Week in Pokémon GO: 28 December – 3 January, 2027",
+   "url": "https://pokemongohub.net/post/news/this-week-in-pokemon-go-28-december-3-january-2027/",
+   "summary": "Happy new year, Trainers! Bring in the New Year with increased odds of encountering Shiny Abra, Shiny Aipom, and Shiny Popplio. Flashback to Treecko Community Day Classic for the first weekend event of the year. Therian Thundurus, Therian Tornadus and Therian Landorus return…",
+   "label": "Guide",
+   "topic": "Events",
+   "published": "2026-12-27T05:44:47Z",
+   "first_seen": "2026-12-27T14:02:45Z",
+   "date": "2026-12-27T05:44:47Z"
+  },
   {
    "id": "d73b93ed09c5bbdc",
    "source": "gohub",
